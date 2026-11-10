@@ -1,0 +1,23 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Common ML artifacts (keep results/figures + RESULTS.md tracked)
+checkpoints/
+wandb/
+runs/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+
+# Datasets (usually too large for git)
+data/
+dataset/
+datasets/
+
+.DS_Store
+Thumbs.db

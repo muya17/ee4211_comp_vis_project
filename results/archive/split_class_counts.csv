@@ -1,0 +1,5 @@
+,train,validation,official_test
+Healthy,737,187,238
+Common rust,763,191,238
+Gray leaf spot,329,84,100
+Northern leaf blight,624,153,208

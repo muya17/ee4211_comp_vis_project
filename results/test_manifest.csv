@@ -1,0 +1,785 @@
+row,image_path,leaf_id,label,label_name,resnet18_standard_pred,resnet18_standard_conf,resnet18_standard_correct,deit_tiny_standard_pred,deit_tiny_standard_conf,deit_tiny_standard_correct,resnet18_augmented_pred,resnet18_augmented_conf,resnet18_augmented_correct,deit_tiny_augmented_pred,deit_tiny_augmented_conf,deit_tiny_augmented_correct
+0,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ab76d00b-1082-49bf-9499-ca0640946ad9___RS_GLSp 9369.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9369,2,Gray leaf spot,2,0.9564,1,2,0.9817,1,2,0.9747,1,2,0.974,1
+1,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ac871be5-33e2-4fda-995a-8818e8cb7fa2___RS_GLSp 4663 copy 2.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4663,2,Gray leaf spot,2,0.9123,1,2,0.9183,1,2,0.9347,1,2,0.9447,1
+2,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/910679a5-f18d-40ac-a00e-9e2c27a45610___RS_GLSp 9327.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9327,2,Gray leaf spot,2,0.9748,1,2,0.8197,1,2,0.9922,1,2,0.9778,1
+3,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/2e3967fd-d97c-4985-ab63-4ee8bdb6a0bb___RS_GLSp 4680 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4680,2,Gray leaf spot,3,0.8384,0,3,0.9838,0,3,0.9274,0,3,0.9428,0
+4,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ef0479e0-c62b-4a8f-a5c6-1957d0a77c8f___RS_GLSp 4396.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4396,2,Gray leaf spot,3,0.6744,0,2,0.8295,1,3,0.5083,0,2,0.9021,1
+5,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/509b6810-db94-46ea-be98-0208c5874a1c___RS_GLSp 4494.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4494,2,Gray leaf spot,2,0.9013,1,2,0.9398,1,2,0.9832,1,2,0.9626,1
+6,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/2e3c83d4-fbbc-4250-a3e6-96bff8d8164a___RS_GLSp 4634.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4634,2,Gray leaf spot,2,0.95,1,2,0.7338,1,2,0.7123,1,2,0.7245,1
+7,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/719de1a2-172b-44fd-855c-6fa8df27e5bf___RS_GLSp 4652 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4652,2,Gray leaf spot,3,0.794,0,2,0.6458,1,3,0.7147,0,2,0.9499,1
+8,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/00a20f6f-e8bd-4453-9e25-36ea70feb626___RS_GLSp 4655.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4655,2,Gray leaf spot,2,0.9778,1,2,0.949,1,2,0.9618,1,2,0.9623,1
+9,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/2bfff79a-08ce-4f07-a059-465326ef2ea2___RS_GLSp 4436.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4436,2,Gray leaf spot,2,0.8752,1,2,0.9844,1,2,0.9695,1,2,0.8596,1
+10,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/7565238f-ba56-4a1b-93b6-a978fbc19e6a___RS_GLSp 4309.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4309,2,Gray leaf spot,2,0.9453,1,2,0.9566,1,2,0.9566,1,2,0.9832,1
+11,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/c740d42c-29fd-49cd-a941-afd8429b1f28___RS_GLSp 4688.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4688,2,Gray leaf spot,2,0.9513,1,2,0.8051,1,2,0.995,1,2,0.9729,1
+12,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/2b6bb6a5-3f70-48da-a968-13d840815bbb___RS_GLSp 9277.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9277,2,Gray leaf spot,2,0.9835,1,2,0.9877,1,2,0.9938,1,2,0.9929,1
+13,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/3a1f523c-0012-43c3-9475-fc458e3511d4___RS_GLSp 4579.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4579,2,Gray leaf spot,2,0.9815,1,2,0.8505,1,2,0.996,1,2,0.8175,1
+14,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/fbcc9f67-8f83-4262-b7a6-26bf59d5fefb___RS_GLSp 4424.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4424,2,Gray leaf spot,2,0.9446,1,2,0.9827,1,2,0.9879,1,2,0.9829,1
+15,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/eb6de968-972f-4350-adb2-45196cf94252___RS_GLSp 7329.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7329,2,Gray leaf spot,2,0.9613,1,2,0.9584,1,2,0.9911,1,2,0.9926,1
+16,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/02e6c80d-c86f-44ca-9d4c-4b100f92a839___RS_GLSp 4631.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4631,2,Gray leaf spot,2,0.5058,1,2,0.9384,1,3,0.627,0,3,0.7934,0
+17,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/b1a62b73-9ab9-464a-99dc-b6fb11130dde___RS_GLSp 4382.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4382,2,Gray leaf spot,2,0.988,1,2,0.972,1,2,0.9965,1,2,0.9842,1
+18,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/bb7244cb-5a7e-4446-85e0-f9b7db6d197d___RS_GLSp 7295.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7295,2,Gray leaf spot,2,0.9454,1,2,0.8381,1,2,0.9729,1,2,0.9875,1
+19,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a593a2fb-75d0-434e-ad4e-b9272d7b4652___RS_GLSp 4585.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4585,2,Gray leaf spot,2,0.9836,1,2,0.9009,1,2,0.9909,1,2,0.6112,1
+20,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/6c67e4a1-25ee-4c6c-bca5-effa33d24065___RS_GLSp 4680.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4680,2,Gray leaf spot,3,0.59,0,3,0.9513,0,3,0.8085,0,3,0.9378,0
+21,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/13c0f3a6-6958-455d-bf3e-ad09b5e9e0dc___RS_GLSp 4663.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4663,2,Gray leaf spot,2,0.8268,1,2,0.8978,1,2,0.9545,1,2,0.9857,1
+22,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/7944b10d-96b5-4219-882d-22b1e2380544___RS_GLSp 7309.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7309,2,Gray leaf spot,2,0.9827,1,2,0.9773,1,2,0.9909,1,2,0.9822,1
+23,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/8bc4bad8-0337-4b33-858d-4d97aa0b6e4b___RS_GLSp 9366.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9366,2,Gray leaf spot,2,0.8451,1,2,0.9514,1,2,0.9362,1,2,0.9711,1
+24,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/d703fb4d-1b5e-4fde-8cb9-d639a884e3ee___RS_GLSp 4401.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4401,2,Gray leaf spot,2,0.9756,1,2,0.9167,1,2,0.9956,1,2,0.9812,1
+25,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/d1f9878a-eea5-4008-8a1d-b3a88e2654b8___RS_GLSp 4640.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4640,2,Gray leaf spot,2,0.8459,1,2,0.6501,1,2,0.8568,1,2,0.6733,1
+26,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/f182e161-ba75-4231-9b52-fa148f5794be___RS_GLSp 4692.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4692,2,Gray leaf spot,2,0.9739,1,2,0.9551,1,2,0.9832,1,2,0.9744,1
+27,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/9ff013dc-f099-4a5c-a187-65f5864132a6___RS_GLSp 4397.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4397,2,Gray leaf spot,2,0.9391,1,2,0.512,1,2,0.8744,1,3,0.6482,0
+28,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/13d4d655-79ad-4c3e-be5c-b8e4c33f1f34___RS_GLSp 9291.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9291,2,Gray leaf spot,2,0.9785,1,2,0.852,1,2,0.9922,1,2,0.9867,1
+29,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ba7f5741-75f8-4ac1-9107-ca73e244ac9b___RS_GLSp 9350.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9350,2,Gray leaf spot,2,0.8794,1,2,0.8623,1,2,0.9526,1,2,0.5146,1
+30,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/14913b5b-f425-43f4-8266-e6c353f96781___RS_GLSp 4328.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4328,2,Gray leaf spot,2,0.9862,1,2,0.9342,1,2,0.9925,1,2,0.915,1
+31,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/81a4c5ce-8c96-43e6-8391-415465688419___RS_GLSp 9274.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9274,2,Gray leaf spot,2,0.9806,1,2,0.9937,1,2,0.9954,1,2,0.9956,1
+32,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/7ff116fc-5095-4377-bcf1-b173f05c9e7b___RS_GLSp 7323.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7323,2,Gray leaf spot,2,0.9764,1,2,0.981,1,2,0.9971,1,2,0.9827,1
+33,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a746eab2-b4d5-48f7-9dd6-9f9584a030f1___RS_GLSp 4328 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4328,2,Gray leaf spot,2,0.9854,1,2,0.9508,1,2,0.9838,1,2,0.9879,1
+34,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/97231a3c-2a80-4fa6-b619-b6493ab335a4___RS_GLSp 4377.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4377,2,Gray leaf spot,2,0.9688,1,2,0.986,1,2,0.9973,1,2,0.9835,1
+35,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/5ac6ef38-097e-4509-9090-1c02cf2c152a___RS_GLSp 4650.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4650,2,Gray leaf spot,2,0.9846,1,2,0.9872,1,2,0.9964,1,2,0.9897,1
+36,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/2c890074-1b01-46cb-9e56-8601d13ec218___RS_GLSp 4469 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4469,2,Gray leaf spot,2,0.9731,1,2,0.83,1,2,0.9575,1,3,0.8035,0
+37,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/0e0ed08d-3021-49a7-9098-7c90afeb2fd5___RS_GLSp 4346.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4346,2,Gray leaf spot,2,0.6486,1,2,0.9408,1,2,0.8626,1,3,0.9777,0
+38,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/e16bfc88-93b9-4036-b77f-614967a4ee2f___RS_GLSp 4652.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4652,2,Gray leaf spot,2,0.6122,1,2,0.8264,1,3,0.7366,0,2,0.6513,1
+39,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/6807988d-6cd7-4994-8469-8d48de642c2c___RS_GLSp 4380.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4380,2,Gray leaf spot,2,0.9875,1,2,0.9748,1,2,0.9858,1,2,0.9591,1
+40,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a47710cd-fdee-4562-8e91-1d7f405ca44f___RS_GLSp 4409.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4409,2,Gray leaf spot,3,0.9718,0,3,0.9843,0,2,0.5407,1,3,0.9528,0
+41,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/7c479d6b-0f9a-4646-8337-445b76d2959e___RS_GLSp 9349.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9349,2,Gray leaf spot,2,0.9417,1,2,0.9567,1,2,0.939,1,2,0.9883,1
+42,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/648f5a4f-9fb5-486f-97ac-918c5804ab53___RS_GLSp 4370.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4370,2,Gray leaf spot,2,0.9404,1,2,0.9113,1,2,0.9943,1,2,0.9612,1
+43,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/c7c98f44-a2a9-4c74-9cff-b0d31e5e05b1___RS_GLSp 4503.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4503,2,Gray leaf spot,3,0.9741,0,3,0.5951,0,3,0.8047,0,2,0.8151,1
+44,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a42e0a8a-560a-4659-96ed-3af63cf57b77___RS_GLSp 9313 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9313,2,Gray leaf spot,2,0.9943,1,2,0.9797,1,2,0.9977,1,2,0.9332,1
+45,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/42423e5e-790d-4839-a683-abb2d9dce89a___RS_GLSp 7296.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7296,2,Gray leaf spot,2,0.9707,1,3,0.629,0,2,0.9926,1,2,0.9383,1
+46,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/3b9cce3e-5b77-444d-957d-71e3a105d66e___RS_GLSp 7289.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7289,2,Gray leaf spot,2,0.9925,1,2,0.9907,1,2,0.9953,1,2,0.9922,1
+47,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/7aaf97df-dc18-4858-887d-e27dfe6c020e___RS_GLSp 7330.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7330,2,Gray leaf spot,2,0.9883,1,2,0.9338,1,2,0.9985,1,2,0.9909,1
+48,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/0a403456-5c5e-4aad-aa89-a118175c6ddd___RS_GLSp 4501.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4501,2,Gray leaf spot,2,0.9276,1,2,0.6694,1,2,0.7468,1,2,0.9478,1
+49,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/3aeb9908-679b-4d53-8925-5b436d0961d8___RS_GLSp 9317.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9317,2,Gray leaf spot,2,0.9702,1,2,0.9592,1,2,0.9897,1,2,0.799,1
+50,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/bc1f8969-f563-4300-b792-93f75d23a483___RS_GLSp 9306.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9306,2,Gray leaf spot,2,0.9514,1,2,0.9905,1,2,0.9868,1,2,0.9781,1
+51,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/22e876a7-46e4-4b87-b2ac-0668117fb455___RS_GLSp 4469.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4469,2,Gray leaf spot,2,0.9815,1,2,0.9091,1,2,0.9796,1,2,0.987,1
+52,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/de571dd2-b61a-488d-8c1a-c95b72720109___RS_GLSp 4647.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4647,2,Gray leaf spot,2,0.9461,1,2,0.9698,1,2,0.975,1,2,0.9853,1
+53,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/0dbbcb82-756e-48a6-94f4-3a8f1e1cedda___RS_GLSp 4587.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4587,2,Gray leaf spot,2,0.9727,1,2,0.781,1,2,0.9969,1,2,0.9846,1
+54,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/87b2cf78-1514-454d-b9c9-8b1296002b6a___RS_GLSp 4386.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4386,2,Gray leaf spot,2,0.928,1,2,0.8158,1,2,0.9876,1,2,0.9018,1
+55,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/40de2256-a1de-4781-830b-d9a06544fe06___RS_GLSp 4398.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4398,2,Gray leaf spot,2,0.9436,1,2,0.9805,1,2,0.9926,1,2,0.9918,1
+56,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/e3d043b6-c62b-4e04-8878-fe26f20025e9___RS_GLSp 9360.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9360,2,Gray leaf spot,2,0.9758,1,2,0.6842,1,2,0.9938,1,2,0.982,1
+57,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/df225045-fc7e-4207-a8fa-072f0f262b8b___RS_GLSp 4674.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4674,2,Gray leaf spot,2,0.9409,1,2,0.9783,1,2,0.9921,1,2,0.9879,1
+58,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/659f419d-10c3-42db-9b3a-45565709354c___RS_GLSp 4658.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4658,2,Gray leaf spot,2,0.9878,1,2,0.9802,1,2,0.9983,1,2,0.9872,1
+59,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a70422d5-9fb2-4d2f-9780-e341e8ea4c82___RS_GLSp 4380 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4380,2,Gray leaf spot,2,0.95,1,2,0.9758,1,2,0.9878,1,2,0.9762,1
+60,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/89db4731-dd79-48cc-a1d8-0ef44165e613___RS_GLSp 4564.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4564,2,Gray leaf spot,2,0.9713,1,2,0.9265,1,2,0.9826,1,2,0.8854,1
+61,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/c826221e-a999-4509-a7ed-d62726ca6078___RS_GLSp 4332.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4332,2,Gray leaf spot,2,0.7844,1,2,0.8921,1,2,0.6581,1,2,0.6134,1
+62,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/4be4a686-ab64-43d7-9d7c-0939e389aac9___RS_GLSp 9338.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9338,2,Gray leaf spot,2,0.9875,1,2,0.9708,1,2,0.989,1,2,0.7609,1
+63,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/8372ebc2-c180-4161-b7b3-0b05a5700d0d___RS_GLSp 9325.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9325,2,Gray leaf spot,2,0.9662,1,2,0.9153,1,2,0.9903,1,2,0.9919,1
+64,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/7eeafe66-9b88-473c-a2d6-a72edb99c3fa___RS_GLSp 9364.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9364,2,Gray leaf spot,2,0.9773,1,2,0.9623,1,2,0.9941,1,2,0.965,1
+65,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/9ffb3724-b220-4e79-9883-f1d3a5141152___RS_GLSp 4688 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4688,2,Gray leaf spot,2,0.9085,1,2,0.9555,1,2,0.9452,1,2,0.9717,1
+66,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a7659e27-ba53-4b85-a0dd-6a1009703831___RS_GLSp 4619.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4619,2,Gray leaf spot,2,0.5405,1,2,0.9104,1,2,0.8792,1,3,0.7125,0
+67,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/9f07734a-54f8-4083-b99f-76f3cf329916___RS_GLSp 4625.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4625,2,Gray leaf spot,2,0.9913,1,2,0.9857,1,2,0.9972,1,2,0.9929,1
+68,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/79aa374c-1687-42d4-bf48-84e8b1beb762___RS_GLSp 4408.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4408,2,Gray leaf spot,2,0.7536,1,2,0.7797,1,2,0.9608,1,2,0.9351,1
+69,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/fa551b43-43d6-4788-8450-6a78a366b5dc___RS_GLSp 4565.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4565,2,Gray leaf spot,2,0.9742,1,2,0.9115,1,2,0.9692,1,2,0.9663,1
+70,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/261e0893-078f-41ae-9445-4942f8828f53___RS_GLSp 7320.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7320,2,Gray leaf spot,2,0.9938,1,2,0.9517,1,2,0.9986,1,2,0.9847,1
+71,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/584a0a63-7d44-469c-a0b0-f4d0aaa4c82f___RS_GLSp 4445.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4445,2,Gray leaf spot,2,0.972,1,2,0.98,1,2,0.9944,1,2,0.9915,1
+72,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/5cd4836c-b974-4228-b23f-1e70e8c3ea11___RS_GLSp 7328.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7328,2,Gray leaf spot,2,0.988,1,2,0.9818,1,2,0.9982,1,2,0.9877,1
+73,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/e4be1210-e9dc-44d0-8674-2dc7ecac0acc___RS_GLSp 4659.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4659,2,Gray leaf spot,2,0.8408,1,2,0.8099,1,2,0.9725,1,2,0.9767,1
+74,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/fc90276d-e10b-4697-88b2-d9bbd87f622c___RS_GLSp 7290.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7290,2,Gray leaf spot,2,0.9297,1,2,0.9877,1,2,0.9716,1,2,0.9443,1
+75,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/b9bfa8c8-2e32-4a0c-8ac5-aa2b57e9df73___RS_GLSp 4579 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4579,2,Gray leaf spot,2,0.9096,1,2,0.7717,1,2,0.9729,1,2,0.6443,1
+76,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/0ce6543f-9694-4b3a-b767-9bc909f54f73___RS_GLSp 4663 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4663,2,Gray leaf spot,2,0.8681,1,2,0.9441,1,2,0.9442,1,2,0.985,1
+77,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/cc115c6f-75d2-4fae-b6f9-a1eaa80fb68e___RS_GLSp 9284.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9284,2,Gray leaf spot,2,0.9836,1,2,0.9884,1,2,0.9967,1,2,0.9894,1
+78,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/7a93142b-986d-46d4-ad77-646d64f418dc___RS_GLSp 9341.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9341,2,Gray leaf spot,2,0.737,1,3,0.9755,0,2,0.6551,1,3,0.6346,0
+79,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/5958b15a-0ab1-411d-a5f2-99ef49572954___RS_GLSp 9275.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9275,2,Gray leaf spot,2,0.9872,1,2,0.9957,1,2,0.9974,1,2,0.9907,1
+80,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/4f3406d0-c000-40ea-91e2-0e41d69f668b___RS_GLSp 4458.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4458,2,Gray leaf spot,2,0.9913,1,2,0.9385,1,2,0.9989,1,2,0.9851,1
+81,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/af1313df-e03d-4bfb-b03f-18380734ec5c___RS_GLSp 4581.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4581,2,Gray leaf spot,2,0.9374,1,2,0.7784,1,2,0.9816,1,2,0.8017,1
+82,raw/color/Corn_(maize)___Northern_Leaf_Blight/6c8c49d0-1730-4829-aa21-ccff3079881e___RS_NLB 3540.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3540,3,Northern leaf blight,3,0.9984,1,3,0.9971,1,3,0.9991,1,3,0.9964,1
+83,raw/color/Corn_(maize)___Northern_Leaf_Blight/c58adcec-6938-4e1b-9a47-5b09f8d4e0b1___RS_NLB 4147.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4147,3,Northern leaf blight,3,0.9647,1,3,0.995,1,3,0.9883,1,3,0.9684,1
+84,raw/color/Corn_(maize)___Northern_Leaf_Blight/6880b763-1f12-4d80-9aa8-a2b8eecaed1a___RS_NLB 3543.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3543,3,Northern leaf blight,3,0.9978,1,3,0.9889,1,3,0.9838,1,3,0.9903,1
+85,raw/color/Corn_(maize)___Northern_Leaf_Blight/e9c01f8e-6d45-4243-b274-6036ab3e5529___RS_NLB 0774.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0774,3,Northern leaf blight,3,0.9975,1,3,0.9939,1,3,0.9967,1,3,0.9948,1
+86,raw/color/Corn_(maize)___Northern_Leaf_Blight/45e4a1ce-cd3d-4702-9b46-4e6fa1fd2c44___RS_NLB 3969.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3969,3,Northern leaf blight,2,0.6386,0,3,0.9759,1,2,0.8522,0,3,0.6681,1
+87,raw/color/Corn_(maize)___Northern_Leaf_Blight/ac38d408-9cc0-4979-966e-b4bf6413e84c___RS_NLB 3732.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3732,3,Northern leaf blight,3,0.9971,1,3,0.9785,1,3,0.9943,1,3,0.9859,1
+88,raw/color/Corn_(maize)___Northern_Leaf_Blight/14db59c3-03bf-4d81-80b0-19e778ed17e7___RS_NLB 3542.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3542,3,Northern leaf blight,3,0.994,1,3,0.9973,1,3,0.994,1,3,0.9946,1
+89,raw/color/Corn_(maize)___Northern_Leaf_Blight/9e99be96-fd57-4fee-930c-340ccdad9a20___RS_NLB 4178.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4178,3,Northern leaf blight,3,0.9797,1,3,0.9911,1,3,0.9794,1,3,0.8825,1
+90,raw/color/Corn_(maize)___Northern_Leaf_Blight/343bc1c5-f48d-4594-ad8c-c7e32a648723___RS_NLB 3906.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3906,3,Northern leaf blight,3,0.7603,1,3,0.998,1,3,0.9896,1,3,0.9539,1
+91,raw/color/Corn_(maize)___Northern_Leaf_Blight/5c9adc70-1f97-4b53-a7cf-149c5c98664e___RS_NLB 3663.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3663,3,Northern leaf blight,3,0.9935,1,3,0.9969,1,3,0.9954,1,3,0.9966,1
+92,raw/color/Corn_(maize)___Northern_Leaf_Blight/ca030ee1-dbaa-496d-a111-98927d15de23___RS_NLB 3819 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3819,3,Northern leaf blight,3,0.8773,1,3,0.9982,1,3,0.9324,1,3,0.9849,1
+93,raw/color/Corn_(maize)___Northern_Leaf_Blight/c67f21bc-3f5a-47e6-b985-938405acf735___RS_NLB 4215.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4215,3,Northern leaf blight,3,0.9984,1,3,0.9979,1,3,0.9997,1,3,0.9936,1
+94,raw/color/Corn_(maize)___Northern_Leaf_Blight/638d3d39-85a8-4e52-8a6b-e04f12fc8ce9___RS_NLB 4016.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4016,3,Northern leaf blight,3,0.9392,1,3,0.9973,1,3,0.8409,1,3,0.9046,1
+95,raw/color/Corn_(maize)___Northern_Leaf_Blight/7f948f93-322e-4ef4-b43f-1b17d83ea983___RS_NLB 4041.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4041,3,Northern leaf blight,3,0.998,1,3,0.9973,1,3,0.9967,1,3,0.9803,1
+96,raw/color/Corn_(maize)___Northern_Leaf_Blight/011b766d-7744-420d-a1a1-57bdff9b4ddd___RS_NLB 4128.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4128,3,Northern leaf blight,3,0.9999,1,3,0.998,1,3,1.0,1,3,0.9964,1
+97,raw/color/Corn_(maize)___Northern_Leaf_Blight/3c423b70-c265-47ab-9aad-9f5235ccd343___RS_NLB 3819.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3819,3,Northern leaf blight,3,0.9965,1,3,0.9982,1,3,0.9977,1,3,0.9898,1
+98,raw/color/Corn_(maize)___Northern_Leaf_Blight/30f2767e-d618-41c6-ae4f-d7ddf806318b___RS_NLB 4068.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4068,3,Northern leaf blight,3,0.9993,1,3,0.9982,1,3,0.9991,1,3,0.9919,1
+99,raw/color/Corn_(maize)___Northern_Leaf_Blight/abb52b8e-2034-4060-8f45-9d5220cd0906___RS_NLB 3931.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3931,3,Northern leaf blight,3,0.9424,1,3,0.9985,1,3,0.9977,1,3,0.9953,1
+100,raw/color/Corn_(maize)___Northern_Leaf_Blight/b16c0215-4f50-400f-9251-ae74284a41dc___RS_NLB 4057 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4057,3,Northern leaf blight,3,0.9453,1,3,0.9914,1,3,0.851,1,3,0.9357,1
+101,raw/color/Corn_(maize)___Northern_Leaf_Blight/7a424cb3-7a0b-4ec7-9560-1f040db08639___RS_NLB 3963.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3963,3,Northern leaf blight,3,0.962,1,3,0.9948,1,3,0.9701,1,3,0.9796,1
+102,raw/color/Corn_(maize)___Northern_Leaf_Blight/c3b2b118-3ee2-46cf-8c21-4d93523f4ccb___RS_NLB 3671.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3671,3,Northern leaf blight,3,0.995,1,3,0.995,1,3,0.994,1,3,0.9938,1
+103,raw/color/Corn_(maize)___Northern_Leaf_Blight/7a846f18-cdd6-42b2-ae54-91e874fec475___RS_NLB 3835 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3835,3,Northern leaf blight,3,0.9945,1,3,0.9973,1,3,0.9675,1,3,0.9517,1
+104,raw/color/Corn_(maize)___Northern_Leaf_Blight/e39b074e-6702-4444-aa07-d5a9b3bd5446___RS_NLB 4002.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4002,3,Northern leaf blight,3,0.8957,1,3,0.9968,1,3,0.8991,1,3,0.9685,1
+105,raw/color/Corn_(maize)___Northern_Leaf_Blight/dc5013d6-de04-4079-93f1-320d6b765cd3___RS_NLB 0822 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0822,3,Northern leaf blight,3,0.9996,1,3,0.9967,1,3,0.9996,1,3,0.9927,1
+106,raw/color/Corn_(maize)___Northern_Leaf_Blight/a5ebf2d4-0bbc-4dda-9755-3519b14212e5___RS_NLB 3952.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3952,3,Northern leaf blight,3,0.9455,1,3,0.6507,1,3,0.9691,1,3,0.9071,1
+107,raw/color/Corn_(maize)___Northern_Leaf_Blight/2a1f3a15-26be-4a24-b62e-e47626e462ef___RS_NLB 4203.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4203,3,Northern leaf blight,3,0.8782,1,3,0.9978,1,3,0.9441,1,3,0.9952,1
+108,raw/color/Corn_(maize)___Northern_Leaf_Blight/af44d1ff-8fae-49a0-ad5a-2b08204e397c___RS_NLB 3722.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3722,3,Northern leaf blight,3,0.5574,1,3,0.9758,1,3,0.6409,1,3,0.9656,1
+109,raw/color/Corn_(maize)___Northern_Leaf_Blight/92274867-1466-479b-81df-23eac6437781___RS_NLB 4047.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4047,3,Northern leaf blight,3,0.9962,1,3,0.9979,1,3,0.9888,1,3,0.9834,1
+110,raw/color/Corn_(maize)___Northern_Leaf_Blight/7c2262ee-b83a-4f5c-97d8-e1bf57ac4a60___RS_NLB 3681.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3681,3,Northern leaf blight,3,0.9957,1,3,0.9986,1,3,0.9997,1,3,0.996,1
+111,raw/color/Corn_(maize)___Northern_Leaf_Blight/d8a2c04c-5d2b-485c-aaff-1440c0cd65e1___RS_NLB 3695.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3695,3,Northern leaf blight,3,0.9999,1,3,0.9983,1,3,1.0,1,3,0.9935,1
+112,raw/color/Corn_(maize)___Northern_Leaf_Blight/24fee780-a78e-47d7-a48f-604dadf295ce___RS_NLB 3498.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3498,3,Northern leaf blight,3,0.9859,1,3,0.9967,1,3,0.9976,1,3,0.9906,1
+113,raw/color/Corn_(maize)___Northern_Leaf_Blight/69ac9833-5f27-4fd4-b117-8ca2de2a2db3___RS_NLB 3482.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3482,3,Northern leaf blight,3,0.998,1,3,0.9979,1,3,0.9989,1,3,0.9941,1
+114,raw/color/Corn_(maize)___Northern_Leaf_Blight/9135c535-4123-4e5e-af3f-98ba6723c678___RS_NLB 4078.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4078,3,Northern leaf blight,3,0.9425,1,3,0.9915,1,3,0.9941,1,3,0.9955,1
+115,raw/color/Corn_(maize)___Northern_Leaf_Blight/a21bb11c-f4e4-4a84-bd86-6e089bb40ad3___RS_NLB 3870.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3870,3,Northern leaf blight,3,0.9861,1,3,0.9978,1,3,0.9829,1,3,0.9936,1
+116,raw/color/Corn_(maize)___Northern_Leaf_Blight/516ebf4e-2572-4ba9-aefe-4d11fbb374b5___RS_NLB 4082.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4082,3,Northern leaf blight,3,0.9984,1,3,0.9979,1,3,0.9976,1,3,0.9561,1
+117,raw/color/Corn_(maize)___Northern_Leaf_Blight/5c867753-033e-4b36-b7dc-bc6470842130___RS_NLB 4233.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4233,3,Northern leaf blight,3,0.9997,1,3,0.9985,1,3,0.9989,1,3,0.9952,1
+118,raw/color/Corn_(maize)___Northern_Leaf_Blight/d0aa3b59-046b-490d-a333-8049b87d5db9___RS_NLB 4147 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4147,3,Northern leaf blight,3,0.9948,1,3,0.9978,1,3,0.998,1,3,0.9788,1
+119,raw/color/Corn_(maize)___Northern_Leaf_Blight/933d0774-c65e-4d66-b659-8813ecd3fcce___RS_NLB 3782.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3782,3,Northern leaf blight,2,0.6362,0,3,0.9867,1,2,0.5034,0,3,0.7482,1
+120,raw/color/Corn_(maize)___Northern_Leaf_Blight/fd9c7938-4f3f-448d-851b-042e287515f0___RS_NLB 3990.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3990,3,Northern leaf blight,2,0.8784,0,3,0.99,1,3,0.8001,1,3,0.951,1
+121,raw/color/Corn_(maize)___Northern_Leaf_Blight/3b8446bd-30df-4ff8-87e3-bcddae3b4e7a___RS_NLB 4108.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4108,3,Northern leaf blight,3,0.9922,1,3,0.6922,1,3,0.9449,1,3,0.7378,1
+122,raw/color/Corn_(maize)___Northern_Leaf_Blight/2646db6b-dba9-4de7-b569-adbc96d3f127___RS_NLB 4269 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4269,3,Northern leaf blight,3,0.9971,1,3,0.9925,1,3,0.9886,1,3,0.9921,1
+123,raw/color/Corn_(maize)___Northern_Leaf_Blight/0c3300b6-e4ca-401c-b34b-a9bf3dfa0a57___RS_NLB 3572.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3572,3,Northern leaf blight,3,0.9792,1,3,0.9964,1,3,0.9797,1,3,0.9892,1
+124,raw/color/Corn_(maize)___Northern_Leaf_Blight/3513a96e-7db5-4a2b-9dd8-79847c92e75b___RS_NLB 4045 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4045,3,Northern leaf blight,2,0.472,0,3,0.9922,1,2,0.6421,0,3,0.9499,1
+125,raw/color/Corn_(maize)___Northern_Leaf_Blight/a895ebbb-d81d-4900-b75c-740407e5bf6d___RS_NLB 3510.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3510,3,Northern leaf blight,3,0.9727,1,3,0.9976,1,3,0.9947,1,3,0.9956,1
+126,raw/color/Corn_(maize)___Northern_Leaf_Blight/29450131-41f6-4bd4-92c7-c4973ae445da___RS_NLB 3787 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3787,3,Northern leaf blight,2,0.9483,0,3,0.7578,1,2,0.8736,0,2,0.7733,0
+127,raw/color/Corn_(maize)___Northern_Leaf_Blight/1a367958-51c4-4ebf-86ae-d6a5dc7e1114___RS_NLB 0770.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0770,3,Northern leaf blight,3,0.9974,1,3,0.9983,1,3,0.9991,1,3,0.9965,1
+128,raw/color/Corn_(maize)___Northern_Leaf_Blight/7c9fff54-416b-49f4-8afa-bc8e1980e02d___RS_NLB 3583.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3583,3,Northern leaf blight,3,0.9695,1,3,0.9937,1,3,0.9491,1,3,0.9958,1
+129,raw/color/Corn_(maize)___Northern_Leaf_Blight/432d152d-dd08-40b4-ba2f-2cbf2352d29c___RS_NLB 3586.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3586,3,Northern leaf blight,3,0.9999,1,3,0.9977,1,3,0.9999,1,3,0.997,1
+130,raw/color/Corn_(maize)___Northern_Leaf_Blight/fb1e8075-1546-4c0a-bef1-e18642415358___RS_NLB 3966.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3966,3,Northern leaf blight,3,0.8854,1,3,0.9979,1,3,0.9534,1,3,0.9887,1
+131,raw/color/Corn_(maize)___Northern_Leaf_Blight/c0d0dfd0-2167-4cde-b90e-170703d962f0___RS_NLB 4255.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4255,3,Northern leaf blight,3,0.9654,1,3,0.9978,1,3,0.9786,1,3,0.9945,1
+132,raw/color/Corn_(maize)___Northern_Leaf_Blight/9d5c72fa-9b60-45fa-aca8-98db5ef39f0b___RS_NLB 4098.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4098,3,Northern leaf blight,3,0.9942,1,3,0.9867,1,3,0.9958,1,3,0.9905,1
+133,raw/color/Corn_(maize)___Northern_Leaf_Blight/2b7de414-15f7-44ef-aef3-12e75819ac31___RS_NLB 4188.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4188,3,Northern leaf blight,3,0.9972,1,3,0.9897,1,3,0.9985,1,3,0.994,1
+134,raw/color/Corn_(maize)___Northern_Leaf_Blight/31a6d935-89b5-4feb-8fc6-44300ab3639e___RS_NLB 3640.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3640,3,Northern leaf blight,3,0.9945,1,3,0.9978,1,3,0.994,1,3,0.9949,1
+135,raw/color/Corn_(maize)___Northern_Leaf_Blight/520410b0-012a-4c6e-af78-a6971ddfb612___RS_NLB 3835 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3835,3,Northern leaf blight,3,0.9464,1,3,0.9977,1,3,0.9779,1,3,0.9914,1
+136,raw/color/Corn_(maize)___Northern_Leaf_Blight/5df7a420-aeab-4eb0-959a-290e4bb2a944___RS_NLB 3514 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3514,3,Northern leaf blight,2,0.7579,0,3,0.941,1,2,0.8032,0,3,0.9412,1
+137,raw/color/Corn_(maize)___Northern_Leaf_Blight/08bbb4db-b722-41ea-a292-90bafcb8e77c___RS_NLB 3787 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3787,3,Northern leaf blight,2,0.864,0,3,0.986,1,2,0.6874,0,3,0.8802,1
+138,raw/color/Corn_(maize)___Northern_Leaf_Blight/ce1af083-ea99-4aeb-9f66-c3bd1ecd6be3___RS_NLB 3485.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3485,3,Northern leaf blight,3,0.9868,1,3,0.9979,1,3,0.9902,1,3,0.9932,1
+139,raw/color/Corn_(maize)___Northern_Leaf_Blight/7bfceeb5-366f-4cdb-8b5c-9bde0bab6b01___RS_NLB 4010.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4010,3,Northern leaf blight,3,0.9856,1,3,0.9963,1,3,0.9759,1,3,0.986,1
+140,raw/color/Corn_(maize)___Northern_Leaf_Blight/3a29a411-e364-4a88-8c32-14051876ec60___RS_NLB 3713.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3713,3,Northern leaf blight,3,0.9994,1,3,0.9963,1,3,0.9996,1,3,0.9969,1
+141,raw/color/Corn_(maize)___Northern_Leaf_Blight/a70d7087-a41c-4f67-a6a6-0f48c8bd4700___RS_NLB 3709.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3709,3,Northern leaf blight,3,0.9978,1,3,0.9983,1,3,0.9998,1,3,0.996,1
+142,raw/color/Corn_(maize)___Northern_Leaf_Blight/f586f423-9d98-4050-8c90-0b6a3a5e89f8___RS_NLB 3862.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3862,3,Northern leaf blight,3,0.9992,1,3,0.9985,1,3,0.9998,1,3,0.995,1
+143,raw/color/Corn_(maize)___Northern_Leaf_Blight/c0c7e666-4b2b-46f1-b315-274cfee65342___RS_NLB 4014.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4014,3,Northern leaf blight,3,0.992,1,3,0.9973,1,3,0.9955,1,3,0.9952,1
+144,raw/color/Corn_(maize)___Northern_Leaf_Blight/281807e5-a1db-4bff-88f9-dbb7535a1b53___RS_NLB 4177.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4177,3,Northern leaf blight,3,0.9986,1,3,0.9978,1,3,0.9995,1,3,0.9889,1
+145,raw/color/Corn_(maize)___Northern_Leaf_Blight/8c84fa5e-9ec4-4bdc-a6da-5f817d0461c8___RS_NLB 3931 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3931,3,Northern leaf blight,3,0.9851,1,3,0.9984,1,3,0.9848,1,3,0.9929,1
+146,raw/color/Corn_(maize)___Northern_Leaf_Blight/18c8ef79-bb1f-4021-aef3-1604fca63949___RS_NLB 3495.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3495,3,Northern leaf blight,3,0.9775,1,3,0.9936,1,3,0.9619,1,3,0.9962,1
+147,raw/color/Corn_(maize)___Northern_Leaf_Blight/875cab84-af2a-474c-8f2a-a1127fb1847c___RS_NLB 4167.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4167,3,Northern leaf blight,3,0.9989,1,3,0.9983,1,3,0.9993,1,3,0.9829,1
+148,raw/color/Corn_(maize)___Northern_Leaf_Blight/aec48247-935f-4062-a1ba-7018ee81f5a7___RS_NLB 3579.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3579,3,Northern leaf blight,3,0.9983,1,3,0.9971,1,3,0.9994,1,3,0.9963,1
+149,raw/color/Corn_(maize)___Northern_Leaf_Blight/d6fa356e-05e8-45fb-9084-54f7cc7db81e___RS_NLB 0822 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0822,3,Northern leaf blight,3,0.9999,1,3,0.9979,1,3,1.0,1,3,0.9951,1
+150,raw/color/Corn_(maize)___Northern_Leaf_Blight/f437c2b5-6299-454b-bb73-b09ebb30cbb3___RS_NLB 3664.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3664,3,Northern leaf blight,3,0.6881,1,3,0.9957,1,3,0.7815,1,3,0.9696,1
+151,raw/color/Corn_(maize)___Northern_Leaf_Blight/efb9c96a-22d4-4217-bf2b-7c0f5d97d277___RS_NLB 4057 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4057,3,Northern leaf blight,3,0.9924,1,3,0.9978,1,3,0.9774,1,3,0.9552,1
+152,raw/color/Corn_(maize)___Northern_Leaf_Blight/acb55b5e-ed74-48b1-8853-0f44e943abe0___RS_NLB 4104.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4104,3,Northern leaf blight,3,0.9971,1,3,0.9967,1,3,0.9893,1,3,0.9909,1
+153,raw/color/Corn_(maize)___Northern_Leaf_Blight/ddd3bb1b-ef88-4426-a7bb-2b61422df6e2___RS_NLB 4057 copy3.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4057,3,Northern leaf blight,3,0.9374,1,3,0.9979,1,3,0.7929,1,3,0.9616,1
+154,raw/color/Corn_(maize)___Northern_Leaf_Blight/9ebe7867-1d2c-4d72-8a7f-ff45ea5fa534___RS_NLB 3672 copy3.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3672,3,Northern leaf blight,3,0.9863,1,3,0.9869,1,3,0.9903,1,3,0.9877,1
+155,raw/color/Corn_(maize)___Northern_Leaf_Blight/6df77be8-1f73-4fb0-a7fe-8b10f12a73cf___RS_NLB 3896.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3896,3,Northern leaf blight,2,0.903,0,2,0.6499,0,2,0.9954,0,2,0.8169,0
+156,raw/color/Corn_(maize)___Northern_Leaf_Blight/e63578a0-74d4-4634-b377-aaaf3c135324___RS_NLB 4200.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4200,3,Northern leaf blight,3,0.9983,1,3,0.9981,1,3,0.9997,1,3,0.9923,1
+157,raw/color/Corn_(maize)___Northern_Leaf_Blight/5d204d2a-292f-4862-a704-cb03145ca5b1___RS_NLB 4057.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4057,3,Northern leaf blight,3,0.9643,1,3,0.9898,1,3,0.9893,1,3,0.8848,1
+158,raw/color/Corn_(maize)___Northern_Leaf_Blight/37da66ff-ddaf-4848-a9df-f48bd43da831___RS_NLB 4214.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4214,3,Northern leaf blight,3,0.999,1,3,0.9979,1,3,0.9988,1,3,0.9953,1
+159,raw/color/Corn_(maize)___Northern_Leaf_Blight/7272d46b-b201-4ffc-8634-1555b87e23ff___RS_NLB 3472.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3472,3,Northern leaf blight,3,0.9997,1,3,0.9978,1,3,0.9994,1,3,0.9958,1
+160,raw/color/Corn_(maize)___Northern_Leaf_Blight/6a721f5c-1637-4926-b19c-43a82b064100___RS_NLB 4274.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4274,3,Northern leaf blight,3,0.9924,1,3,0.915,1,3,0.998,1,3,0.9225,1
+161,raw/color/Corn_(maize)___Northern_Leaf_Blight/e22976d4-ff48-4672-ad70-e17d50b65b1c___RS_NLB 3688.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3688,3,Northern leaf blight,3,0.8331,1,3,0.9947,1,3,0.9799,1,3,0.9945,1
+162,raw/color/Corn_(maize)___Northern_Leaf_Blight/62be90ae-831c-4e09-af81-8e73ab7f56c7___RS_NLB  4442.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb  4442,3,Northern leaf blight,3,0.7899,1,3,0.9833,1,3,0.9872,1,3,0.8201,1
+163,raw/color/Corn_(maize)___Northern_Leaf_Blight/91646911-a079-4183-bc96-f0ea25e8a847___RS_NLB 3492.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3492,3,Northern leaf blight,3,0.9073,1,3,0.9938,1,3,0.6778,1,3,0.9831,1
+164,raw/color/Corn_(maize)___Northern_Leaf_Blight/e5e4cd23-60b4-4b94-bd47-31495d8e7263___RS_NLB 3514 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3514,3,Northern leaf blight,3,0.9941,1,3,0.9392,1,3,0.9821,1,3,0.9855,1
+165,raw/color/Corn_(maize)___Northern_Leaf_Blight/7c3b05fe-d387-4542-8a0b-d027d7c9a72c___RS_NLB 0821.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0821,3,Northern leaf blight,3,0.9905,1,3,0.9954,1,3,0.9923,1,3,0.984,1
+166,raw/color/Corn_(maize)___Northern_Leaf_Blight/f11dc904-3bec-47ac-8db0-a9b7dff5897f___RS_NLB 4279.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4279,3,Northern leaf blight,3,0.9919,1,3,0.9927,1,3,0.9793,1,3,0.9257,1
+167,raw/color/Corn_(maize)___Northern_Leaf_Blight/5b74708b-f016-4826-b7b6-6d9a3ec4aaba___RS_NLB 3589.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3589,3,Northern leaf blight,3,0.9947,1,3,0.9968,1,3,0.9929,1,3,0.9925,1
+168,raw/color/Corn_(maize)___Northern_Leaf_Blight/2542d6b3-83d2-4329-ae21-9cea6d9c6133___RS_NLB 0814.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0814,3,Northern leaf blight,3,0.9928,1,3,0.9947,1,3,0.9934,1,3,0.991,1
+169,raw/color/Corn_(maize)___Northern_Leaf_Blight/67a78d0c-6fc8-423f-a50d-ca3f3ca386bd___RS_NLB 4238.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4238,3,Northern leaf blight,3,0.991,1,3,0.9958,1,3,0.9929,1,3,0.934,1
+170,raw/color/Corn_(maize)___Northern_Leaf_Blight/cb5c61df-e4de-4667-88d2-85b43d708b59___RS_NLB 4075.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4075,3,Northern leaf blight,3,0.9981,1,3,0.9968,1,3,0.9922,1,3,0.9954,1
+171,raw/color/Corn_(maize)___Northern_Leaf_Blight/fc19258c-634e-4cc0-b6cf-0144c550ed80___RS_NLB 3834 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3834,3,Northern leaf blight,3,0.9756,1,3,0.8774,1,3,0.9768,1,1,0.6459,0
+172,raw/color/Corn_(maize)___Northern_Leaf_Blight/6e9d79b9-3d43-4e52-86b9-e131d62407ec___RS_NLB 3743.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3743,3,Northern leaf blight,3,0.9994,1,3,0.9965,1,3,0.9985,1,3,0.9956,1
+173,raw/color/Corn_(maize)___Northern_Leaf_Blight/5a7153bc-6cad-4b5d-8ee1-23fdba51ab2d___RS_NLB 4219.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4219,3,Northern leaf blight,3,0.9999,1,3,0.9974,1,3,0.9996,1,3,0.9967,1
+174,raw/color/Corn_(maize)___Northern_Leaf_Blight/38b794a9-d3c7-4861-9cff-4465ed936f48___RS_NLB 3948.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3948,3,Northern leaf blight,3,0.9595,1,3,0.9972,1,3,0.9977,1,3,0.9725,1
+175,raw/color/Corn_(maize)___Northern_Leaf_Blight/47e485da-d2e2-440f-ab6a-b17bcb0a83cb___RS_NLB 0808.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0808,3,Northern leaf blight,3,0.9934,1,3,0.987,1,3,0.9664,1,3,0.9865,1
+176,raw/color/Corn_(maize)___Northern_Leaf_Blight/c8065a64-9129-4730-aada-3e531e1a8b25___RS_NLB 4190.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4190,3,Northern leaf blight,3,0.9958,1,3,0.9651,1,3,0.9953,1,3,0.9875,1
+177,raw/color/Corn_(maize)___Northern_Leaf_Blight/fd4eff3c-6bfb-42ad-bc34-5ae0f7e30c0f___RS_NLB 0769.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0769,3,Northern leaf blight,3,0.9991,1,3,0.9977,1,3,0.9988,1,3,0.9954,1
+178,raw/color/Corn_(maize)___Northern_Leaf_Blight/25d61835-1eda-4e54-b316-a0993c72f919___RS_NLB 3918.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3918,3,Northern leaf blight,2,0.6958,0,3,0.9908,1,3,0.8046,1,3,0.91,1
+179,raw/color/Corn_(maize)___Northern_Leaf_Blight/cd2c4993-7fe9-42dc-a96e-7a8892f4b2d8___RS_NLB 3834 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3834,3,Northern leaf blight,3,0.4886,1,3,0.9948,1,2,0.8043,0,3,0.9456,1
+180,raw/color/Corn_(maize)___Northern_Leaf_Blight/f38dbeb3-7140-4470-911f-7545b495776f___RS_NLB 3473.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3473,3,Northern leaf blight,3,0.9997,1,3,0.9981,1,3,0.9999,1,3,0.9958,1
+181,raw/color/Corn_(maize)___Northern_Leaf_Blight/34ae03ee-4314-47b1-a568-f3537bc2afba___RS_NLB 3672.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3672,3,Northern leaf blight,3,0.939,1,3,0.9911,1,3,0.9611,1,3,0.9874,1
+182,raw/color/Corn_(maize)___Northern_Leaf_Blight/2b2f19f2-757c-47a0-a519-4cec0095a840___RS_NLB 3708.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3708,3,Northern leaf blight,3,0.9905,1,3,0.9952,1,3,0.9961,1,3,0.9967,1
+183,raw/color/Corn_(maize)___Northern_Leaf_Blight/e7510f80-69fa-49d3-b6c5-037a43c0622a___RS_NLB 3570.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3570,3,Northern leaf blight,3,0.9903,1,3,0.9968,1,3,0.998,1,3,0.9954,1
+184,raw/color/Corn_(maize)___Northern_Leaf_Blight/4fb94993-2201-4b0f-bd6f-864b76774df8___RS_NLB 3835.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3835,3,Northern leaf blight,3,0.9476,1,3,0.998,1,3,0.9785,1,3,0.9778,1
+185,raw/color/Corn_(maize)___Northern_Leaf_Blight/674c432b-e349-45e5-9261-c04478409834___RS_NLB 3963 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3963,3,Northern leaf blight,3,0.9526,1,3,0.9928,1,3,0.9872,1,3,0.9796,1
+186,raw/color/Corn_(maize)___Northern_Leaf_Blight/b84feecb-e6b0-44e2-a1eb-7be061ac28b3___RS_NLB 4079.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4079,3,Northern leaf blight,3,0.9989,1,3,0.9963,1,3,0.9984,1,3,0.9962,1
+187,raw/color/Corn_(maize)___Northern_Leaf_Blight/571d15d7-e0eb-43f4-aca7-abcdcf1e80a5___RS_NLB 4213.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4213,3,Northern leaf blight,3,0.999,1,3,0.9963,1,3,0.9994,1,3,0.9966,1
+188,raw/color/Corn_(maize)___Northern_Leaf_Blight/ee389c10-aaf2-42d5-bd7e-aabfb9acd42b___RS_NLB 4183.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4183,3,Northern leaf blight,3,0.9996,1,3,0.9975,1,3,0.9998,1,3,0.9941,1
+189,raw/color/Corn_(maize)___Northern_Leaf_Blight/0b002029-36c3-4ef4-b46c-29e45bf486d4___RS_NLB 0819.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0819,3,Northern leaf blight,3,0.9983,1,3,0.9981,1,3,0.9977,1,3,0.9914,1
+190,raw/color/Corn_(maize)___Northern_Leaf_Blight/d3e6dd24-b056-4371-90c9-ee41bdbfbe71___RS_NLB 3788 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3788,3,Northern leaf blight,3,0.8945,1,3,0.9965,1,3,0.974,1,3,0.9433,1
+191,raw/color/Corn_(maize)___Northern_Leaf_Blight/c820ac4f-54d2-4046-bb70-b53fa649f648___RS_NLB 3680.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3680,3,Northern leaf blight,3,0.9951,1,3,0.995,1,3,0.9971,1,3,0.9933,1
+192,raw/color/Corn_(maize)___Northern_Leaf_Blight/5c339413-2b34-4c09-8343-c88e216a29eb___RS_NLB 4193.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4193,3,Northern leaf blight,3,0.9979,1,3,0.995,1,3,0.9912,1,3,0.9846,1
+193,raw/color/Corn_(maize)___Northern_Leaf_Blight/1048748e-af83-48d0-ac54-2956ba4dc2e0___RS_NLB 4024.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4024,3,Northern leaf blight,3,0.9847,1,3,0.9964,1,3,0.9952,1,3,0.9875,1
+194,raw/color/Corn_(maize)___Northern_Leaf_Blight/e60c841c-2a10-4a27-a2e9-2604fb9ead83___RS_NLB 4192.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4192,3,Northern leaf blight,3,0.9642,1,3,0.9743,1,3,0.9618,1,3,0.9727,1
+195,raw/color/Corn_(maize)___Northern_Leaf_Blight/ee4269d5-9492-4863-a283-17396a086e0d___RS_NLB 3672 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3672,3,Northern leaf blight,3,0.9883,1,3,0.9962,1,3,0.9947,1,3,0.9955,1
+196,raw/color/Corn_(maize)___Northern_Leaf_Blight/39facd4b-a088-4d14-8261-5e54beabc108___RS_NLB 4201.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4201,3,Northern leaf blight,3,0.9994,1,3,0.9981,1,3,0.9997,1,3,0.9931,1
+197,raw/color/Corn_(maize)___Northern_Leaf_Blight/fc6b2569-68e4-49cc-bd4b-c27e037bd3c9___RS_NLB 3806.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3806,3,Northern leaf blight,2,0.601,0,3,0.5998,1,3,0.7968,1,3,0.6601,1
+198,raw/color/Corn_(maize)___Northern_Leaf_Blight/73cacf2f-57c4-4947-ae9b-69a9931d068c___RS_NLB 3910.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3910,3,Northern leaf blight,3,0.9308,1,3,0.998,1,3,0.9994,1,3,0.9834,1
+199,raw/color/Corn_(maize)___Northern_Leaf_Blight/9f9d4aba-57b8-4c76-9d3f-f029e1728461___RS_NLB 4135.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4135,3,Northern leaf blight,3,0.9867,1,3,0.998,1,3,0.9944,1,3,0.9928,1
+200,raw/color/Corn_(maize)___Northern_Leaf_Blight/5cfb5a57-6c25-41a8-b953-a8f8c11b5665___RS_NLB 4134.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4134,3,Northern leaf blight,3,0.9948,1,3,0.9981,1,3,0.9935,1,3,0.9934,1
+201,raw/color/Corn_(maize)___Northern_Leaf_Blight/b8313909-4b3a-4d5e-9d9b-616e5749bf3d___RS_NLB 4086.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4086,3,Northern leaf blight,3,0.984,1,3,0.9967,1,3,0.9975,1,3,0.9967,1
+202,raw/color/Corn_(maize)___Northern_Leaf_Blight/15484387-5b5e-4248-928b-f5d4c98e8133___RS_NLB 3479.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3479,3,Northern leaf blight,3,0.9996,1,3,0.9954,1,3,0.9989,1,3,0.9813,1
+203,raw/color/Corn_(maize)___Northern_Leaf_Blight/c8132bc8-730e-4920-a9f2-a0d05985d3dd___RS_NLB 0801.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0801,3,Northern leaf blight,3,0.9994,1,3,0.9982,1,3,0.9997,1,3,0.9873,1
+204,raw/color/Corn_(maize)___Northern_Leaf_Blight/00a55069-3fa3-405b-8d87-4d3408a6ed98___RS_NLB 3645.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3645,3,Northern leaf blight,3,0.9991,1,3,0.9982,1,3,0.9996,1,3,0.9945,1
+205,raw/color/Corn_(maize)___Northern_Leaf_Blight/a2dfefdf-9983-46a3-b6b2-8a0aebbf390e___RS_NLB 4147 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4147,3,Northern leaf blight,3,0.9825,1,3,0.993,1,3,0.9917,1,3,0.9815,1
+206,raw/color/Corn_(maize)___Northern_Leaf_Blight/b4c32f6a-4be5-463d-9616-48f4d999a310___RS_NLB 3693.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3693,3,Northern leaf blight,3,0.9745,1,3,0.9953,1,3,0.9835,1,3,0.9965,1
+207,raw/color/Corn_(maize)___Northern_Leaf_Blight/053eadf4-34ce-4bdb-8dd8-b75f5d572583___RS_NLB 3788.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3788,3,Northern leaf blight,3,0.9702,1,3,0.9959,1,3,0.9959,1,3,0.9821,1
+208,raw/color/Corn_(maize)___Northern_Leaf_Blight/4f18b762-1a20-4367-bce3-41a58620a6d2___RS_NLB 4269.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4269,3,Northern leaf blight,3,0.9903,1,3,0.9951,1,3,0.9662,1,3,0.9565,1
+209,raw/color/Corn_(maize)___Northern_Leaf_Blight/82627249-dfdd-4afc-aa5a-6653a6d68824___RS_NLB 3954 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3954,3,Northern leaf blight,3,0.9989,1,3,0.9978,1,3,0.9881,1,3,0.9899,1
+210,raw/color/Corn_(maize)___Northern_Leaf_Blight/de06fdbb-04cf-4e7b-9e1d-6162f11b3dea___RS_NLB 3481.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3481,3,Northern leaf blight,3,0.75,1,3,0.9969,1,3,0.7252,1,3,0.9807,1
+211,raw/color/Corn_(maize)___Northern_Leaf_Blight/e8fe9001-df63-40de-bc41-fc250863a705___RS_NLB 4205.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4205,3,Northern leaf blight,3,0.9987,1,3,0.998,1,3,0.9997,1,3,0.9953,1
+212,raw/color/Corn_(maize)___Northern_Leaf_Blight/07d88aa9-1c25-46c9-a48a-85db9d970905___RS_NLB 3976.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3976,3,Northern leaf blight,3,0.7973,1,3,0.9971,1,3,0.9848,1,3,0.9854,1
+213,raw/color/Corn_(maize)___Northern_Leaf_Blight/3a0c570b-dfd1-4681-97be-658151e7279f___RS_NLB 4099.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4099,3,Northern leaf blight,3,0.9803,1,3,0.9919,1,3,0.9589,1,3,0.9793,1
+214,raw/color/Corn_(maize)___Northern_Leaf_Blight/bd00b453-4675-428d-ad49-ade22d21ae9d___RS_NLB 3787.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3787,3,Northern leaf blight,2,0.7763,0,3,0.9639,1,3,0.5164,1,3,0.7601,1
+215,raw/color/Corn_(maize)___Northern_Leaf_Blight/28b85992-4e5f-4330-aea3-94c6fb9ed845___RS_NLB 3701.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3701,3,Northern leaf blight,3,0.9973,1,3,0.9973,1,3,0.9992,1,3,0.9923,1
+216,raw/color/Corn_(maize)___Northern_Leaf_Blight/e468a247-3cc3-414b-8d9b-efde65b2aad6___RS_NLB 3937.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3937,3,Northern leaf blight,2,0.7867,0,3,0.9788,1,2,0.533,0,3,0.9643,1
+217,raw/color/Corn_(maize)___Northern_Leaf_Blight/ebc76210-8a22-44bc-8ef4-ff8c12357398___RS_NLB 4101.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4101,3,Northern leaf blight,3,0.999,1,3,0.9982,1,3,0.998,1,3,0.9853,1
+218,raw/color/Corn_(maize)___Northern_Leaf_Blight/78a41efa-70c1-44d3-bf24-d8f873e863b3___RS_NLB 3676.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3676,3,Northern leaf blight,3,0.9834,1,3,0.9973,1,3,0.9989,1,3,0.9921,1
+219,raw/color/Corn_(maize)___Northern_Leaf_Blight/72bbfeba-b355-47d3-aa0e-3c9a148575aa___RS_NLB 3912.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3912,3,Northern leaf blight,3,0.666,1,3,0.9955,1,3,0.5295,1,3,0.9726,1
+220,raw/color/Corn_(maize)___Northern_Leaf_Blight/54cac376-96d8-4029-91a5-935cd1c8d24b___RS_NLB 3845.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3845,3,Northern leaf blight,3,0.9444,1,3,0.9869,1,3,0.9666,1,3,0.988,1
+221,raw/color/Corn_(maize)___Northern_Leaf_Blight/48d6bed0-2514-4d2a-b207-ebff452a62a8___RS_NLB 4269 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4269,3,Northern leaf blight,3,0.9896,1,3,0.9916,1,3,0.9754,1,3,0.9776,1
+222,raw/color/Corn_(maize)___Northern_Leaf_Blight/506d1785-00e5-476a-94e1-a3e96dd22cb5___RS_NLB 3739.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3739,3,Northern leaf blight,3,0.9996,1,3,0.9973,1,3,0.9986,1,3,0.9645,1
+223,raw/color/Corn_(maize)___Northern_Leaf_Blight/bfe59dc5-c1fd-4fb0-8c6f-ed9b1d9da11b___RS_NLB 0786.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0786,3,Northern leaf blight,3,0.9931,1,3,0.9974,1,3,0.9943,1,3,0.9887,1
+224,raw/color/Corn_(maize)___Northern_Leaf_Blight/58392979-d178-4238-816f-b1e40e216188___RS_NLB 3843.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3843,3,Northern leaf blight,3,0.9538,1,3,0.994,1,3,0.9557,1,3,0.996,1
+225,raw/color/Corn_(maize)___Northern_Leaf_Blight/cebcbe6b-0ed3-4397-b94a-bd40ab1094e7___RS_NLB 3698.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3698,3,Northern leaf blight,3,0.5775,1,3,0.9977,1,3,0.6943,1,3,0.9941,1
+226,raw/color/Corn_(maize)___Northern_Leaf_Blight/cbd7b12a-7a46-4493-bba9-4712c54a3657___RS_NLB 3700.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3700,3,Northern leaf blight,3,0.9681,1,3,0.9953,1,3,0.9833,1,3,0.9879,1
+227,raw/color/Corn_(maize)___Northern_Leaf_Blight/eaf93f13-37be-489a-9405-b7602bf59f8a___RS_NLB 3963 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3963,3,Northern leaf blight,2,0.5793,0,3,0.9971,1,3,0.9679,1,3,0.9366,1
+228,raw/color/Corn_(maize)___Northern_Leaf_Blight/cff04564-1693-49ef-b5c0-6bbe4ff92d6b___RS_NLB 3475.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3475,3,Northern leaf blight,3,0.9981,1,3,0.9984,1,3,0.9977,1,3,0.9963,1
+229,raw/color/Corn_(maize)___Northern_Leaf_Blight/1d5e0e56-5aa0-4c7b-9edf-e7a51110e6c4___RS_NLB 4113.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4113,3,Northern leaf blight,3,0.9858,1,3,0.9973,1,3,0.998,1,3,0.989,1
+230,raw/color/Corn_(maize)___Northern_Leaf_Blight/b525d51d-7e0b-4999-ae36-272ddd899fbb___RS_NLB 3737.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3737,3,Northern leaf blight,3,0.985,1,3,0.7713,1,3,0.9846,1,3,0.8522,1
+231,raw/color/Corn_(maize)___Northern_Leaf_Blight/14734668-ea31-458a-81dd-da6b177c4d26___RS_NLB 3694.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3694,3,Northern leaf blight,3,0.9912,1,3,0.9971,1,3,0.9966,1,3,0.9961,1
+232,raw/color/Corn_(maize)___Northern_Leaf_Blight/f2486598-1ee4-4fde-9d9a-5684f2cbdae3___RS_NLB 3784.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3784,3,Northern leaf blight,2,0.6285,0,3,0.9979,1,3,0.9317,1,3,0.9649,1
+233,raw/color/Corn_(maize)___Northern_Leaf_Blight/ba97ee35-01d7-4cb4-a44c-913c329ca328___RS_NLB 4149.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4149,3,Northern leaf blight,3,0.9935,1,3,0.9978,1,3,0.9988,1,3,0.9953,1
+234,raw/color/Corn_(maize)___Northern_Leaf_Blight/89faef04-7b28-41bc-a910-d89890f028d1___RS_NLB 0795.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0795,3,Northern leaf blight,3,0.9991,1,3,0.9969,1,3,0.9989,1,3,0.9921,1
+235,raw/color/Corn_(maize)___Northern_Leaf_Blight/11e65380-6628-446b-91af-ae42d998d5ff___RS_NLB 4220.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4220,3,Northern leaf blight,3,0.9995,1,3,0.9986,1,3,0.9989,1,3,0.994,1
+236,raw/color/Corn_(maize)___Northern_Leaf_Blight/7e166c87-7c2a-4469-bd43-b5782f740700___RS_NLB 3837.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3837,3,Northern leaf blight,3,0.9604,1,3,0.9846,1,3,0.9733,1,3,0.9881,1
+237,raw/color/Corn_(maize)___Northern_Leaf_Blight/5e1b2b72-fe1d-4bf2-a5ed-b3a013ffabe9___RS_NLB 3696.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3696,3,Northern leaf blight,3,0.9998,1,3,0.9931,1,3,0.9983,1,3,0.9937,1
+238,raw/color/Corn_(maize)___Northern_Leaf_Blight/9f0cbfae-ce1e-48c7-8fdc-496c57e4d9d0___RS_NLB 4153.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4153,3,Northern leaf blight,3,0.9992,1,3,0.9967,1,3,1.0,1,3,0.9914,1
+239,raw/color/Corn_(maize)___Northern_Leaf_Blight/05a7db2d-66b0-4a03-baad-730d04226aba___RS_NLB 4051.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4051,3,Northern leaf blight,3,0.9938,1,3,0.997,1,3,0.9875,1,3,0.9826,1
+240,raw/color/Corn_(maize)___Northern_Leaf_Blight/5ea8975f-1cb5-4452-b04b-1f63453d1e2f___RS_NLB 3803.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3803,3,Northern leaf blight,3,0.8854,1,3,0.9762,1,3,0.9754,1,3,0.9258,1
+241,raw/color/Corn_(maize)___Northern_Leaf_Blight/c65c728d-d83d-4bd5-ba44-c27fa1adb9c8___RS_NLB 4052.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4052,3,Northern leaf blight,3,0.9859,1,3,0.649,1,3,0.8705,1,3,0.7362,1
+242,raw/color/Corn_(maize)___Northern_Leaf_Blight/b7006121-2aa1-4f79-a5e2-e731a1c1eb60___RS_NLB 4093.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4093,3,Northern leaf blight,3,0.539,1,3,0.9959,1,3,0.8885,1,3,0.9717,1
+243,raw/color/Corn_(maize)___Northern_Leaf_Blight/7f79300d-eb62-4e8d-8eeb-6c6097afea01___RS_NLB 4045 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4045,3,Northern leaf blight,3,0.601,1,3,0.9705,1,3,0.6328,1,3,0.8049,1
+244,raw/color/Corn_(maize)___Northern_Leaf_Blight/75bae5d9-4007-4f94-94f9-7fc9e7fd4ad5___RS_NLB 4132.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4132,3,Northern leaf blight,3,0.9927,1,3,0.9977,1,3,0.9991,1,3,0.9909,1
+245,raw/color/Corn_(maize)___Northern_Leaf_Blight/9a16ff5e-7227-4739-8e42-f1bc3e478acf___RS_NLB 3699.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3699,3,Northern leaf blight,3,0.9996,1,3,0.9983,1,3,0.999,1,3,0.9966,1
+246,raw/color/Corn_(maize)___Northern_Leaf_Blight/96ad24f7-d865-433f-b3ef-798ed8cc78f1___RS_NLB 3819 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3819,3,Northern leaf blight,3,0.9941,1,3,0.9981,1,3,0.9902,1,3,0.9878,1
+247,raw/color/Corn_(maize)___Northern_Leaf_Blight/a74f0a0e-7067-4e6d-9030-d576034f1736___RS_NLB  4508 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb  4508,3,Northern leaf blight,2,0.8488,0,3,0.9174,1,3,0.7351,1,3,0.7476,1
+248,raw/color/Corn_(maize)___Northern_Leaf_Blight/ce4627e8-f9b6-4b61-87e0-d168ad43b265___RS_NLB 3607.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3607,3,Northern leaf blight,3,0.9912,1,3,0.9975,1,3,0.9929,1,3,0.995,1
+249,raw/color/Corn_(maize)___Northern_Leaf_Blight/5d3b81a4-890c-4792-a96a-66f19cf44750___RS_NLB 3883.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3883,3,Northern leaf blight,3,0.5926,1,3,0.9957,1,3,0.6517,1,3,0.9436,1
+250,raw/color/Corn_(maize)___Northern_Leaf_Blight/a3b588f0-1c34-4a1e-ad47-c2202a896173___RS_NLB 3834.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3834,3,Northern leaf blight,3,0.9816,1,3,0.9691,1,3,0.9807,1,3,0.9383,1
+251,raw/color/Corn_(maize)___Northern_Leaf_Blight/34c5e998-0704-44f3-9427-f49687dab175___RS_NLB  4508 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb  4508,3,Northern leaf blight,2,0.82,0,3,0.5211,1,2,0.8145,0,3,0.6229,1
+252,raw/color/Corn_(maize)___Northern_Leaf_Blight/63d75f8e-ad04-46d0-bc14-9c40a6961a80___RS_NLB 4185.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4185,3,Northern leaf blight,3,0.9984,1,3,0.9984,1,3,0.9995,1,3,0.9961,1
+253,raw/color/Corn_(maize)___Northern_Leaf_Blight/14c0cb10-f1bc-49d5-b03e-65a81805140c___RS_NLB 3826.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3826,3,Northern leaf blight,3,0.9982,1,3,0.9977,1,3,0.9952,1,3,0.99,1
+254,raw/color/Corn_(maize)___Northern_Leaf_Blight/b8dc4415-0b18-441b-af91-2d7741539b5d___RS_NLB 3514.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3514,3,Northern leaf blight,3,0.9938,1,3,0.9692,1,3,0.9949,1,3,0.9909,1
+255,raw/color/Corn_(maize)___Northern_Leaf_Blight/e15e053c-4b0a-48a3-a622-c2395bd93b64___RS_NLB 4008.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4008,3,Northern leaf blight,3,0.9859,1,3,0.998,1,3,0.9784,1,3,0.9935,1
+256,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2651.JPG,Corn_(maize)___Common_rust_:::rs_rust 2651,1,Common rust,1,0.9807,1,1,0.9996,1,1,0.978,1,1,0.9991,1
+257,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2302.JPG,Corn_(maize)___Common_rust_:::rs_rust 2302,1,Common rust,1,0.9928,1,1,0.9996,1,1,0.9993,1,1,0.999,1
+258,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1780.JPG,Corn_(maize)___Common_rust_:::rs_rust 1780,1,Common rust,1,0.9996,1,1,0.9997,1,1,0.9974,1,1,0.9993,1
+259,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2755.JPG,Corn_(maize)___Common_rust_:::rs_rust 2755,1,Common rust,1,0.9998,1,1,0.9996,1,1,0.9997,1,1,0.9994,1
+260,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2142.JPG,Corn_(maize)___Common_rust_:::rs_rust 2142,1,Common rust,1,0.9878,1,1,0.9994,1,1,0.9982,1,1,0.9989,1
+261,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1680.JPG,Corn_(maize)___Common_rust_:::rs_rust 1680,1,Common rust,1,0.9914,1,1,0.9992,1,1,0.9993,1,1,0.9973,1
+262,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2169.JPG,Corn_(maize)___Common_rust_:::rs_rust 2169,1,Common rust,1,0.9934,1,1,0.9995,1,1,0.9925,1,1,0.9982,1
+263,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2603.JPG,Corn_(maize)___Common_rust_:::rs_rust 2603,1,Common rust,1,0.9999,1,1,0.9996,1,1,0.9999,1,1,0.9994,1
+264,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2741.JPG,Corn_(maize)___Common_rust_:::rs_rust 2741,1,Common rust,1,0.9999,1,1,0.9997,1,1,0.9998,1,1,0.9994,1
+265,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2229.JPG,Corn_(maize)___Common_rust_:::rs_rust 2229,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9996,1,1,0.9994,1
+266,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1709.JPG,Corn_(maize)___Common_rust_:::rs_rust 1709,1,Common rust,1,0.9999,1,1,0.9997,1,1,0.9998,1,1,0.9993,1
+267,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1870.JPG,Corn_(maize)___Common_rust_:::rs_rust 1870,1,Common rust,1,0.9986,1,1,0.9996,1,1,0.9988,1,1,0.9994,1
+268,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1986.JPG,Corn_(maize)___Common_rust_:::rs_rust 1986,1,Common rust,1,0.9996,1,1,0.9994,1,1,0.9987,1,1,0.9995,1
+269,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1696.JPG,Corn_(maize)___Common_rust_:::rs_rust 1696,1,Common rust,1,0.9995,1,1,0.9997,1,1,0.9996,1,1,0.9993,1
+270,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2383.JPG,Corn_(maize)___Common_rust_:::rs_rust 2383,1,Common rust,1,0.9993,1,1,0.9996,1,1,0.9996,1,1,0.9991,1
+271,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2608.JPG,Corn_(maize)___Common_rust_:::rs_rust 2608,1,Common rust,1,0.9984,1,1,0.9997,1,1,0.9995,1,1,0.9994,1
+272,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1889.JPG,Corn_(maize)___Common_rust_:::rs_rust 1889,1,Common rust,1,0.9999,1,1,0.9997,1,1,1.0,1,1,0.9995,1
+273,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2618.JPG,Corn_(maize)___Common_rust_:::rs_rust 2618,1,Common rust,1,0.9968,1,1,0.9997,1,1,0.9939,1,1,0.9993,1
+274,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2313.JPG,Corn_(maize)___Common_rust_:::rs_rust 2313,1,Common rust,1,0.9987,1,1,0.9997,1,1,0.9976,1,1,0.9994,1
+275,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2327.JPG,Corn_(maize)___Common_rust_:::rs_rust 2327,1,Common rust,1,0.9985,1,1,0.9994,1,1,0.9986,1,1,0.9991,1
+276,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2668.JPG,Corn_(maize)___Common_rust_:::rs_rust 2668,1,Common rust,1,0.9998,1,1,0.9995,1,1,0.9999,1,1,0.9995,1
+277,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2544.JPG,Corn_(maize)___Common_rust_:::rs_rust 2544,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9997,1,1,0.9993,1
+278,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2211.JPG,Corn_(maize)___Common_rust_:::rs_rust 2211,1,Common rust,1,0.996,1,1,0.9996,1,1,0.9953,1,1,0.9991,1
+279,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2535.JPG,Corn_(maize)___Common_rust_:::rs_rust 2535,1,Common rust,1,0.9989,1,1,0.9997,1,1,0.9977,1,1,0.9993,1
+280,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2249.JPG,Corn_(maize)___Common_rust_:::rs_rust 2249,1,Common rust,1,0.9951,1,1,0.9996,1,1,0.9989,1,1,0.9993,1
+281,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1712.JPG,Corn_(maize)___Common_rust_:::rs_rust 1712,1,Common rust,1,0.9999,1,1,0.9996,1,1,0.9999,1,1,0.9993,1
+282,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1782.JPG,Corn_(maize)___Common_rust_:::rs_rust 1782,1,Common rust,1,0.9989,1,1,0.9997,1,1,0.9962,1,1,0.9994,1
+283,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2559.JPG,Corn_(maize)___Common_rust_:::rs_rust 2559,1,Common rust,1,0.9994,1,1,0.9996,1,1,0.9993,1,1,0.9993,1
+284,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2766.JPG,Corn_(maize)___Common_rust_:::rs_rust 2766,1,Common rust,1,0.9464,1,1,0.9993,1,1,0.9481,1,1,0.9991,1
+285,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1620.JPG,Corn_(maize)___Common_rust_:::rs_rust 1620,1,Common rust,1,0.998,1,1,0.9996,1,1,0.9993,1,1,0.9993,1
+286,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2606.JPG,Corn_(maize)___Common_rust_:::rs_rust 2606,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9998,1,1,0.9995,1
+287,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1999.JPG,Corn_(maize)___Common_rust_:::rs_rust 1999,1,Common rust,1,0.9982,1,1,0.9996,1,1,0.9994,1,1,0.9994,1
+288,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1827.JPG,Corn_(maize)___Common_rust_:::rs_rust 1827,1,Common rust,1,0.9458,1,1,0.999,1,1,0.9973,1,1,0.999,1
+289,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2303.JPG,Corn_(maize)___Common_rust_:::rs_rust 2303,1,Common rust,1,0.9985,1,1,0.9997,1,1,0.9971,1,1,0.999,1
+290,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2749.JPG,Corn_(maize)___Common_rust_:::rs_rust 2749,1,Common rust,1,0.9981,1,1,0.9997,1,1,0.9979,1,1,0.9992,1
+291,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2760.JPG,Corn_(maize)___Common_rust_:::rs_rust 2760,1,Common rust,1,0.9188,1,1,0.9993,1,1,0.868,1,1,0.9989,1
+292,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2683.JPG,Corn_(maize)___Common_rust_:::rs_rust 2683,1,Common rust,1,0.9994,1,1,0.9997,1,1,0.9998,1,1,0.9994,1
+293,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1632.JPG,Corn_(maize)___Common_rust_:::rs_rust 1632,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9999,1,1,0.999,1
+294,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1834.JPG,Corn_(maize)___Common_rust_:::rs_rust 1834,1,Common rust,1,0.9999,1,1,0.9996,1,1,0.9997,1,1,0.9994,1
+295,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2690.JPG,Corn_(maize)___Common_rust_:::rs_rust 2690,1,Common rust,1,0.9997,1,1,0.9996,1,1,0.9997,1,1,0.9993,1
+296,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2078.JPG,Corn_(maize)___Common_rust_:::rs_rust 2078,1,Common rust,1,0.9993,1,1,0.9996,1,1,0.9999,1,1,0.9993,1
+297,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1669.JPG,Corn_(maize)___Common_rust_:::rs_rust 1669,1,Common rust,1,0.9986,1,1,0.9996,1,1,0.9993,1,1,0.9992,1
+298,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2768.JPG,Corn_(maize)___Common_rust_:::rs_rust 2768,1,Common rust,1,0.9859,1,1,0.9997,1,1,0.7958,1,1,0.9989,1
+299,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1893.JPG,Corn_(maize)___Common_rust_:::rs_rust 1893,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9998,1,1,0.9994,1
+300,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2440.JPG,Corn_(maize)___Common_rust_:::rs_rust 2440,1,Common rust,1,0.999,1,1,0.9997,1,1,0.9993,1,1,0.9995,1
+301,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2609.JPG,Corn_(maize)___Common_rust_:::rs_rust 2609,1,Common rust,1,0.9997,1,1,0.9996,1,1,0.9996,1,1,0.9993,1
+302,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2128.JPG,Corn_(maize)___Common_rust_:::rs_rust 2128,1,Common rust,1,0.9985,1,1,0.9995,1,1,0.9988,1,1,0.9993,1
+303,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2296.JPG,Corn_(maize)___Common_rust_:::rs_rust 2296,1,Common rust,1,0.9633,1,1,0.9993,1,1,0.987,1,1,0.999,1
+304,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1665.JPG,Corn_(maize)___Common_rust_:::rs_rust 1665,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9996,1,1,0.9992,1
+305,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2730.JPG,Corn_(maize)___Common_rust_:::rs_rust 2730,1,Common rust,1,1.0,1,1,0.9997,1,1,0.9988,1,1,0.9994,1
+306,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2105.JPG,Corn_(maize)___Common_rust_:::rs_rust 2105,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9992,1,1,0.9993,1
+307,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2393.JPG,Corn_(maize)___Common_rust_:::rs_rust 2393,1,Common rust,1,0.9989,1,1,0.9996,1,1,0.998,1,1,0.9988,1
+308,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2769.JPG,Corn_(maize)___Common_rust_:::rs_rust 2769,1,Common rust,3,0.5175,0,1,0.9989,1,1,0.7673,1,1,0.9381,1
+309,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2404.JPG,Corn_(maize)___Common_rust_:::rs_rust 2404,1,Common rust,1,0.9989,1,1,0.9995,1,1,0.9988,1,1,0.9993,1
+310,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2289.JPG,Corn_(maize)___Common_rust_:::rs_rust 2289,1,Common rust,1,0.978,1,1,0.9997,1,1,0.9889,1,1,0.9993,1
+311,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2044.JPG,Corn_(maize)___Common_rust_:::rs_rust 2044,1,Common rust,1,0.7197,1,1,0.9366,1,1,0.4782,1,1,0.9877,1
+312,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2053.JPG,Corn_(maize)___Common_rust_:::rs_rust 2053,1,Common rust,1,0.9983,1,1,0.9997,1,1,0.9984,1,1,0.9992,1
+313,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1610.JPG,Corn_(maize)___Common_rust_:::rs_rust 1610,1,Common rust,1,0.9992,1,1,0.9997,1,1,0.9978,1,1,0.9993,1
+314,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2282.JPG,Corn_(maize)___Common_rust_:::rs_rust 2282,1,Common rust,1,0.8883,1,1,0.9995,1,1,0.9848,1,1,0.9705,1
+315,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1688.JPG,Corn_(maize)___Common_rust_:::rs_rust 1688,1,Common rust,1,0.9169,1,1,0.9995,1,1,0.9822,1,1,0.9927,1
+316,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2447.JPG,Corn_(maize)___Common_rust_:::rs_rust 2447,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9997,1,1,0.9995,1
+317,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2180.JPG,Corn_(maize)___Common_rust_:::rs_rust 2180,1,Common rust,1,0.9969,1,1,0.9996,1,1,0.9975,1,1,0.9991,1
+318,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2045.JPG,Corn_(maize)___Common_rust_:::rs_rust 2045,1,Common rust,1,0.9978,1,1,0.9997,1,1,0.9987,1,1,0.9992,1
+319,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1686.JPG,Corn_(maize)___Common_rust_:::rs_rust 1686,1,Common rust,1,0.9914,1,1,0.9996,1,1,0.9944,1,1,0.9991,1
+320,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2590.JPG,Corn_(maize)___Common_rust_:::rs_rust 2590,1,Common rust,1,0.9633,1,1,0.9993,1,1,0.9723,1,1,0.9993,1
+321,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2422.JPG,Corn_(maize)___Common_rust_:::rs_rust 2422,1,Common rust,1,0.9995,1,1,0.9997,1,1,0.9989,1,1,0.9994,1
+322,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2499.JPG,Corn_(maize)___Common_rust_:::rs_rust 2499,1,Common rust,1,0.9995,1,1,0.9997,1,1,0.9996,1,1,0.9992,1
+323,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1907.JPG,Corn_(maize)___Common_rust_:::rs_rust 1907,1,Common rust,1,0.9995,1,1,0.9996,1,1,0.9994,1,1,0.999,1
+324,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2331.JPG,Corn_(maize)___Common_rust_:::rs_rust 2331,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9979,1,1,0.9992,1
+325,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2732.JPG,Corn_(maize)___Common_rust_:::rs_rust 2732,1,Common rust,1,0.9374,1,1,0.9996,1,1,0.9927,1,1,0.9972,1
+326,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2081.JPG,Corn_(maize)___Common_rust_:::rs_rust 2081,1,Common rust,1,0.9993,1,1,0.9995,1,1,0.9999,1,1,0.9993,1
+327,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1981.JPG,Corn_(maize)___Common_rust_:::rs_rust 1981,1,Common rust,1,0.9987,1,1,0.9995,1,1,0.9988,1,1,0.9989,1
+328,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2584.JPG,Corn_(maize)___Common_rust_:::rs_rust 2584,1,Common rust,1,0.9864,1,1,0.9996,1,1,0.9913,1,1,0.999,1
+329,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2163.JPG,Corn_(maize)___Common_rust_:::rs_rust 2163,1,Common rust,1,0.9892,1,1,0.9995,1,1,0.9919,1,1,0.9987,1
+330,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2189.JPG,Corn_(maize)___Common_rust_:::rs_rust 2189,1,Common rust,1,1.0,1,1,0.9997,1,1,0.9995,1,1,0.9994,1
+331,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1984.JPG,Corn_(maize)___Common_rust_:::rs_rust 1984,1,Common rust,1,1.0,1,1,0.9996,1,1,0.9998,1,1,0.9995,1
+332,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1786.JPG,Corn_(maize)___Common_rust_:::rs_rust 1786,1,Common rust,1,0.9919,1,1,0.9997,1,1,0.9912,1,1,0.9992,1
+333,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1910.JPG,Corn_(maize)___Common_rust_:::rs_rust 1910,1,Common rust,1,0.9997,1,1,0.9996,1,1,0.9992,1,1,0.999,1
+334,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2479.JPG,Corn_(maize)___Common_rust_:::rs_rust 2479,1,Common rust,1,0.9997,1,1,0.9996,1,1,0.9998,1,1,0.9994,1
+335,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2259.JPG,Corn_(maize)___Common_rust_:::rs_rust 2259,1,Common rust,1,0.9967,1,1,0.9996,1,1,0.9992,1,1,0.9992,1
+336,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2402.JPG,Corn_(maize)___Common_rust_:::rs_rust 2402,1,Common rust,1,0.9998,1,1,0.9996,1,1,0.9998,1,1,0.9993,1
+337,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2664.JPG,Corn_(maize)___Common_rust_:::rs_rust 2664,1,Common rust,1,0.9037,1,1,0.9993,1,1,0.9392,1,1,0.9983,1
+338,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1946.JPG,Corn_(maize)___Common_rust_:::rs_rust 1946,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9996,1,1,0.9993,1
+339,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1922.JPG,Corn_(maize)___Common_rust_:::rs_rust 1922,1,Common rust,1,0.9954,1,1,0.9996,1,1,0.9992,1,1,0.9923,1
+340,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2162.JPG,Corn_(maize)___Common_rust_:::rs_rust 2162,1,Common rust,1,0.9961,1,1,0.9995,1,1,0.9994,1,1,0.9972,1
+341,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2227.JPG,Corn_(maize)___Common_rust_:::rs_rust 2227,1,Common rust,1,0.9986,1,1,0.9995,1,1,0.9982,1,1,0.9993,1
+342,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1731.JPG,Corn_(maize)___Common_rust_:::rs_rust 1731,1,Common rust,1,0.9999,1,1,0.9996,1,1,0.9998,1,1,0.9989,1
+343,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1676.JPG,Corn_(maize)___Common_rust_:::rs_rust 1676,1,Common rust,1,0.9981,1,1,0.9996,1,1,0.9998,1,1,0.9993,1
+344,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2490.JPG,Corn_(maize)___Common_rust_:::rs_rust 2490,1,Common rust,1,0.9998,1,1,0.9996,1,1,1.0,1,1,0.9994,1
+345,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2428.JPG,Corn_(maize)___Common_rust_:::rs_rust 2428,1,Common rust,1,0.9999,1,1,0.9997,1,1,0.9988,1,1,0.998,1
+346,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2379.JPG,Corn_(maize)___Common_rust_:::rs_rust 2379,1,Common rust,1,0.999,1,1,0.9996,1,1,0.9998,1,1,0.9992,1
+347,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2007.JPG,Corn_(maize)___Common_rust_:::rs_rust 2007,1,Common rust,1,0.9992,1,1,0.9994,1,1,0.993,1,1,0.9987,1
+348,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1714.JPG,Corn_(maize)___Common_rust_:::rs_rust 1714,1,Common rust,1,0.9995,1,1,0.9997,1,1,0.9992,1,1,0.9994,1
+349,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2292.JPG,Corn_(maize)___Common_rust_:::rs_rust 2292,1,Common rust,1,0.9939,1,1,0.9996,1,1,0.9856,1,1,0.9993,1
+350,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2491.JPG,Corn_(maize)___Common_rust_:::rs_rust 2491,1,Common rust,1,0.9999,1,1,0.9997,1,1,0.9999,1,1,0.9994,1
+351,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2321.JPG,Corn_(maize)___Common_rust_:::rs_rust 2321,1,Common rust,1,0.9989,1,1,0.9995,1,1,0.998,1,1,0.9994,1
+352,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1790.JPG,Corn_(maize)___Common_rust_:::rs_rust 1790,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9999,1,1,0.9993,1
+353,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2560.JPG,Corn_(maize)___Common_rust_:::rs_rust 2560,1,Common rust,1,0.9997,1,1,0.9997,1,1,0.9996,1,1,0.9993,1
+354,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2552.JPG,Corn_(maize)___Common_rust_:::rs_rust 2552,1,Common rust,1,1.0,1,1,0.9997,1,1,0.9997,1,1,0.9994,1
+355,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1592.JPG,Corn_(maize)___Common_rust_:::rs_rust 1592,1,Common rust,1,0.9925,1,1,0.9995,1,1,0.9831,1,1,0.9992,1
+356,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2311.JPG,Corn_(maize)___Common_rust_:::rs_rust 2311,1,Common rust,1,0.9608,1,1,0.9994,1,1,0.8378,1,1,0.9983,1
+357,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2115.JPG,Corn_(maize)___Common_rust_:::rs_rust 2115,1,Common rust,1,0.9919,1,1,0.9994,1,1,0.9997,1,1,0.9989,1
+358,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2177.JPG,Corn_(maize)___Common_rust_:::rs_rust 2177,1,Common rust,1,0.9999,1,1,0.9996,1,1,0.9999,1,1,0.9994,1
+359,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2097.JPG,Corn_(maize)___Common_rust_:::rs_rust 2097,1,Common rust,1,0.9973,1,1,0.9994,1,1,0.9957,1,1,0.9994,1
+360,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2343.JPG,Corn_(maize)___Common_rust_:::rs_rust 2343,1,Common rust,1,0.9955,1,1,0.9996,1,1,0.9981,1,1,0.9991,1
+361,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1673.JPG,Corn_(maize)___Common_rust_:::rs_rust 1673,1,Common rust,1,0.9995,1,1,0.9996,1,1,0.9992,1,1,0.9991,1
+362,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1926.JPG,Corn_(maize)___Common_rust_:::rs_rust 1926,1,Common rust,1,0.9995,1,1,0.9994,1,1,0.9998,1,1,0.9986,1
+363,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1692.JPG,Corn_(maize)___Common_rust_:::rs_rust 1692,1,Common rust,1,0.9863,1,1,0.9995,1,1,0.9945,1,1,0.9374,1
+364,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2367.JPG,Corn_(maize)___Common_rust_:::rs_rust 2367,1,Common rust,1,0.9979,1,1,0.9996,1,1,0.997,1,1,0.9992,1
+365,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1784.JPG,Corn_(maize)___Common_rust_:::rs_rust 1784,1,Common rust,1,0.9984,1,1,0.9996,1,1,0.9966,1,1,0.9995,1
+366,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2228.JPG,Corn_(maize)___Common_rust_:::rs_rust 2228,1,Common rust,1,0.9978,1,1,0.9996,1,1,0.9983,1,1,0.9993,1
+367,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2605.JPG,Corn_(maize)___Common_rust_:::rs_rust 2605,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9997,1,1,0.9994,1
+368,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2074.JPG,Corn_(maize)___Common_rust_:::rs_rust 2074,1,Common rust,1,0.5979,1,1,0.9961,1,2,0.5089,0,1,0.9985,1
+369,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2192.JPG,Corn_(maize)___Common_rust_:::rs_rust 2192,1,Common rust,1,0.9979,1,1,0.9996,1,1,0.9998,1,1,0.9993,1
+370,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2182.JPG,Corn_(maize)___Common_rust_:::rs_rust 2182,1,Common rust,1,0.9959,1,1,0.9997,1,1,0.9985,1,1,0.9992,1
+371,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2639.JPG,Corn_(maize)___Common_rust_:::rs_rust 2639,1,Common rust,1,0.999,1,1,0.9996,1,1,0.9993,1,1,0.9994,1
+372,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2077.JPG,Corn_(maize)___Common_rust_:::rs_rust 2077,1,Common rust,1,0.9999,1,1,0.9996,1,1,0.9999,1,1,0.9995,1
+373,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1626.JPG,Corn_(maize)___Common_rust_:::rs_rust 1626,1,Common rust,1,0.9935,1,1,0.9996,1,1,0.9875,1,1,0.999,1
+374,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2126.JPG,Corn_(maize)___Common_rust_:::rs_rust 2126,1,Common rust,1,0.994,1,1,0.9997,1,1,0.9969,1,1,0.9994,1
+375,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2399.JPG,Corn_(maize)___Common_rust_:::rs_rust 2399,1,Common rust,1,0.9983,1,1,0.9996,1,1,0.9987,1,1,0.9991,1
+376,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2236.JPG,Corn_(maize)___Common_rust_:::rs_rust 2236,1,Common rust,1,0.9989,1,1,0.9997,1,1,0.998,1,1,0.9993,1
+377,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1702.JPG,Corn_(maize)___Common_rust_:::rs_rust 1702,1,Common rust,1,0.9999,1,1,0.9996,1,1,0.9999,1,1,0.9994,1
+378,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2580.JPG,Corn_(maize)___Common_rust_:::rs_rust 2580,1,Common rust,1,0.9993,1,1,0.9996,1,1,0.9997,1,1,0.9994,1
+379,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2642.JPG,Corn_(maize)___Common_rust_:::rs_rust 2642,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9994,1,1,0.9992,1
+380,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1811.JPG,Corn_(maize)___Common_rust_:::rs_rust 1811,1,Common rust,1,0.9961,1,1,0.9996,1,1,0.9983,1,1,0.9992,1
+381,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1867.JPG,Corn_(maize)___Common_rust_:::rs_rust 1867,1,Common rust,1,0.9995,1,1,0.9996,1,1,0.9996,1,1,0.9994,1
+382,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2701.JPG,Corn_(maize)___Common_rust_:::rs_rust 2701,1,Common rust,1,0.9992,1,1,0.9997,1,1,0.9985,1,1,0.9995,1
+383,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2319.JPG,Corn_(maize)___Common_rust_:::rs_rust 2319,1,Common rust,1,0.987,1,1,0.9996,1,1,0.9959,1,1,0.999,1
+384,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2304.JPG,Corn_(maize)___Common_rust_:::rs_rust 2304,1,Common rust,1,0.9553,1,1,0.9974,1,1,0.7648,1,1,0.9966,1
+385,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2266.JPG,Corn_(maize)___Common_rust_:::rs_rust 2266,1,Common rust,1,0.9984,1,1,0.9994,1,1,0.9992,1,1,0.9994,1
+386,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2260.JPG,Corn_(maize)___Common_rust_:::rs_rust 2260,1,Common rust,1,0.9991,1,1,0.9997,1,1,0.9994,1,1,0.9992,1
+387,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1795.JPG,Corn_(maize)___Common_rust_:::rs_rust 1795,1,Common rust,1,0.9986,1,1,0.9996,1,1,0.9989,1,1,0.9993,1
+388,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1965.JPG,Corn_(maize)___Common_rust_:::rs_rust 1965,1,Common rust,1,0.9999,1,1,0.9997,1,1,0.9999,1,1,0.9993,1
+389,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2109.JPG,Corn_(maize)___Common_rust_:::rs_rust 2109,1,Common rust,1,0.9983,1,1,0.9997,1,1,0.9986,1,1,0.9994,1
+390,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1982.JPG,Corn_(maize)___Common_rust_:::rs_rust 1982,1,Common rust,1,0.9997,1,1,0.9997,1,1,0.9998,1,1,0.9994,1
+391,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1842.JPG,Corn_(maize)___Common_rust_:::rs_rust 1842,1,Common rust,1,0.9994,1,1,0.9996,1,1,0.9964,1,1,0.9989,1
+392,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1850.JPG,Corn_(maize)___Common_rust_:::rs_rust 1850,1,Common rust,1,0.9993,1,1,0.9996,1,1,0.9991,1,1,0.9991,1
+393,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2339.JPG,Corn_(maize)___Common_rust_:::rs_rust 2339,1,Common rust,1,0.9788,1,1,0.9996,1,1,0.9658,1,1,0.9991,1
+394,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2102.JPG,Corn_(maize)___Common_rust_:::rs_rust 2102,1,Common rust,1,0.9926,1,1,0.9995,1,1,0.9956,1,1,0.9992,1
+395,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1835.JPG,Corn_(maize)___Common_rust_:::rs_rust 1835,1,Common rust,1,0.9966,1,1,0.9997,1,1,0.998,1,1,0.9992,1
+396,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1580.JPG,Corn_(maize)___Common_rust_:::rs_rust 1580,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9996,1,1,0.9992,1
+397,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2320.JPG,Corn_(maize)___Common_rust_:::rs_rust 2320,1,Common rust,1,0.9976,1,1,0.9997,1,1,0.9993,1,1,0.9993,1
+398,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2624.JPG,Corn_(maize)___Common_rust_:::rs_rust 2624,1,Common rust,1,0.9934,1,1,0.9996,1,1,0.9475,1,1,0.9992,1
+399,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2354.JPG,Corn_(maize)___Common_rust_:::rs_rust 2354,1,Common rust,1,0.9992,1,1,0.9996,1,1,0.9956,1,1,0.9993,1
+400,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2620.JPG,Corn_(maize)___Common_rust_:::rs_rust 2620,1,Common rust,1,0.9997,1,1,0.9997,1,1,0.9996,1,1,0.9995,1
+401,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1985.JPG,Corn_(maize)___Common_rust_:::rs_rust 1985,1,Common rust,1,0.9972,1,1,0.9997,1,1,0.991,1,1,0.985,1
+402,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1960.JPG,Corn_(maize)___Common_rust_:::rs_rust 1960,1,Common rust,1,0.9997,1,1,0.9997,1,1,0.9999,1,1,0.9994,1
+403,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2241.JPG,Corn_(maize)___Common_rust_:::rs_rust 2241,1,Common rust,1,0.9622,1,1,0.9996,1,1,0.9878,1,1,0.9991,1
+404,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2482.JPG,Corn_(maize)___Common_rust_:::rs_rust 2482,1,Common rust,1,0.9996,1,1,0.9997,1,1,0.9999,1,1,0.9995,1
+405,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2134.JPG,Corn_(maize)___Common_rust_:::rs_rust 2134,1,Common rust,1,1.0,1,1,0.9997,1,1,1.0,1,1,0.9994,1
+406,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2378.JPG,Corn_(maize)___Common_rust_:::rs_rust 2378,1,Common rust,1,0.9914,1,1,0.9996,1,1,0.9916,1,1,0.9994,1
+407,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1770.JPG,Corn_(maize)___Common_rust_:::rs_rust 1770,1,Common rust,1,0.6855,1,1,0.9997,1,1,0.9914,1,1,0.9899,1
+408,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2173.JPG,Corn_(maize)___Common_rust_:::rs_rust 2173,1,Common rust,1,0.9715,1,1,0.9996,1,1,0.9595,1,1,0.9979,1
+409,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2612.JPG,Corn_(maize)___Common_rust_:::rs_rust 2612,1,Common rust,1,0.9981,1,1,0.9997,1,1,0.9964,1,1,0.9994,1
+410,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2072.JPG,Corn_(maize)___Common_rust_:::rs_rust 2072,1,Common rust,1,0.9943,1,1,0.9996,1,1,0.9931,1,1,0.9183,1
+411,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1970.JPG,Corn_(maize)___Common_rust_:::rs_rust 1970,1,Common rust,1,0.9967,1,1,0.9997,1,1,0.9991,1,1,0.9987,1
+412,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2187.JPG,Corn_(maize)___Common_rust_:::rs_rust 2187,1,Common rust,1,0.9999,1,1,0.9996,1,1,0.9997,1,1,0.9994,1
+413,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1609.JPG,Corn_(maize)___Common_rust_:::rs_rust 1609,1,Common rust,1,0.9976,1,1,0.9996,1,1,0.9995,1,1,0.9985,1
+414,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1865.JPG,Corn_(maize)___Common_rust_:::rs_rust 1865,1,Common rust,1,0.991,1,1,0.9985,1,1,0.9964,1,1,0.9991,1
+415,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1809.JPG,Corn_(maize)___Common_rust_:::rs_rust 1809,1,Common rust,1,0.9707,1,1,0.9997,1,1,0.9968,1,1,0.9964,1
+416,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2336.JPG,Corn_(maize)___Common_rust_:::rs_rust 2336,1,Common rust,1,0.9937,1,1,0.9997,1,1,0.9972,1,1,0.9994,1
+417,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2681.JPG,Corn_(maize)___Common_rust_:::rs_rust 2681,1,Common rust,1,0.9974,1,1,0.9997,1,1,0.9996,1,1,0.9994,1
+418,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2278.JPG,Corn_(maize)___Common_rust_:::rs_rust 2278,1,Common rust,1,0.9992,1,1,0.9997,1,1,0.9965,1,1,0.9993,1
+419,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2135.JPG,Corn_(maize)___Common_rust_:::rs_rust 2135,1,Common rust,1,0.9958,1,1,0.9994,1,1,0.9965,1,1,0.9992,1
+420,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1861.JPG,Corn_(maize)___Common_rust_:::rs_rust 1861,1,Common rust,1,0.9997,1,1,0.9996,1,1,0.9997,1,1,0.9993,1
+421,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1858.JPG,Corn_(maize)___Common_rust_:::rs_rust 1858,1,Common rust,1,0.9934,1,1,0.9995,1,1,0.9944,1,1,0.9992,1
+422,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1923.JPG,Corn_(maize)___Common_rust_:::rs_rust 1923,1,Common rust,1,0.9997,1,1,0.9996,1,1,0.999,1,1,0.9991,1
+423,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2578.JPG,Corn_(maize)___Common_rust_:::rs_rust 2578,1,Common rust,1,0.9989,1,1,0.9997,1,1,0.9986,1,1,0.9955,1
+424,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1807.JPG,Corn_(maize)___Common_rust_:::rs_rust 1807,1,Common rust,1,0.9879,1,1,0.9995,1,1,0.9983,1,1,0.9987,1
+425,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2059.JPG,Corn_(maize)___Common_rust_:::rs_rust 2059,1,Common rust,1,0.9965,1,1,0.9996,1,1,0.9946,1,1,0.9993,1
+426,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2362.JPG,Corn_(maize)___Common_rust_:::rs_rust 2362,1,Common rust,1,0.9992,1,1,0.9997,1,1,0.9982,1,1,0.9994,1
+427,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2733.JPG,Corn_(maize)___Common_rust_:::rs_rust 2733,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9996,1,1,0.9993,1
+428,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2268.JPG,Corn_(maize)___Common_rust_:::rs_rust 2268,1,Common rust,1,0.9799,1,1,0.9996,1,1,0.9822,1,1,0.9992,1
+429,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2328.JPG,Corn_(maize)___Common_rust_:::rs_rust 2328,1,Common rust,1,0.9528,1,1,0.9963,1,1,0.9447,1,1,0.9951,1
+430,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2309.JPG,Corn_(maize)___Common_rust_:::rs_rust 2309,1,Common rust,1,0.9938,1,1,0.9992,1,1,0.9994,1,1,0.999,1
+431,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2486.JPG,Corn_(maize)___Common_rust_:::rs_rust 2486,1,Common rust,1,0.9996,1,1,0.9997,1,1,0.9999,1,1,0.9994,1
+432,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2691.JPG,Corn_(maize)___Common_rust_:::rs_rust 2691,1,Common rust,1,0.998,1,1,0.9997,1,1,0.9991,1,1,0.9994,1
+433,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2582.JPG,Corn_(maize)___Common_rust_:::rs_rust 2582,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9993,1,1,0.9986,1
+434,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2351.JPG,Corn_(maize)___Common_rust_:::rs_rust 2351,1,Common rust,1,0.9995,1,1,0.9997,1,1,0.9994,1,1,0.9994,1
+435,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2089.JPG,Corn_(maize)___Common_rust_:::rs_rust 2089,1,Common rust,1,0.9992,1,1,0.9997,1,1,0.9998,1,1,0.9993,1
+436,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2623.JPG,Corn_(maize)___Common_rust_:::rs_rust 2623,1,Common rust,1,0.9968,1,1,0.9996,1,1,0.9556,1,1,0.9991,1
+437,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1957.JPG,Corn_(maize)___Common_rust_:::rs_rust 1957,1,Common rust,1,0.8249,1,1,0.7617,1,1,0.8392,1,1,0.8316,1
+438,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2170.JPG,Corn_(maize)___Common_rust_:::rs_rust 2170,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9998,1,1,0.9994,1
+439,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2497.JPG,Corn_(maize)___Common_rust_:::rs_rust 2497,1,Common rust,1,0.9921,1,1,0.9996,1,1,0.9808,1,1,0.9992,1
+440,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2144.JPG,Corn_(maize)___Common_rust_:::rs_rust 2144,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9999,1,1,0.9985,1
+441,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2167.JPG,Corn_(maize)___Common_rust_:::rs_rust 2167,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9997,1,1,0.9993,1
+442,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1618.JPG,Corn_(maize)___Common_rust_:::rs_rust 1618,1,Common rust,1,0.9989,1,1,0.9996,1,1,0.9994,1,1,0.9994,1
+443,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2537.JPG,Corn_(maize)___Common_rust_:::rs_rust 2537,1,Common rust,1,0.999,1,1,0.9996,1,1,0.999,1,1,0.9995,1
+444,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1664.JPG,Corn_(maize)___Common_rust_:::rs_rust 1664,1,Common rust,1,0.9911,1,1,0.9996,1,1,0.986,1,1,0.9993,1
+445,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2027.JPG,Corn_(maize)___Common_rust_:::rs_rust 2027,1,Common rust,1,0.9995,1,1,0.9996,1,1,0.9964,1,1,0.9994,1
+446,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1950.JPG,Corn_(maize)___Common_rust_:::rs_rust 1950,1,Common rust,1,0.9959,1,1,0.9995,1,1,0.9988,1,1,0.999,1
+447,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2112.JPG,Corn_(maize)___Common_rust_:::rs_rust 2112,1,Common rust,1,0.996,1,1,0.9991,1,1,0.9049,1,1,0.9982,1
+448,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1645.JPG,Corn_(maize)___Common_rust_:::rs_rust 1645,1,Common rust,1,0.9969,1,1,0.9995,1,1,0.9972,1,1,0.9991,1
+449,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1697.JPG,Corn_(maize)___Common_rust_:::rs_rust 1697,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9991,1,1,0.9992,1
+450,raw/color/Corn_(maize)___healthy/eff27c22-9bab-484e-bdd7-125c0319c7ba___R.S_HL 5500 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5500,0,Healthy,0,0.9943,1,0,0.9986,1,0,0.9957,1,0,0.9993,1
+451,raw/color/Corn_(maize)___healthy/3add7f73-c88c-4357-bcb9-a58ea2f92a06___R.S_HL 8221 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8221,0,Healthy,0,0.9952,1,0,0.9993,1,0,0.9941,1,0,0.9993,1
+452,raw/color/Corn_(maize)___healthy/8827a986-23d2-4990-8100-eb9fd875fa3e___R.S_HL 8335 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8335,0,Healthy,0,0.9969,1,0,0.9994,1,0,0.9949,1,0,0.999,1
+453,raw/color/Corn_(maize)___healthy/1a97f807-999a-4215-a0ce-9d2d8ca0f1de___R.S_HL 8344 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8344,0,Healthy,0,0.9986,1,0,0.9995,1,0,0.9939,1,0,0.9993,1
+454,raw/color/Corn_(maize)___healthy/27cf1dd3-bee1-451d-b100-5a35369192d0___R.S_HL 8298 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8298,0,Healthy,0,0.9992,1,0,0.999,1,0,0.9981,1,0,0.9989,1
+455,raw/color/Corn_(maize)___healthy/bf3bdd27-ed83-4347-8ca0-4e7cf8530f80___R.S_HL 8333 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8333,0,Healthy,0,0.9993,1,0,0.9985,1,0,0.9978,1,0,0.9991,1
+456,raw/color/Corn_(maize)___healthy/a4314e17-4aab-4f16-9ab2-78450618f178___R.S_HL 7910 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7910,0,Healthy,0,0.9939,1,0,0.9994,1,0,0.9856,1,0,0.9994,1
+457,raw/color/Corn_(maize)___healthy/852e8e42-c48b-4a49-9f06-cae0ecb7747e___R.S_HL 8271 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8271,0,Healthy,0,0.9987,1,0,0.9995,1,0,0.9992,1,0,0.999,1
+458,raw/color/Corn_(maize)___healthy/a07d9b98-d0e6-42be-8a97-b3b9470b384c___R.S_HL 7921 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 7921,0,Healthy,0,0.9896,1,0,0.9996,1,0,0.9343,1,0,0.999,1
+459,raw/color/Corn_(maize)___healthy/38eac1aa-9b93-4f9e-83c0-51f47a336fb4___R.S_HL 8195 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8195,0,Healthy,0,0.9983,1,0,0.9993,1,0,0.9993,1,0,0.9991,1
+460,raw/color/Corn_(maize)___healthy/e753f9e0-cfa5-482f-a361-ab3ad2ab151e___R.S_HL 7921 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7921,0,Healthy,0,0.9602,1,0,0.9984,1,0,0.9583,1,0,0.9986,1
+461,raw/color/Corn_(maize)___healthy/71288499-1409-445f-b3af-40310f50471c___R.S_HL 7904 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7904,0,Healthy,0,0.9959,1,0,0.9995,1,0,0.9774,1,0,0.9992,1
+462,raw/color/Corn_(maize)___healthy/403c1b73-5eef-412c-9913-39909a5cedaf___R.S_HL 0636 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 0636,0,Healthy,0,0.9992,1,0,0.9992,1,0,0.9991,1,0,0.9992,1
+463,raw/color/Corn_(maize)___healthy/0997fbc9-8297-4a33-ab73-6f8096f5bc04___R.S_HL 8186 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8186,0,Healthy,0,0.9978,1,0,0.9988,1,0,0.9871,1,0,0.9989,1
+464,raw/color/Corn_(maize)___healthy/5120c19c-8834-4b88-b406-f26c0784b74e___R.S_HL 0649 copy.jpg,Corn_(maize)___healthy:::r.s_hl 0649,0,Healthy,0,0.9985,1,0,0.9995,1,0,0.9987,1,0,0.9993,1
+465,raw/color/Corn_(maize)___healthy/42488140-6d00-4240-9a9a-b9fddedbefdd___R.S_HL 8277 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8277,0,Healthy,0,0.9995,1,0,0.9992,1,0,0.9899,1,0,0.9991,1
+466,raw/color/Corn_(maize)___healthy/8a18b631-169d-4623-9cab-24e243f47a64___R.S_HL 8256 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8256,0,Healthy,0,0.999,1,0,0.9963,1,0,0.9989,1,0,0.9985,1
+467,raw/color/Corn_(maize)___healthy/f3ab8b7c-5cb0-4802-bd1e-4c0003d4569c___R.S_HL 7917 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7917,0,Healthy,0,0.9884,1,0,0.9993,1,0,0.9916,1,0,0.9987,1
+468,raw/color/Corn_(maize)___healthy/0f1f7e10-1ca9-488c-8c59-a736d0d7fb4d___R.S_HL 8040 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8040,0,Healthy,0,0.9954,1,0,0.9909,1,0,0.9987,1,0,0.999,1
+469,raw/color/Corn_(maize)___healthy/b21a07b8-8ede-4038-a837-6a7798b51327___R.S_HL 7917 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7917,0,Healthy,0,0.9883,1,0,0.9995,1,0,0.9933,1,0,0.9993,1
+470,raw/color/Corn_(maize)___healthy/537f6d91-ea08-4055-8736-60cc5cdf666a___R.S_HL 8154 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8154,0,Healthy,0,0.9988,1,0,0.9995,1,0,0.9992,1,0,0.9994,1
+471,raw/color/Corn_(maize)___healthy/adf0af30-e4b2-4b2e-ab74-105b6fabc813___R.S_HL 7993 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7993,0,Healthy,0,0.9998,1,0,0.9995,1,0,0.9998,1,0,0.9992,1
+472,raw/color/Corn_(maize)___healthy/fb8ff65c-92ef-4607-9a43-ee2e2f8f4c05___R.S_HL 7997 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 7997,0,Healthy,0,0.9991,1,0,0.9994,1,0,0.9982,1,0,0.9993,1
+473,raw/color/Corn_(maize)___healthy/d82d7716-06d0-4309-8a57-ce73370ddad7___R.S_HL 8308 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8308,0,Healthy,0,0.9975,1,0,0.9976,1,0,0.9993,1,0,0.9988,1
+474,raw/color/Corn_(maize)___healthy/6209dc85-5419-4943-ac11-9a72191c4f51___R.S_HL 7916 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 7916,0,Healthy,0,0.9981,1,0,0.9975,1,0,0.998,1,0,0.9993,1
+475,raw/color/Corn_(maize)___healthy/937045bf-b8e0-4bc1-b630-34b683a23cda___R.S_HL 5554 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5554,0,Healthy,0,0.9994,1,0,0.9993,1,0,0.9995,1,0,0.9994,1
+476,raw/color/Corn_(maize)___healthy/ca38172d-5f4b-42aa-bef9-e88b94f7f47d___R.S_HL 7932 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7932,0,Healthy,0,0.9986,1,0,0.9961,1,0,0.9957,1,0,0.9992,1
+477,raw/color/Corn_(maize)___healthy/2f149f3c-61b7-4827-ad40-32f971a70d5f___R.S_HL 8258 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8258,0,Healthy,0,0.9989,1,0,0.9975,1,0,0.9925,1,0,0.9984,1
+478,raw/color/Corn_(maize)___healthy/a7f5fc47-53d2-412b-9198-98fa1d049fae___R.S_HL 8146 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8146,0,Healthy,0,0.998,1,0,0.999,1,0,0.9871,1,0,0.9983,1
+479,raw/color/Corn_(maize)___healthy/f741de14-0e76-4922-8c59-3281d55f019a___R.S_HL 5491 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 5491,0,Healthy,0,0.9973,1,0,0.9994,1,0,0.9992,1,0,0.9992,1
+480,raw/color/Corn_(maize)___healthy/43c48ef9-6312-48e2-a6c6-1282ad331cf5___R.S_HL 7960 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 7960,0,Healthy,0,0.9962,1,0,0.9994,1,0,0.9969,1,0,0.9991,1
+481,raw/color/Corn_(maize)___healthy/184d5681-6ec2-448b-8474-f7392faec235___R.S_HL 7975 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7975,0,Healthy,0,0.9984,1,0,0.9993,1,0,0.9983,1,0,0.9994,1
+482,raw/color/Corn_(maize)___healthy/0ca3c51a-3f26-4668-aaad-a7924667f855___R.S_HL 8193 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8193,0,Healthy,0,0.9932,1,0,0.9993,1,0,0.9951,1,0,0.9993,1
+483,raw/color/Corn_(maize)___healthy/6792a3b8-444b-48fb-bc25-85529d7c2693___R.S_HL 8319 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8319,0,Healthy,0,0.9979,1,0,0.9989,1,0,0.9982,1,0,0.9993,1
+484,raw/color/Corn_(maize)___healthy/8063bae7-2a39-449b-b3f4-7004e86c45de___R.S_HL 8277 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8277,0,Healthy,0,0.9983,1,0,0.9995,1,0,0.9898,1,0,0.9992,1
+485,raw/color/Corn_(maize)___healthy/7528601d-d6bf-4f8b-9d63-db0c185d58d9___R.S_HL 8254 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8254,0,Healthy,0,0.999,1,0,0.998,1,0,0.9971,1,0,0.9983,1
+486,raw/color/Corn_(maize)___healthy/18fb5907-fb42-407e-8ad7-baee0d01f60b___R.S_HL 8168 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8168,0,Healthy,0,0.9978,1,0,0.9996,1,0,0.9978,1,0,0.9994,1
+487,raw/color/Corn_(maize)___healthy/c3479d2a-e11f-4b3d-8152-930ae6e24d5c___R.S_HL 7904 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7904,0,Healthy,0,0.999,1,0,0.9993,1,0,0.9986,1,0,0.9989,1
+488,raw/color/Corn_(maize)___healthy/ac51fdb7-7110-4d50-b95f-19613eb22c15___R.S_HL 8317 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8317,0,Healthy,0,0.9965,1,0,0.9989,1,0,0.9993,1,0,0.9992,1
+489,raw/color/Corn_(maize)___healthy/82183af9-1261-4bba-8a8b-0eb57b4d42a8___R.S_HL 8096 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8096,0,Healthy,0,0.9986,1,0,0.998,1,0,0.9847,1,0,0.999,1
+490,raw/color/Corn_(maize)___healthy/a0f081ea-f0cb-495f-a864-b2343470cae1___R.S_HL 5562 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 5562,0,Healthy,0,0.9988,1,0,0.9994,1,0,0.9995,1,0,0.9993,1
+491,raw/color/Corn_(maize)___healthy/9d47547e-512f-49d0-9589-081a50333382___R.S_HL 7985 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7985,0,Healthy,0,0.9989,1,0,0.9995,1,0,0.9966,1,0,0.9993,1
+492,raw/color/Corn_(maize)___healthy/7d9ba686-3d31-41d2-a078-588d1bcf3aee___R.S_HL 5555 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 5555,0,Healthy,0,0.9953,1,0,0.9994,1,0,0.9979,1,0,0.9993,1
+493,raw/color/Corn_(maize)___healthy/0d61ead9-f316-408e-88f5-fbecdfb11c1a___R.S_HL 8324 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8324,0,Healthy,0,0.9943,1,0,0.9973,1,0,0.9877,1,0,0.9989,1
+494,raw/color/Corn_(maize)___healthy/2930a76c-f0f6-4880-8ec7-f06aaaf257d1___R.S_HL 8155 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8155,0,Healthy,0,0.9988,1,0,0.9991,1,0,0.9898,1,0,0.9992,1
+495,raw/color/Corn_(maize)___healthy/6376db56-3188-411e-a53a-275517e271e1___R.S_HL 7978 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7978,0,Healthy,0,0.9981,1,0,0.9995,1,0,0.9971,1,0,0.9991,1
+496,raw/color/Corn_(maize)___healthy/e55e0dbd-5b63-463f-8556-ae18f1e50f7e___R.S_HL 8222 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8222,0,Healthy,0,0.9961,1,0,0.9995,1,0,0.9891,1,0,0.9992,1
+497,raw/color/Corn_(maize)___healthy/7a326001-2b9c-4a22-a7d6-53b91e7d79f9___R.S_HL 8192 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8192,0,Healthy,0,0.9722,1,0,0.999,1,0,0.9924,1,0,0.9987,1
+498,raw/color/Corn_(maize)___healthy/ed1a380e-aee9-46db-b967-93f25bbfdbff___R.S_HL 7961 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7961,0,Healthy,0,0.9896,1,0,0.9995,1,0,0.9978,1,0,0.9992,1
+499,raw/color/Corn_(maize)___healthy/d9427888-3c45-426a-8211-944d9ed62977___R.S_HL 8200 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8200,0,Healthy,0,0.997,1,0,0.9994,1,0,0.9934,1,0,0.9993,1
+500,raw/color/Corn_(maize)___healthy/290bb59a-1405-44b8-af6e-8b1384b76e00___R.S_HL 0614.JPG,Corn_(maize)___healthy:::r.s_hl 0614,0,Healthy,0,0.9994,1,0,0.9989,1,0,0.9993,1,0,0.999,1
+501,raw/color/Corn_(maize)___healthy/9c105dce-7d64-426d-ae77-bdbe703f1815___R.S_HL 8096 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8096,0,Healthy,0,0.9987,1,0,0.9992,1,0,0.9894,1,0,0.9992,1
+502,raw/color/Corn_(maize)___healthy/bc2d6546-a407-4353-b903-93c5b68bfa2a___R.S_HL 8254 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8254,0,Healthy,0,0.9987,1,0,0.9991,1,0,0.9803,1,0,0.9988,1
+503,raw/color/Corn_(maize)___healthy/ae81a3e8-f4c3-4929-a915-6f09b6961b11___R.S_HL 8107 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8107,0,Healthy,0,0.9983,1,0,0.9993,1,0,0.9973,1,0,0.9992,1
+504,raw/color/Corn_(maize)___healthy/0cdeb628-7351-4bff-abfe-dfe75ad931e4___R.S_HL 8224 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8224,0,Healthy,0,0.9957,1,0,0.9995,1,0,0.9913,1,0,0.9994,1
+505,raw/color/Corn_(maize)___healthy/9e5babf1-042a-4272-aa78-c29f30041a47___R.S_HL 7910 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7910,0,Healthy,0,0.9983,1,0,0.9991,1,0,0.9995,1,0,0.999,1
+506,raw/color/Corn_(maize)___healthy/ab90a3d7-ab29-4efe-a5f1-b9817b09d4e2___R.S_HL 5541 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 5541,0,Healthy,0,0.9986,1,0,0.9993,1,0,0.9995,1,0,0.9991,1
+507,raw/color/Corn_(maize)___healthy/5eedbe64-af14-4a60-97ba-2f75e9914d2a___R.S_HL 5541 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 5541,0,Healthy,0,0.9946,1,0,0.9993,1,0,0.995,1,0,0.9993,1
+508,raw/color/Corn_(maize)___healthy/aff53dc4-7545-4109-a8b3-eabc57d8deb7___R.S_HL 7921 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7921,0,Healthy,0,0.9962,1,0,0.9993,1,0,0.9958,1,0,0.9991,1
+509,raw/color/Corn_(maize)___healthy/b789776e-6be7-407a-95b3-fd6783c5f03d___R.S_HL 8022 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8022,0,Healthy,0,0.9996,1,0,0.9995,1,0,0.9999,1,0,0.9994,1
+510,raw/color/Corn_(maize)___healthy/b0a8752f-204b-4282-ac8e-5f3667beb7c3___R.S_HL 8265 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8265,0,Healthy,0,0.9993,1,0,0.9988,1,0,0.9959,1,0,0.9992,1
+511,raw/color/Corn_(maize)___healthy/f092f9e8-3b8e-4ec5-b5a4-024f74c1d5f6___R.S_HL 7997 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7997,0,Healthy,0,0.9988,1,0,0.9993,1,0,0.9937,1,0,0.9992,1
+512,raw/color/Corn_(maize)___healthy/34c6b5a7-11ce-4be0-a7ae-e906e548d557___R.S_HL 8256 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8256,0,Healthy,0,0.9974,1,0,0.9989,1,0,0.9932,1,0,0.9988,1
+513,raw/color/Corn_(maize)___healthy/75fad611-5be6-49bc-a0b1-fb7e99e862f0___R.S_HL 8161 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8161,0,Healthy,0,0.9998,1,0,0.9952,1,0,0.9992,1,0,0.9985,1
+514,raw/color/Corn_(maize)___healthy/0b799242-624f-46fb-acd3-a9352e8b4213___R.S_HL 8216 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8216,0,Healthy,0,0.9989,1,0,0.996,1,0,0.9997,1,0,0.9987,1
+515,raw/color/Corn_(maize)___healthy/702dd799-fed6-46a4-a6c9-6f0e42186823___R.S_HL 8091 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8091,0,Healthy,0,0.9966,1,0,0.9933,1,0,0.9962,1,0,0.9986,1
+516,raw/color/Corn_(maize)___healthy/a5a5c12f-ed24-4ed0-9b27-fc582210b907___R.S_HL 7937 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7937,0,Healthy,0,0.9995,1,0,0.9995,1,0,0.999,1,0,0.9993,1
+517,raw/color/Corn_(maize)___healthy/0b1610fa-438a-42e2-9ba2-274bb64a29ed___R.S_HL 8091 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8091,0,Healthy,0,0.9992,1,0,0.9983,1,0,0.9833,1,0,0.9989,1
+518,raw/color/Corn_(maize)___healthy/f0fedb37-88fb-4631-a69c-573c849ced9c___R.S_HL 7892 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7892,0,Healthy,0,0.9987,1,0,0.9992,1,0,0.9975,1,0,0.9993,1
+519,raw/color/Corn_(maize)___healthy/f066fbc0-7910-46af-bcff-cb06cef2177d___R.S_HL 7951 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7951,0,Healthy,0,0.992,1,0,0.9995,1,0,0.9873,1,0,0.9993,1
+520,raw/color/Corn_(maize)___healthy/40e5e314-1484-40c0-8297-3efde6fb5e89___R.S_HL 0613 copy.jpg,Corn_(maize)___healthy:::r.s_hl 0613,0,Healthy,0,0.9962,1,0,0.9984,1,0,0.9989,1,0,0.9989,1
+521,raw/color/Corn_(maize)___healthy/3a50230b-09b4-4d82-9df7-1ae4b2945464___R.S_HL 8317 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8317,0,Healthy,0,0.9992,1,0,0.9976,1,0,0.996,1,0,0.999,1
+522,raw/color/Corn_(maize)___healthy/d2cb6bf0-184a-4e5b-be04-d447f509436c___R.S_HL 7936 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7936,0,Healthy,0,0.9986,1,0,0.9968,1,0,0.996,1,0,0.9987,1
+523,raw/color/Corn_(maize)___healthy/f3102f6c-af30-41a5-80b7-fcfa86635651___R.S_HL 8324 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8324,0,Healthy,0,0.9993,1,0,0.9989,1,0,0.9988,1,0,0.9993,1
+524,raw/color/Corn_(maize)___healthy/960290a7-64f3-4d17-88b2-de8772c5810b___R.S_HL 5509 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5509,0,Healthy,0,0.9947,1,0,0.9994,1,0,0.997,1,0,0.9994,1
+525,raw/color/Corn_(maize)___healthy/ddf11a05-a096-4b9b-a3f9-f12714edcb50___R.S_HL 8333 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8333,0,Healthy,0,0.9962,1,0,0.998,1,0,0.9911,1,0,0.9991,1
+526,raw/color/Corn_(maize)___healthy/959b7332-37bc-4e70-8639-77e9089892a1___R.S_HL 8322 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8322,0,Healthy,0,0.9999,1,0,0.9996,1,0,0.9995,1,0,0.9993,1
+527,raw/color/Corn_(maize)___healthy/f924ef4a-eb10-4bc8-9a3d-24a2a3090798___R.S_HL 8336 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8336,0,Healthy,0,0.9929,1,0,0.9995,1,0,0.9986,1,0,0.9989,1
+528,raw/color/Corn_(maize)___healthy/5307bb57-584b-4af3-a3a6-af59b60d1944___R.S_HL 0629 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 0629,0,Healthy,0,0.9972,1,0,0.9991,1,0,0.9967,1,0,0.9993,1
+529,raw/color/Corn_(maize)___healthy/53be8546-8213-4568-a469-31e19edd1ec4___R.S_HL 7892 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7892,0,Healthy,0,0.996,1,0,0.9994,1,0,0.999,1,0,0.9993,1
+530,raw/color/Corn_(maize)___healthy/690aa499-e65c-42a5-ac1a-2eeebeb9ee9f___R.S_HL 5554 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 5554,0,Healthy,0,0.9995,1,0,0.9983,1,0,0.9997,1,0,0.9991,1
+531,raw/color/Corn_(maize)___healthy/2900c66f-948b-48df-bfed-76f08a6af9ce___R.S_HL 7938 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7938,0,Healthy,0,0.9987,1,0,0.9994,1,0,0.9962,1,0,0.9995,1
+532,raw/color/Corn_(maize)___healthy/ae6d6958-016c-4a24-8963-558bcf7db294___R.S_HL 5509 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 5509,0,Healthy,0,0.9992,1,0,0.9993,1,0,0.9996,1,0,0.9991,1
+533,raw/color/Corn_(maize)___healthy/aeb277f0-d22a-4c97-b9ba-4cd7f8c9f716___R.S_HL 8271 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8271,0,Healthy,0,0.9988,1,0,0.9992,1,0,0.9985,1,0,0.9992,1
+534,raw/color/Corn_(maize)___healthy/191bcfb4-15b4-4ffe-8ebd-b540b52ed136___R.S_HL 8092 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8092,0,Healthy,0,0.9995,1,0,0.999,1,0,0.9983,1,0,0.9976,1
+535,raw/color/Corn_(maize)___healthy/4e78f502-e486-4057-b157-3065dd4abd86___R.S_HL 7993 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7993,0,Healthy,0,0.9993,1,0,0.9996,1,0,0.9984,1,0,0.9992,1
+536,raw/color/Corn_(maize)___healthy/d8490a8b-8301-44b8-ae58-875358b8ce94___R.S_HL 8029 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8029,0,Healthy,0,0.9985,1,0,0.9992,1,0,0.9992,1,0,0.9994,1
+537,raw/color/Corn_(maize)___healthy/526e6386-1a1f-4ac3-a49b-770d588faf4f___R.S_HL 7961 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7961,0,Healthy,0,0.998,1,0,0.9994,1,0,0.9995,1,0,0.9993,1
+538,raw/color/Corn_(maize)___healthy/ad07f4f7-c5a1-42f3-8007-bda26301a4c7___R.S_HL 8111 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8111,0,Healthy,0,0.9852,1,0,0.9993,1,0,0.9959,1,0,0.9994,1
+539,raw/color/Corn_(maize)___healthy/d68393c8-5c76-43cb-90a7-32e7b7e423b6___R.S_HL 0602 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 0602,0,Healthy,0,0.9986,1,0,0.9989,1,0,0.9989,1,0,0.9993,1
+540,raw/color/Corn_(maize)___healthy/1dbb4503-2025-4c04-98ac-eb8f49c51d12___R.S_HL 8221 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8221,0,Healthy,0,0.9996,1,0,0.9995,1,0,0.9992,1,0,0.9992,1
+541,raw/color/Corn_(maize)___healthy/d85d07c3-0a4e-4f50-836e-8c884cd58c75___R.S_HL 8064 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8064,0,Healthy,0,0.9975,1,0,0.9993,1,0,0.9968,1,0,0.9989,1
+542,raw/color/Corn_(maize)___healthy/c5bb2153-fbb8-4394-a911-1fbe186cafe5___R.S_HL 8044 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8044,0,Healthy,0,0.9986,1,0,0.9986,1,0,0.999,1,0,0.9989,1
+543,raw/color/Corn_(maize)___healthy/6be24373-115c-42d4-9e57-35a7b208a021___R.S_HL 0614 copy.jpg,Corn_(maize)___healthy:::r.s_hl 0614,0,Healthy,0,0.9743,1,0,0.9986,1,0,0.9958,1,0,0.9991,1
+544,raw/color/Corn_(maize)___healthy/f82f0eb7-b399-4983-b69b-8b2ac5f0c7f5___R.S_HL 5491 copy 4.jpg,Corn_(maize)___healthy:::r.s_hl 5491,0,Healthy,0,0.998,1,0,0.9993,1,0,0.9996,1,0,0.9993,1
+545,raw/color/Corn_(maize)___healthy/22e495d5-0daa-4cf6-8555-61f26d091b66___R.S_HL 8061 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8061,0,Healthy,0,0.9982,1,0,0.9992,1,0,0.9947,1,0,0.9994,1
+546,raw/color/Corn_(maize)___healthy/d309322f-f78c-4ccf-a1cd-8e4e82ba44b5___R.S_HL 5555 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5555,0,Healthy,0,0.9969,1,0,0.9992,1,0,0.9965,1,0,0.9993,1
+547,raw/color/Corn_(maize)___healthy/9cd620cd-c044-4da1-aa74-7656bd38b68b___R.S_HL 8335 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8335,0,Healthy,0,0.9962,1,0,0.9993,1,0,0.9897,1,0,0.9992,1
+548,raw/color/Corn_(maize)___healthy/ee069f8c-3110-446b-827b-f7a229833db6___R.S_HL 8154 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8154,0,Healthy,0,0.9892,1,0,0.9994,1,0,0.9927,1,0,0.9993,1
+549,raw/color/Corn_(maize)___healthy/efcf3042-4788-4043-802d-c4bc9661fd37___R.S_HL 8301 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8301,0,Healthy,0,0.9997,1,0,0.9987,1,0,0.997,1,0,0.9989,1
+550,raw/color/Corn_(maize)___healthy/b7df1206-ad1f-47cb-9a91-be31e18fd091___R.S_HL 8092 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8092,0,Healthy,0,0.9982,1,0,0.9995,1,0,0.9983,1,0,0.999,1
+551,raw/color/Corn_(maize)___healthy/5c0f3b34-c38c-440e-80b4-202662c1e9c1___R.S_HL 8070 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8070,0,Healthy,0,0.9885,1,0,0.998,1,0,0.9832,1,0,0.9984,1
+552,raw/color/Corn_(maize)___healthy/81b0d8bd-b21a-448a-8aca-a1bf971bf014___R.S_HL 8029 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8029,0,Healthy,0,0.9996,1,0,0.999,1,0,0.9968,1,0,0.9989,1
+553,raw/color/Corn_(maize)___healthy/38618a59-09e8-48d9-93a8-3911040d224f___R.S_HL 8195 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8195,0,Healthy,0,0.997,1,0,0.9989,1,0,0.997,1,0,0.9993,1
+554,raw/color/Corn_(maize)___healthy/a4403c1b-ad05-4b03-9d13-7367a2d16a16___R.S_HL 8272 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8272,0,Healthy,0,0.9984,1,0,0.9985,1,0,0.9976,1,0,0.999,1
+555,raw/color/Corn_(maize)___healthy/0a68ef5a-027c-41ae-b227-159dae77d3dd___R.S_HL 7969 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7969,0,Healthy,0,0.9997,1,0,0.9982,1,0,0.997,1,0,0.9992,1
+556,raw/color/Corn_(maize)___healthy/1693cd6c-a0ce-4956-bef9-4d64d7c86814___R.S_HL 5541 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5541,0,Healthy,0,0.9923,1,0,0.9995,1,0,0.996,1,0,0.9993,1
+557,raw/color/Corn_(maize)___healthy/3a188d29-5d0c-4707-bd8d-cfa29fe88eae___R.S_HL 8283 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8283,0,Healthy,0,0.9973,1,0,0.9992,1,0,0.995,1,0,0.9993,1
+558,raw/color/Corn_(maize)___healthy/79548859-be87-4f81-b6db-62fbd2505b9c___R.S_HL 7916 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7916,0,Healthy,0,0.9983,1,0,0.9992,1,0,0.9998,1,0,0.9991,1
+559,raw/color/Corn_(maize)___healthy/4b7e28c4-2353-40f0-b09e-a7a60167ef75___R.S_HL 7936 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7936,0,Healthy,0,0.9973,1,0,0.9995,1,0,0.9966,1,0,0.9993,1
+560,raw/color/Corn_(maize)___healthy/2cd74832-29e5-441a-84b1-5bc5379c16c2___R.S_HL 8111 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8111,0,Healthy,0,0.9983,1,0,0.9989,1,0,0.9989,1,0,0.9993,1
+561,raw/color/Corn_(maize)___healthy/de0baaf0-bd8c-40a4-924b-e7b3ad0a83d4___R.S_HL 8107 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8107,0,Healthy,0,0.9912,1,0,0.9993,1,0,0.9933,1,0,0.9992,1
+562,raw/color/Corn_(maize)___healthy/82bee6cc-67db-4e6c-a430-30791dfc0c60___R.S_HL 0629 copy.jpg,Corn_(maize)___healthy:::r.s_hl 0629,0,Healthy,0,0.9562,1,0,0.999,1,0,0.9198,1,0,0.9988,1
+563,raw/color/Corn_(maize)___healthy/b665c826-905b-46de-903e-3946b3e65365___R.S_HL 0633 copy.jpg,Corn_(maize)___healthy:::r.s_hl 0633,0,Healthy,0,0.9959,1,0,0.9993,1,0,0.9924,1,0,0.9991,1
+564,raw/color/Corn_(maize)___healthy/c73b4c12-ccbf-4ba9-8dd9-aba377680518___R.S_HL 5497 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 5497,0,Healthy,0,0.9987,1,0,0.9992,1,0,0.9983,1,0,0.9994,1
+565,raw/color/Corn_(maize)___healthy/a69fb110-6abc-4025-b22a-9ce26e02a4e4___R.S_HL 7961 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 7961,0,Healthy,0,0.9994,1,0,0.9995,1,0,0.9993,1,0,0.999,1
+566,raw/color/Corn_(maize)___healthy/a3682b13-aca2-47d1-8e75-d7640e97af0a___R.S_HL 8006 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8006,0,Healthy,0,0.9991,1,0,0.9993,1,0,0.9995,1,0,0.9994,1
+567,raw/color/Corn_(maize)___healthy/8032a314-0525-4400-815d-14b39d793eb9___R.S_HL 7960 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7960,0,Healthy,0,0.9846,1,0,0.9981,1,0,0.9947,1,0,0.9984,1
+568,raw/color/Corn_(maize)___healthy/a5756fdb-9819-4654-acf8-f430ede8410e___R.S_HL 8193 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8193,0,Healthy,0,0.9974,1,0,0.9992,1,0,0.9968,1,0,0.9993,1
+569,raw/color/Corn_(maize)___healthy/0a1a49a8-3a95-415a-b115-4d6d136b980b___R.S_HL 8216 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8216,0,Healthy,0,0.9985,1,0,0.9995,1,0,0.9967,1,0,0.9992,1
+570,raw/color/Corn_(maize)___healthy/705e4964-204c-4a80-bc0c-fd7ce6d96ba7___R.S_HL 0649 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 0649,0,Healthy,0,0.999,1,0,0.9992,1,0,0.999,1,0,0.9993,1
+571,raw/color/Corn_(maize)___healthy/ee886864-6980-42b0-b849-c99dce1b636c___R.S_HL 7893 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7893,0,Healthy,0,0.9997,1,0,0.9993,1,0,0.9994,1,0,0.9992,1
+572,raw/color/Corn_(maize)___healthy/fb9ebab9-26e6-459c-8b74-8fd04fbf0f89___R.S_HL 7960 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7960,0,Healthy,0,0.9966,1,0,0.9994,1,0,0.999,1,0,0.9992,1
+573,raw/color/Corn_(maize)___healthy/fa7d8ffc-4e21-4a6d-9042-63fa7e4a1df0___R.S_HL 0636 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 0636,0,Healthy,0,0.9958,1,0,0.9992,1,0,0.9983,1,0,0.9992,1
+574,raw/color/Corn_(maize)___healthy/0630fcdc-33c1-478b-882f-07da48cf8002___R.S_HL 8026 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8026,0,Healthy,0,0.9942,1,0,0.9994,1,0,0.9947,1,0,0.9988,1
+575,raw/color/Corn_(maize)___healthy/aad5f376-fca2-4eed-8174-b9bc86654441___R.S_HL 0629 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 0629,0,Healthy,0,0.9988,1,0,0.9994,1,0,0.9989,1,0,0.9993,1
+576,raw/color/Corn_(maize)___healthy/ebd40048-5e19-48d7-a154-1db8da3edddb___R.S_HL 8319 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8319,0,Healthy,0,0.9996,1,0,0.9994,1,0,0.9996,1,0,0.9991,1
+577,raw/color/Corn_(maize)___healthy/1786c452-6e31-43f3-b3d7-0ca81fe4434f___R.S_HL 7959 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7959,0,Healthy,0,0.9996,1,0,0.9995,1,0,0.9999,1,0,0.999,1
+578,raw/color/Corn_(maize)___healthy/e7f68761-74d5-4947-a40e-1ad45db8aec1___R.S_HL 8161 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8161,0,Healthy,0,0.9994,1,0,0.9978,1,0,0.9976,1,0,0.9988,1
+579,raw/color/Corn_(maize)___healthy/a30b3484-0f97-474a-92f5-5e6dc55885cd___R.S_HL 8000 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8000,0,Healthy,0,0.9957,1,0,0.9989,1,0,0.9985,1,0,0.9993,1
+580,raw/color/Corn_(maize)___healthy/4810995d-308d-4931-9b96-1021194e596e___R.S_HL 8258 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8258,0,Healthy,0,0.9959,1,0,0.9987,1,0,0.9955,1,0,0.9988,1
+581,raw/color/Corn_(maize)___healthy/fdcf2bae-41a2-4c83-897f-31dd0b4e540c___R.S_HL 8225 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8225,0,Healthy,0,0.9957,1,0,0.9995,1,0,0.9974,1,0,0.9993,1
+582,raw/color/Corn_(maize)___healthy/19554ea5-21a6-44aa-8979-2ead3c73dd62___R.S_HL 7932 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7932,0,Healthy,0,0.9918,1,0,0.9976,1,0,0.9942,1,0,0.9983,1
+583,raw/color/Corn_(maize)___healthy/dd2b30e8-3e85-400c-bdbd-fcfb19549a5a___R.S_HL 8336 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8336,0,Healthy,0,0.9975,1,0,0.9994,1,0,0.9946,1,0,0.9991,1
+584,raw/color/Corn_(maize)___healthy/2bbd67e6-0eb0-4569-92fd-bc5fbf4c6570___R.S_HL 8344 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8344,0,Healthy,0,0.9991,1,0,0.9995,1,0,0.9982,1,0,0.9992,1
+585,raw/color/Corn_(maize)___healthy/69a9dfab-d6fd-42da-a0fe-6f46b4bb0a1e___R.S_HL 8272 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8272,0,Healthy,0,0.9914,1,0,0.9958,1,0,0.9908,1,0,0.9989,1
+586,raw/color/Corn_(maize)___healthy/ac10769f-266b-452e-b8ab-671bd3df69c2___R.S_HL 8344 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8344,0,Healthy,0,0.9997,1,0,0.9993,1,0,0.989,1,0,0.9988,1
+587,raw/color/Corn_(maize)___healthy/993fce59-927c-405d-9761-784d15d8c799___R.S_HL 8064 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8064,0,Healthy,0,0.9993,1,0,0.9995,1,0,0.9973,1,0,0.9994,1
+588,raw/color/Corn_(maize)___healthy/16c3cff6-3abb-4af5-979a-9ab375e4a9b1___R.S_HL 5562 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5562,0,Healthy,0,0.9948,1,0,0.9994,1,0,0.996,1,0,0.9993,1
+589,raw/color/Corn_(maize)___healthy/a4933b63-666a-4214-84a7-7712bb32b8b6___R.S_HL 0633 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 0633,0,Healthy,0,0.9978,1,0,0.9978,1,0,0.9985,1,0,0.9995,1
+590,raw/color/Corn_(maize)___healthy/2012c62b-11b6-4cc4-9483-adebb2f30f81___R.S_HL 8326 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8326,0,Healthy,0,0.9982,1,0,0.9994,1,0,0.9983,1,0,0.9989,1
+591,raw/color/Corn_(maize)___healthy/f107d1f3-52c3-459b-ad51-5fb0719368da___R.S_HL 8283 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8283,0,Healthy,0,0.9984,1,0,0.9892,1,0,0.9994,1,0,0.9989,1
+592,raw/color/Corn_(maize)___healthy/9202cb6d-a5bd-4cb7-860e-47f7299712ef___R.S_HL 8117 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8117,0,Healthy,0,0.9982,1,0,0.9964,1,0,0.9992,1,0,0.9987,1
+593,raw/color/Corn_(maize)___healthy/2faf15e4-6297-415a-b241-329d8031e2a1___R.S_HL 8193 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8193,0,Healthy,0,0.9992,1,0,0.9961,1,0,0.999,1,0,0.9984,1
+594,raw/color/Corn_(maize)___healthy/15491a01-b117-46d3-9a89-dd2cbe0db748___R.S_HL 7886 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7886,0,Healthy,0,0.9995,1,0,0.999,1,0,0.9961,1,0,0.9993,1
+595,raw/color/Corn_(maize)___healthy/8d41c88f-764d-4cdf-b12a-f71226f88c20___R.S_HL 8078 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8078,0,Healthy,0,0.9994,1,0,0.9976,1,0,0.9959,1,0,0.9993,1
+596,raw/color/Corn_(maize)___healthy/6e0ab8d1-e0f8-4e5d-bf51-72232be658e2___R.S_HL 5491 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5491,0,Healthy,0,0.9963,1,0,0.9995,1,0,0.9964,1,0,0.9993,1
+597,raw/color/Corn_(maize)___healthy/ab0fc79a-bd95-406c-a008-21985ddcb71a___R.S_HL 7985 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7985,0,Healthy,0,0.9952,1,0,0.9993,1,0,0.9761,1,0,0.9987,1
+598,raw/color/Corn_(maize)___healthy/f268527f-b057-44aa-b455-b62612469032___R.S_HL 5506 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 5506,0,Healthy,0,0.9994,1,0,0.9991,1,0,0.998,1,0,0.9992,1
+599,raw/color/Corn_(maize)___healthy/9ae59070-5406-477c-b806-028e83e60cb0___R.S_HL 8234 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8234,0,Healthy,0,0.9976,1,0,0.9995,1,0,0.9951,1,0,0.9992,1
+600,raw/color/Corn_(maize)___healthy/0f9d8b9a-a49d-4641-b956-dc0963d7b6da___R.S_HL 8148 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8148,0,Healthy,0,0.9912,1,0,0.9932,1,0,0.9858,1,0,0.998,1
+601,raw/color/Corn_(maize)___healthy/e8b34671-6d1a-40e2-a888-981c0e047b14___R.S_HL 8143 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8143,0,Healthy,0,0.9909,1,0,0.9412,1,0,0.9936,1,0,0.9971,1
+602,raw/color/Corn_(maize)___healthy/e5a2b441-8173-4c41-a56f-d359b1196719___R.S_HL 8119 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8119,0,Healthy,0,0.9974,1,0,0.9988,1,0,0.9993,1,0,0.9987,1
+603,raw/color/Corn_(maize)___healthy/4ce0824c-0f77-4c6c-b7b8-40f0cd51d320___R.S_HL 8236 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8236,0,Healthy,0,0.9992,1,0,0.9993,1,0,0.9963,1,0,0.9991,1
+604,raw/color/Corn_(maize)___healthy/bacefe60-7898-4940-82b3-2d26001e3ba9___R.S_HL 8186 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8186,0,Healthy,0,0.934,1,0,0.9995,1,0,0.998,1,0,0.9993,1
+605,raw/color/Corn_(maize)___healthy/28f3f3b8-45c6-4137-86cd-8c95c871f202___R.S_HL 8288 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8288,0,Healthy,0,0.9986,1,0,0.9976,1,0,0.9978,1,0,0.9994,1
+606,raw/color/Corn_(maize)___healthy/689e24f2-7175-49a7-9721-7461e1b977d9___R.S_HL 0649 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 0649,0,Healthy,0,0.9996,1,0,0.9993,1,0,0.9994,1,0,0.9993,1
+607,raw/color/Corn_(maize)___healthy/35f5abfd-1feb-4dc6-9607-8a0655a2ab9c___R.S_HL 8175 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8175,0,Healthy,0,0.9893,1,0,0.9994,1,0,0.9832,1,0,0.9993,1
+608,raw/color/Corn_(maize)___healthy/7f350cf2-c946-4546-a5e0-1ae22389530c___R.S_HL 8146 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8146,0,Healthy,0,0.9994,1,0,0.999,1,0,0.9986,1,0,0.9988,1
+609,raw/color/Corn_(maize)___healthy/9f180540-3445-4b8f-8c7e-6a07d7b6aca5___R.S_HL 8272 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8272,0,Healthy,0,0.9979,1,0,0.9962,1,0,0.9939,1,0,0.999,1
+610,raw/color/Corn_(maize)___healthy/60c28fba-748e-4979-9338-4d7d16a92e60___R.S_HL 8324 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8324,0,Healthy,0,0.9971,1,0,0.9977,1,0,0.9993,1,0,0.9991,1
+611,raw/color/Corn_(maize)___healthy/3cdfb19e-a67f-4944-8b4f-89b60f9f36fb___R.S_HL 8221 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8221,0,Healthy,0,0.9997,1,0,0.999,1,0,0.9961,1,0,0.9978,1
+612,raw/color/Corn_(maize)___healthy/88935f3f-d71e-451d-8fd4-ccf4c11ab1c7___R.S_HL 8142 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8142,0,Healthy,0,0.9985,1,0,0.9983,1,0,0.9992,1,0,0.9987,1
+613,raw/color/Corn_(maize)___healthy/2d04e6d6-acd5-4af9-887c-f76fc8371669___R.S_HL 7959 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 7959,0,Healthy,0,0.9988,1,0,0.9995,1,0,0.9977,1,0,0.9994,1
+614,raw/color/Corn_(maize)___healthy/c1948f0e-eef5-4833-a45b-8bb0aa3ffcb5___R.S_HL 8051 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8051,0,Healthy,0,0.9937,1,0,0.9992,1,0,0.9823,1,0,0.9992,1
+615,raw/color/Corn_(maize)___healthy/057c048a-6232-4657-8270-5a3e2d468970___R.S_HL 8240 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8240,0,Healthy,0,0.9977,1,0,0.9996,1,0,0.9933,1,0,0.9995,1
+616,raw/color/Corn_(maize)___healthy/3f1391a0-85c0-41f2-bd64-7bb9e6e6486e___R.S_HL 0618 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 0618,0,Healthy,0,0.9994,1,0,0.9994,1,0,0.9996,1,0,0.9994,1
+617,raw/color/Corn_(maize)___healthy/3deca79b-004d-4d83-9e97-25523e492f68___R.S_HL 8265 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8265,0,Healthy,0,0.9983,1,0,0.9988,1,0,0.9931,1,0,0.9985,1
+618,raw/color/Corn_(maize)___healthy/d29534b3-d6b4-4a08-8c52-823b47c1f03e___R.S_HL 8288 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8288,0,Healthy,0,0.9988,1,0,0.9991,1,0,0.9993,1,0,0.9994,1
+619,raw/color/Corn_(maize)___healthy/afa06f0f-ee50-4291-bb66-fe535affef23___R.S_HL 8225 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8225,0,Healthy,0,0.9974,1,0,0.9806,1,0,0.9987,1,0,0.9992,1
+620,raw/color/Corn_(maize)___healthy/9eb04276-feae-45fe-815d-9c64ff452827___R.S_HL 8006 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8006,0,Healthy,0,0.9995,1,0,0.9995,1,0,0.9995,1,0,0.9992,1
+621,raw/color/Corn_(maize)___healthy/af6b3f3d-7d7d-4120-8c37-bb196cc3aed3___R.S_HL 8070 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8070,0,Healthy,0,0.9843,1,0,0.9901,1,0,0.9831,1,0,0.9989,1
+622,raw/color/Corn_(maize)___healthy/f3742e1c-689f-427e-9d32-e7aeb3c96e3c___R.S_HL 7925 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7925,0,Healthy,0,0.9979,1,0,0.9983,1,0,0.9991,1,0,0.999,1
+623,raw/color/Corn_(maize)___healthy/e0458a0b-eb48-4384-b16b-117706bbe0be___R.S_HL 8192 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8192,0,Healthy,0,0.9972,1,0,0.9994,1,0,0.9973,1,0,0.9994,1
+624,raw/color/Corn_(maize)___healthy/dbbbc6e0-d26e-443d-a962-5ee4dc35ba79___R.S_HL 0636 copy.jpg,Corn_(maize)___healthy:::r.s_hl 0636,0,Healthy,0,0.9999,1,0,0.9993,1,0,0.9994,1,0,0.9993,1
+625,raw/color/Corn_(maize)___healthy/18a8a550-10c1-47e0-8049-fba853f92918___R.S_HL 5497 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5497,0,Healthy,0,0.9987,1,0,0.9994,1,0,0.9998,1,0,0.9993,1
+626,raw/color/Corn_(maize)___healthy/15e8fdce-816e-4a57-ae54-10ba5638fb0a___R.S_HL 0618 copy.jpg,Corn_(maize)___healthy:::r.s_hl 0618,0,Healthy,0,0.9993,1,0,0.9993,1,0,0.9992,1,0,0.9994,1
+627,raw/color/Corn_(maize)___healthy/5f0dff79-a1f4-4498-9165-c4b752a108f7___R.S_HL 5506 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 5506,0,Healthy,0,0.9985,1,0,0.9993,1,0,0.9993,1,0,0.9991,1
+628,raw/color/Corn_(maize)___healthy/b6b9231f-639a-49d3-b8ae-0cde9047a17f___R.S_HL 8311 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8311,0,Healthy,0,0.9985,1,0,0.9995,1,0,0.9961,1,0,0.9991,1
+629,raw/color/Corn_(maize)___healthy/1ac52fdf-f093-4495-a668-ff2745f56fbe___R.S_HL 8195 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8195,0,Healthy,0,0.9989,1,0,0.9953,1,0,0.9994,1,0,0.9984,1
+630,raw/color/Corn_(maize)___healthy/dba56e1c-72a6-4285-b7de-b23471e1f8a5___R.S_HL 8221 copy 4.jpg,Corn_(maize)___healthy:::r.s_hl 8221,0,Healthy,0,0.9988,1,0,0.9991,1,0,0.9979,1,0,0.999,1
+631,raw/color/Corn_(maize)___healthy/c68b1b16-887b-4647-bb13-70474fd7e5ae___R.S_HL 0633 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 0633,0,Healthy,0,0.9971,1,0,0.9955,1,0,0.9987,1,0,0.9984,1
+632,raw/color/Corn_(maize)___healthy/c936eeae-4d4b-4c8c-8ef4-5cb2277a85a5___R.S_HL 8222 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8222,0,Healthy,0,0.9967,1,0,0.9995,1,0,0.9946,1,0,0.9992,1
+633,raw/color/Corn_(maize)___healthy/bda08b6c-bbd4-446c-900e-ba832f139434___R.S_HL 0613.JPG,Corn_(maize)___healthy:::r.s_hl 0613,0,Healthy,0,0.997,1,0,0.9993,1,0,0.9957,1,0,0.9993,1
+634,raw/color/Corn_(maize)___healthy/2c52d7ed-d259-4ce3-b38a-9ecdb86b7e85___R.S_HL 8065 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8065,0,Healthy,0,0.9969,1,0,0.999,1,0,0.9983,1,0,0.9991,1
+635,raw/color/Corn_(maize)___healthy/3b17dc66-b280-4a74-a698-e0ad3d00ea79___R.S_HL 8168 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8168,0,Healthy,0,0.9974,1,0,0.9994,1,0,0.9984,1,0,0.9993,1
+636,raw/color/Corn_(maize)___healthy/9a23af0b-d4ca-4be2-a6cb-8e21af0feb70___R.S_HL 8236 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8236,0,Healthy,0,0.9999,1,0,0.9991,1,0,0.9993,1,0,0.9989,1
+637,raw/color/Corn_(maize)___healthy/cbf52e27-af4f-485c-9bd3-5c33655a3873___R.S_HL 8322 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8322,0,Healthy,0,0.9998,1,0,0.9995,1,0,0.9998,1,0,0.999,1
+638,raw/color/Corn_(maize)___healthy/5048e022-c5a7-4215-a55c-c9576e45f4e2___R.S_HL 0602 copy.jpg,Corn_(maize)___healthy:::r.s_hl 0602,0,Healthy,0,0.9874,1,0,0.9989,1,0,0.9932,1,0,0.9982,1
+639,raw/color/Corn_(maize)___healthy/70e40ed3-9913-451d-8484-8155d38dac04___R.S_HL 7916 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7916,0,Healthy,0,0.998,1,0,0.9987,1,0,0.9991,1,0,0.9993,1
+640,raw/color/Corn_(maize)___healthy/363ba8b2-4b66-4caa-ae2c-df6523aa6da6___R.S_HL 8234 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8234,0,Healthy,0,0.9965,1,0,0.9988,1,0,0.9887,1,0,0.999,1
+641,raw/color/Corn_(maize)___healthy/be5032bc-eb0c-4c05-9f3b-18204a7ba055___R.S_HL 7901 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7901,0,Healthy,0,0.9999,1,0,0.9996,1,0,0.9994,1,0,0.9993,1
+642,raw/color/Corn_(maize)___healthy/2515cbc5-85fa-47cd-81ce-dc2cac6819a5___R.S_HL 8297 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8297,0,Healthy,0,0.999,1,0,0.9993,1,0,0.9979,1,0,0.9992,1
+643,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/be07b9de-4629-49c1-bde7-e4c9b79c55ef___RS_GLSp 4495.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4495,2,Gray leaf spot,2,0.9377,1,2,0.6572,1,2,0.8652,1,2,0.902,1
+644,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ee4db8d4-db61-49b3-85d9-bb8f52518815___RS_GLSp 4687.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4687,2,Gray leaf spot,2,0.937,1,2,0.9333,1,2,0.9836,1,2,0.9715,1
+645,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ae1f25a2-402d-4ada-822f-43f0967a566a___RS_GLSp 4324.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4324,2,Gray leaf spot,2,0.9869,1,2,0.9759,1,2,0.9924,1,2,0.9921,1
+646,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/5786dc07-0a0f-460b-896b-2bb4a240679e___RS_GLSp 7282.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7282,2,Gray leaf spot,2,0.7651,1,2,0.9023,1,2,0.8066,1,3,0.7129,0
+647,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/922d9b80-97b2-4251-a073-0d41bddb0654___RS_GLSp 9359.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9359,2,Gray leaf spot,2,0.9833,1,2,0.9891,1,2,0.9977,1,2,0.9955,1
+648,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/b17b326d-8bb8-4cc7-bff3-183d2cc9a624___RS_GLSp 7280.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7280,2,Gray leaf spot,2,0.9494,1,2,0.9516,1,2,0.992,1,2,0.9713,1
+649,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/c29e2fb4-4bc4-4025-a29f-170a3477cd11___RS_GLSp 4317.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4317,2,Gray leaf spot,2,0.8666,1,2,0.9571,1,2,0.9532,1,2,0.5779,1
+650,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a69da8d8-ed56-4bd8-a6ac-4208b8751cf1___RS_GLSp 9278.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9278,2,Gray leaf spot,2,0.9504,1,2,0.9895,1,2,0.9887,1,2,0.9934,1
+651,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/d0e9b297-cb9f-440a-ac87-3ba307edcf6c___RS_GLSp 7308.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7308,2,Gray leaf spot,2,0.9793,1,2,0.9884,1,2,0.9964,1,2,0.9874,1
+652,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/527b87bb-91fb-4b6b-bb7f-6ff64b09ef80___RS_GLSp 7305.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 7305,2,Gray leaf spot,2,0.9255,1,2,0.9769,1,2,0.9864,1,2,0.9814,1
+653,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/fcf73483-d84f-4278-9ef7-5a715c73c8e1___RS_GLSp 4408 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4408,2,Gray leaf spot,2,0.8458,1,2,0.9012,1,2,0.9759,1,2,0.9134,1
+654,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/bf5a0e46-8924-4bba-9523-ebea44961a54___RS_GLSp 4462.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4462,2,Gray leaf spot,2,0.9868,1,2,0.7078,1,2,0.9971,1,2,0.9669,1
+655,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ce28178f-e53a-4555-90b4-d7156fd8333a___RS_GLSp 9307.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9307,2,Gray leaf spot,3,0.8205,0,3,0.5876,0,3,0.5984,0,2,0.97,1
+656,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/0a01cc10-3892-4311-9c48-0ac6ab3c7c43___RS_GLSp 9352.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9352,2,Gray leaf spot,2,0.8399,1,2,0.9909,1,2,0.9004,1,2,0.9819,1
+657,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/4cd3f6c7-18ed-45eb-ba31-013241482123___RS_GLSp 4292.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4292,2,Gray leaf spot,2,0.779,1,3,0.607,0,2,0.6727,1,3,0.7183,0
+658,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/d9d2f7df-7161-4d20-b0ee-48f8dc8683de___RS_GLSp 9313.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 9313,2,Gray leaf spot,2,0.9788,1,2,0.9671,1,2,0.9916,1,2,0.9834,1
+659,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/28463ffb-8023-41c0-9084-6b5ade2d6ca3___RS_GLSp 4310.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4310,2,Gray leaf spot,2,0.9894,1,2,0.936,1,2,0.9881,1,2,0.9256,1
+660,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/aca41693-0f3c-4fae-a692-5fd2a4db2304___RS_GLSp 4389.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:::rs_glsp 4389,2,Gray leaf spot,2,0.9895,1,2,0.9657,1,2,0.999,1,2,0.9908,1
+661,raw/color/Corn_(maize)___Northern_Leaf_Blight/9943cc83-f708-487b-b45e-a9ac23ee3973___RS_NLB 4045.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4045,3,Northern leaf blight,2,0.466,0,3,0.9951,1,2,0.5531,0,3,0.9254,1
+662,raw/color/Corn_(maize)___Northern_Leaf_Blight/f52ec293-3749-4e11-bcab-2935dcd6eb6d___RS_NLB 4150.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4150,3,Northern leaf blight,3,0.9978,1,3,0.9919,1,3,0.9978,1,3,0.9956,1
+663,raw/color/Corn_(maize)___Northern_Leaf_Blight/3146b6fc-7fe8-4b26-bc9f-faf642acc8b5___RS_NLB 3829.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3829,3,Northern leaf blight,3,0.9332,1,3,0.9913,1,3,0.9354,1,3,0.9168,1
+664,raw/color/Corn_(maize)___Northern_Leaf_Blight/d5ecb0c7-cdd5-46f4-bced-94f35423a245___RS_NLB 4194.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4194,3,Northern leaf blight,3,0.9993,1,3,0.9948,1,3,0.9981,1,3,0.9945,1
+665,raw/color/Corn_(maize)___Northern_Leaf_Blight/7d027426-d1bb-40b5-9d82-55a7f78045bb___RS_NLB 3960.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3960,3,Northern leaf blight,3,0.9756,1,3,0.9744,1,3,0.9843,1,3,0.9433,1
+666,raw/color/Corn_(maize)___Northern_Leaf_Blight/e04b792b-62d1-4447-b9e2-cf3b8f565883___RS_NLB 3879.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3879,3,Northern leaf blight,3,0.8182,1,3,0.9974,1,3,0.7922,1,3,0.9875,1
+667,raw/color/Corn_(maize)___Northern_Leaf_Blight/3138c754-7a79-4d77-8556-edbbf78184d4___RS_NLB 4084.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4084,3,Northern leaf blight,3,0.9975,1,3,0.9983,1,3,0.9941,1,3,0.9904,1
+668,raw/color/Corn_(maize)___Northern_Leaf_Blight/c94c8b78-b8e1-45cf-bac8-80d8a0c6b64d___RS_NLB 0781.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 0781,3,Northern leaf blight,3,0.9954,1,3,0.997,1,3,0.9969,1,3,0.9951,1
+669,raw/color/Corn_(maize)___Northern_Leaf_Blight/b20f5280-a83b-46c0-a611-0febe7199789___RS_NLB 4038.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4038,3,Northern leaf blight,3,0.9961,1,3,0.9939,1,3,0.9951,1,3,0.9721,1
+670,raw/color/Corn_(maize)___Northern_Leaf_Blight/c37ac9c8-61ef-4b63-9475-766b6bfc3dfb___RS_NLB 3644.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3644,3,Northern leaf blight,3,0.9811,1,3,0.963,1,3,0.9731,1,3,0.9726,1
+671,raw/color/Corn_(maize)___Northern_Leaf_Blight/38ee65f9-32f9-49e7-83f8-277ad34fff0d___RS_NLB 4090.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4090,3,Northern leaf blight,3,0.998,1,3,0.9974,1,3,0.9993,1,3,0.995,1
+672,raw/color/Corn_(maize)___Northern_Leaf_Blight/d44bc80c-3578-49e8-8f66-418d7b30132f___RS_NLB 4004.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4004,3,Northern leaf blight,3,0.916,1,3,0.9858,1,3,0.9195,1,3,0.9295,1
+673,raw/color/Corn_(maize)___Northern_Leaf_Blight/24da71bd-3323-41f8-a6e2-7d1a4a438608___RS_NLB 3537.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3537,3,Northern leaf blight,3,0.9902,1,3,0.9961,1,3,0.9974,1,3,0.99,1
+674,raw/color/Corn_(maize)___Northern_Leaf_Blight/1120da51-a165-47bc-b982-2a054f15186c___RS_NLB 3734.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3734,3,Northern leaf blight,3,0.9996,1,3,0.9979,1,3,0.9995,1,3,0.9949,1
+675,raw/color/Corn_(maize)___Northern_Leaf_Blight/4d8cfcae-64e2-49e0-964f-01f6b39a23b4___RS_NLB 3631.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3631,3,Northern leaf blight,3,0.9985,1,3,0.9976,1,3,0.9883,1,3,0.995,1
+676,raw/color/Corn_(maize)___Northern_Leaf_Blight/b5721e14-a2cf-4010-96cf-9716630155e1___RS_NLB 3552.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3552,3,Northern leaf blight,3,0.9928,1,3,0.9984,1,3,0.9965,1,3,0.997,1
+677,raw/color/Corn_(maize)___Northern_Leaf_Blight/04d8e1d6-766e-4fcc-9bac-42efb9e6ad33___RS_NLB 3620.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3620,3,Northern leaf blight,3,0.8682,1,3,0.973,1,3,0.8581,1,3,0.9781,1
+678,raw/color/Corn_(maize)___Northern_Leaf_Blight/050342b4-44fa-4fba-8c56-88e3b575a78e___RS_NLB 3887.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3887,3,Northern leaf blight,3,0.6448,1,3,0.9827,1,3,0.8797,1,3,0.9,1
+679,raw/color/Corn_(maize)___Northern_Leaf_Blight/ebb837be-867e-417a-8a0a-04fd3f0570ba___RS_NLB 4087.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4087,3,Northern leaf blight,3,0.9448,1,3,0.9947,1,3,0.991,1,3,0.9947,1
+680,raw/color/Corn_(maize)___Northern_Leaf_Blight/92d654a4-bd4d-48ed-9bdf-1750662ae4af___RS_NLB 4088.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4088,3,Northern leaf blight,3,0.9883,1,3,0.9967,1,3,0.9984,1,3,0.9922,1
+681,raw/color/Corn_(maize)___Northern_Leaf_Blight/40ca043f-ee3d-4327-95ee-09d7b41ebfc4___RS_NLB 3890.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3890,3,Northern leaf blight,2,0.7576,0,3,0.9771,1,2,0.5405,0,3,0.82,1
+682,raw/color/Corn_(maize)___Northern_Leaf_Blight/2ea20efb-b8d6-4ff9-8e72-418fd4a239f0___RS_NLB 4022.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4022,3,Northern leaf blight,3,0.9852,1,3,0.9959,1,3,0.9975,1,3,0.9762,1
+683,raw/color/Corn_(maize)___Northern_Leaf_Blight/e76e03e7-ee83-4c2e-9780-188e6fde75a1___RS_NLB 4007.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4007,3,Northern leaf blight,3,0.9941,1,3,0.998,1,3,0.9993,1,3,0.9929,1
+684,raw/color/Corn_(maize)___Northern_Leaf_Blight/f546ba30-4b0b-4906-a527-bb4834df87cd___RS_NLB 3558.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3558,3,Northern leaf blight,3,0.9955,1,3,0.997,1,3,0.9958,1,3,0.9917,1
+685,raw/color/Corn_(maize)___Northern_Leaf_Blight/ba2884c9-c118-441a-8095-9a287f8a865d___RS_NLB 3954 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3954,3,Northern leaf blight,3,0.7216,1,3,0.9979,1,3,0.9853,1,3,0.9902,1
+686,raw/color/Corn_(maize)___Northern_Leaf_Blight/1b48b86b-f9ed-4df8-9a3d-213e188d3ff9___RS_NLB 3806 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3806,3,Northern leaf blight,2,0.7849,0,3,0.5321,1,2,0.7352,0,2,0.6363,0
+687,raw/color/Corn_(maize)___Northern_Leaf_Blight/dafabebd-c6d1-4f69-a7a9-45f5c959f9a1___RS_NLB 3571.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3571,3,Northern leaf blight,3,0.9791,1,3,0.9958,1,3,0.9909,1,3,0.9968,1
+688,raw/color/Corn_(maize)___Northern_Leaf_Blight/5f2a5580-11f2-41c1-841c-a2f912fb7a05___RS_NLB 3817.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3817,3,Northern leaf blight,3,0.9988,1,3,0.9982,1,3,0.9999,1,3,0.9932,1
+689,raw/color/Corn_(maize)___Northern_Leaf_Blight/a3e748ad-0428-4758-8fdd-8887432b9724___RS_NLB 3864.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3864,3,Northern leaf blight,3,0.9973,1,3,0.9983,1,3,0.9983,1,3,0.99,1
+690,raw/color/Corn_(maize)___Northern_Leaf_Blight/dbc0dc71-c477-4d79-9c13-479bbbe783c8___RS_NLB 3931 copy.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3931,3,Northern leaf blight,3,0.9816,1,3,0.9943,1,3,0.9793,1,3,0.9683,1
+691,raw/color/Corn_(maize)___Northern_Leaf_Blight/70e430b3-75ca-4317-bc22-78674a825341___RS_NLB 4025.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4025,3,Northern leaf blight,3,0.9204,1,3,0.9979,1,3,0.9381,1,3,0.9923,1
+692,raw/color/Corn_(maize)___Northern_Leaf_Blight/9986cb1f-ac94-4f95-b9a1-3815296b66cb___RS_NLB 3806 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3806,3,Northern leaf blight,2,0.6311,0,3,0.9757,1,3,0.8818,1,3,0.8079,1
+693,raw/color/Corn_(maize)___Northern_Leaf_Blight/b373622c-c171-47f4-adcb-c08ea46dad12___RS_NLB 4237.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 4237,3,Northern leaf blight,3,0.9711,1,3,0.9978,1,3,0.9781,1,3,0.9696,1
+694,raw/color/Corn_(maize)___Northern_Leaf_Blight/76071bfd-f326-4e3d-b3b9-c2d364ec2d49___RS_NLB 3623.JPG,Corn_(maize)___Northern_Leaf_Blight:::rs_nlb 3623,3,Northern leaf blight,3,0.8639,1,3,0.9916,1,3,0.9287,1,3,0.9815,1
+695,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2453.JPG,Corn_(maize)___Common_rust_:::rs_rust 2453,1,Common rust,1,0.9992,1,1,0.9997,1,1,0.9998,1,1,0.9994,1
+696,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2533.JPG,Corn_(maize)___Common_rust_:::rs_rust 2533,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9994,1,1,0.9993,1
+697,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2382.JPG,Corn_(maize)___Common_rust_:::rs_rust 2382,1,Common rust,1,0.9974,1,1,0.9994,1,1,0.9991,1,1,0.9993,1
+698,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1817.JPG,Corn_(maize)___Common_rust_:::rs_rust 1817,1,Common rust,1,0.9997,1,1,0.9996,1,1,0.9999,1,1,0.9987,1
+699,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2669.JPG,Corn_(maize)___Common_rust_:::rs_rust 2669,1,Common rust,1,0.9843,1,1,0.9992,1,1,0.9932,1,1,0.9992,1
+700,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2125.JPG,Corn_(maize)___Common_rust_:::rs_rust 2125,1,Common rust,1,0.9908,1,1,0.9997,1,1,0.9988,1,1,0.9986,1
+701,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2517.JPG,Corn_(maize)___Common_rust_:::rs_rust 2517,1,Common rust,1,0.9996,1,1,0.9996,1,1,0.9988,1,1,0.9994,1
+702,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1920.JPG,Corn_(maize)___Common_rust_:::rs_rust 1920,1,Common rust,1,0.9997,1,1,0.9996,1,1,0.9999,1,1,0.9994,1
+703,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2398.JPG,Corn_(maize)___Common_rust_:::rs_rust 2398,1,Common rust,1,0.9892,1,1,0.9994,1,1,0.9958,1,1,0.9983,1
+704,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2644.JPG,Corn_(maize)___Common_rust_:::rs_rust 2644,1,Common rust,1,1.0,1,1,0.9997,1,1,0.9997,1,1,0.9995,1
+705,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2093.JPG,Corn_(maize)___Common_rust_:::rs_rust 2093,1,Common rust,1,0.9995,1,1,0.9996,1,1,0.9998,1,1,0.9993,1
+706,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2200.JPG,Corn_(maize)___Common_rust_:::rs_rust 2200,1,Common rust,1,0.9985,1,1,0.9997,1,1,0.9984,1,1,0.9993,1
+707,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2419.JPG,Corn_(maize)___Common_rust_:::rs_rust 2419,1,Common rust,1,0.9999,1,1,0.9997,1,1,1.0,1,1,0.9994,1
+708,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2452.JPG,Corn_(maize)___Common_rust_:::rs_rust 2452,1,Common rust,1,0.9992,1,1,0.9997,1,1,0.9996,1,1,0.9987,1
+709,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2410.JPG,Corn_(maize)___Common_rust_:::rs_rust 2410,1,Common rust,1,0.9986,1,1,0.9996,1,1,0.9999,1,1,0.9989,1
+710,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2727.JPG,Corn_(maize)___Common_rust_:::rs_rust 2727,1,Common rust,1,0.9994,1,1,0.9996,1,1,0.9992,1,1,0.9995,1
+711,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2218.JPG,Corn_(maize)___Common_rust_:::rs_rust 2218,1,Common rust,1,0.9994,1,1,0.9995,1,1,0.9985,1,1,0.9993,1
+712,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2365.JPG,Corn_(maize)___Common_rust_:::rs_rust 2365,1,Common rust,1,0.9977,1,1,0.9997,1,1,0.9995,1,1,0.9985,1
+713,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1719.JPG,Corn_(maize)___Common_rust_:::rs_rust 1719,1,Common rust,1,0.9944,1,1,0.9995,1,1,0.9884,1,1,0.9993,1
+714,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1648.JPG,Corn_(maize)___Common_rust_:::rs_rust 1648,1,Common rust,1,0.8964,1,1,0.9997,1,1,0.9157,1,1,0.9993,1
+715,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1639.JPG,Corn_(maize)___Common_rust_:::rs_rust 1639,1,Common rust,1,0.9994,1,1,0.9996,1,1,0.9998,1,1,0.9994,1
+716,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1915.JPG,Corn_(maize)___Common_rust_:::rs_rust 1915,1,Common rust,1,0.9985,1,1,0.9996,1,1,0.9991,1,1,0.9982,1
+717,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2107.JPG,Corn_(maize)___Common_rust_:::rs_rust 2107,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9999,1,1,0.9993,1
+718,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2082.JPG,Corn_(maize)___Common_rust_:::rs_rust 2082,1,Common rust,1,0.9979,1,1,0.9996,1,1,0.9997,1,1,0.9994,1
+719,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2518.JPG,Corn_(maize)___Common_rust_:::rs_rust 2518,1,Common rust,1,0.9998,1,1,0.9997,1,1,0.9998,1,1,0.9994,1
+720,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2376.JPG,Corn_(maize)___Common_rust_:::rs_rust 2376,1,Common rust,1,0.9945,1,1,0.9997,1,1,0.9949,1,1,0.9993,1
+721,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2409.JPG,Corn_(maize)___Common_rust_:::rs_rust 2409,1,Common rust,1,0.9973,1,1,0.9996,1,1,0.9987,1,1,0.9994,1
+722,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2015.JPG,Corn_(maize)___Common_rust_:::rs_rust 2015,1,Common rust,1,0.9982,1,1,0.9996,1,1,0.9972,1,1,0.9994,1
+723,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2506.JPG,Corn_(maize)___Common_rust_:::rs_rust 2506,1,Common rust,1,0.9997,1,1,0.9996,1,1,0.9998,1,1,0.9994,1
+724,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2143.JPG,Corn_(maize)___Common_rust_:::rs_rust 2143,1,Common rust,1,0.9749,1,1,0.9996,1,1,0.9855,1,1,0.9991,1
+725,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2079.JPG,Corn_(maize)___Common_rust_:::rs_rust 2079,1,Common rust,1,0.9996,1,1,0.9995,1,1,0.9997,1,1,0.9994,1
+726,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2386.JPG,Corn_(maize)___Common_rust_:::rs_rust 2386,1,Common rust,1,0.9875,1,1,0.9995,1,1,0.9977,1,1,0.9993,1
+727,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1623.JPG,Corn_(maize)___Common_rust_:::rs_rust 1623,1,Common rust,1,0.9801,1,1,0.9996,1,1,0.9895,1,1,0.9961,1
+728,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1693.JPG,Corn_(maize)___Common_rust_:::rs_rust 1693,1,Common rust,1,0.9996,1,1,0.9997,1,1,0.999,1,1,0.9994,1
+729,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2753.JPG,Corn_(maize)___Common_rust_:::rs_rust 2753,1,Common rust,1,0.9929,1,1,0.9995,1,1,0.9978,1,1,0.9989,1
+730,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2654.JPG,Corn_(maize)___Common_rust_:::rs_rust 2654,1,Common rust,1,0.9923,1,1,0.9996,1,1,0.9952,1,1,0.9991,1
+731,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2201.JPG,Corn_(maize)___Common_rust_:::rs_rust 2201,1,Common rust,1,0.9957,1,1,0.9997,1,1,0.9959,1,1,0.9984,1
+732,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2213.JPG,Corn_(maize)___Common_rust_:::rs_rust 2213,1,Common rust,1,0.9938,1,1,0.9997,1,1,0.9964,1,1,0.9994,1
+733,raw/color/Corn_(maize)___Common_rust_/RS_Rust 1801.JPG,Corn_(maize)___Common_rust_:::rs_rust 1801,1,Common rust,1,0.9998,1,1,0.9996,1,1,0.9999,1,1,0.9994,1
+734,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2489.JPG,Corn_(maize)___Common_rust_:::rs_rust 2489,1,Common rust,1,0.9996,1,1,0.9997,1,1,0.9985,1,1,0.9985,1
+735,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2692.JPG,Corn_(maize)___Common_rust_:::rs_rust 2692,1,Common rust,1,0.9695,1,1,0.9996,1,1,0.9807,1,1,0.9994,1
+736,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2087.JPG,Corn_(maize)___Common_rust_:::rs_rust 2087,1,Common rust,1,0.9994,1,1,0.9997,1,1,0.9994,1,1,0.9992,1
+737,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2281.JPG,Corn_(maize)___Common_rust_:::rs_rust 2281,1,Common rust,1,0.9984,1,1,0.9995,1,1,0.999,1,1,0.999,1
+738,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2174.JPG,Corn_(maize)___Common_rust_:::rs_rust 2174,1,Common rust,1,0.9999,1,1,0.9997,1,1,0.9986,1,1,0.9993,1
+739,raw/color/Corn_(maize)___healthy/026bd735-b9f4-4eab-86f3-23df15dbec95___R.S_HL 7938 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7938,0,Healthy,0,0.9949,1,0,0.9995,1,0,0.9983,1,0,0.9994,1
+740,raw/color/Corn_(maize)___healthy/365694a5-6ad3-46c2-a929-5de7b0dce2e2___R.S_HL 8066 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8066,0,Healthy,0,0.9913,1,0,0.9995,1,0,0.9923,1,0,0.9993,1
+741,raw/color/Corn_(maize)___healthy/2af59ffa-49d7-4c0f-963c-d7b8a0dbd852___R.S_HL 8122 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8122,0,Healthy,0,0.9971,1,0,0.9455,1,0,0.9994,1,0,0.9991,1
+742,raw/color/Corn_(maize)___healthy/4a54e4fc-cc6f-47f9-b41e-f9d34c94abbd___R.S_HL 8200 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8200,0,Healthy,0,0.999,1,0,0.9989,1,0,0.99,1,0,0.9987,1
+743,raw/color/Corn_(maize)___healthy/d552ad85-4b43-430b-97fc-eaeddbaa78f6___R.S_HL 5506 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5506,0,Healthy,0,0.9989,1,0,0.9992,1,0,0.9981,1,0,0.9993,1
+744,raw/color/Corn_(maize)___healthy/aa330d9f-d7a0-4bad-8f95-d6e11a1f95bf___R.S_HL 7893 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7893,0,Healthy,0,0.9986,1,0,0.9992,1,0,0.9986,1,0,0.9993,1
+745,raw/color/Corn_(maize)___healthy/4c5a712f-aed9-462c-af79-4a5e215c3bf2___R.S_HL 8175 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8175,0,Healthy,0,0.9993,1,0,0.9937,1,0,0.9729,1,0,0.9985,1
+746,raw/color/Corn_(maize)___healthy/4375eeae-d9d5-49de-be1e-d58d0909013d___R.S_HL 8078 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8078,0,Healthy,0,0.9993,1,0,0.9989,1,0,0.9982,1,0,0.9991,1
+747,raw/color/Corn_(maize)___healthy/99020386-3a33-4b62-b707-2986786393c3___R.S_HL 8200 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8200,0,Healthy,0,0.9867,1,0,0.9971,1,0,0.9933,1,0,0.9979,1
+748,raw/color/Corn_(maize)___healthy/be7c9d7f-2a89-4364-9173-76eecdd3d29e___R.S_HL 8298 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8298,0,Healthy,0,0.9964,1,0,0.9996,1,0,0.9956,1,0,0.9991,1
+749,raw/color/Corn_(maize)___healthy/2b3274d3-f41c-4dc7-abbd-13a70e922787___R.S_HL 5509 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 5509,0,Healthy,0,0.9989,1,0,0.9994,1,0,0.9978,1,0,0.9994,1
+750,raw/color/Corn_(maize)___healthy/0a5cb475-a6e8-4233-b251-bc5165868730___R.S_HL 7978 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7978,0,Healthy,0,0.9987,1,0,0.9855,1,0,0.9973,1,0,0.9985,1
+751,raw/color/Corn_(maize)___healthy/753b1a00-7ef2-42dc-9475-c030958cb2bd___R.S_HL 7937 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7937,0,Healthy,0,0.9959,1,0,0.9995,1,0,0.9967,1,0,0.999,1
+752,raw/color/Corn_(maize)___healthy/b5ec1705-1a9d-40c2-ad94-9aa3ef4852f3___R.S_HL 5500 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 5500,0,Healthy,0,0.9992,1,0,0.9994,1,0,0.9986,1,0,0.9993,1
+753,raw/color/Corn_(maize)___healthy/4003f1ff-d041-4e9e-b021-d7cacb9b016f___R.S_HL 8051 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8051,0,Healthy,0,0.9985,1,0,0.9994,1,0,0.9936,1,0,0.9992,1
+754,raw/color/Corn_(maize)___healthy/15ae6db6-3718-49bf-8b93-e0a3d692a3af___R.S_HL 7901 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7901,0,Healthy,0,0.9977,1,0,0.9986,1,0,0.9956,1,0,0.9994,1
+755,raw/color/Corn_(maize)___healthy/abcb076f-c7b8-4feb-98aa-2e65669af656___R.S_HL 7886 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7886,0,Healthy,0,0.9979,1,0,0.9994,1,0,0.999,1,0,0.9993,1
+756,raw/color/Corn_(maize)___healthy/b16016da-ada7-4a6e-897b-5dba6b42a6cd___R.S_HL 8119 copy 3.jpg,Corn_(maize)___healthy:::r.s_hl 8119,0,Healthy,0,0.9993,1,0,0.9993,1,0,0.9997,1,0,0.999,1
+757,raw/color/Corn_(maize)___healthy/fce4ba31-79ff-4a4e-8666-7341f9fde957___R.S_HL 8061 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8061,0,Healthy,0,0.9985,1,0,0.9995,1,0,0.9923,1,0,0.9994,1
+758,raw/color/Corn_(maize)___healthy/6eb1c523-f86b-4e13-9391-73573d0b0665___R.S_HL 8119 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8119,0,Healthy,0,0.9976,1,0,0.9901,1,0,0.9974,1,0,0.9985,1
+759,raw/color/Corn_(maize)___healthy/bf91d1c5-83ae-42d4-bb95-a4a994ea8ed9___R.S_HL 8257 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8257,0,Healthy,0,0.9979,1,0,0.9343,1,0,0.9998,1,0,0.9988,1
+760,raw/color/Corn_(maize)___healthy/216989d3-2721-4c2d-b279-763d393d8c03___R.S_HL 7879 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7879,0,Healthy,0,0.9992,1,0,0.9994,1,0,0.9995,1,0,0.9992,1
+761,raw/color/Corn_(maize)___healthy/0761360f-9118-4019-a513-e0b80d871a3d___R.S_HL 8175 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8175,0,Healthy,0,0.9965,1,0,0.9981,1,0,0.9506,1,0,0.9989,1
+762,raw/color/Corn_(maize)___healthy/29e8bca1-adfb-4f65-ad4d-f412fd3f887a___R.S_HL 7997 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7997,0,Healthy,0,0.9968,1,0,0.9996,1,0,0.9992,1,0,0.9991,1
+763,raw/color/Corn_(maize)___healthy/8f37159d-ef5f-45c7-8d10-42534761761a___R.S_HL 8261 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8261,0,Healthy,0,0.9968,1,0,0.9994,1,0,0.9946,1,0,0.9993,1
+764,raw/color/Corn_(maize)___healthy/1f5c2a29-e3b6-4d3e-9fbc-019d6bf7ed94___R.S_HL 0614 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 0614,0,Healthy,0,0.9991,1,0,0.9994,1,0,0.9985,1,0,0.9991,1
+765,raw/color/Corn_(maize)___healthy/a5c6b475-da4f-4f43-a383-20fbaae78616___R.S_HL 7950 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7950,0,Healthy,0,0.9961,1,0,0.9931,1,0,0.9941,1,0,0.9992,1
+766,raw/color/Corn_(maize)___healthy/c6d72b1a-9f34-4d50-8c80-a5628f60fc21___R.S_HL 8117 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8117,0,Healthy,0,0.9929,1,0,0.5801,1,0,0.9986,1,0,0.9983,1
+767,raw/color/Corn_(maize)___healthy/30213a02-eea7-46a3-af9c-0078b93bb2b9___R.S_HL 8308 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8308,0,Healthy,0,0.9978,1,0,0.9845,1,0,0.9952,1,0,0.9978,1
+768,raw/color/Corn_(maize)___healthy/dfadedc1-b741-451c-9871-a8f7ba9db906___R.S_HL 7969 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7969,0,Healthy,0,0.9987,1,0,0.9989,1,0,0.997,1,0,0.9993,1
+769,raw/color/Corn_(maize)___healthy/e1b7f0d4-be03-417b-8edb-77c4e7b37e53___R.S_HL 8297 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8297,0,Healthy,0,0.995,1,0,0.9984,1,0,0.9946,1,0,0.999,1
+770,raw/color/Corn_(maize)___healthy/8d6f1315-ca04-46ac-a566-528838390308___R.S_HL 5539 copy.jpg,Corn_(maize)___healthy:::r.s_hl 5539,0,Healthy,0,0.9986,1,0,0.9994,1,0,0.9987,1,0,0.9991,1
+771,raw/color/Corn_(maize)___healthy/28f12cbf-1dfe-4e3b-98b1-006502a20077___R.S_HL 7948 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7948,0,Healthy,0,0.999,1,0,0.9995,1,0,0.9986,1,0,0.9993,1
+772,raw/color/Corn_(maize)___healthy/b2504449-0995-421c-b91b-ab3c6d90df41___R.S_HL 8186 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8186,0,Healthy,0,0.9979,1,0,0.9994,1,0,0.9873,1,0,0.9991,1
+773,raw/color/Corn_(maize)___healthy/af25549e-f09a-4fa5-958b-aa9c49ac6119___R.S_HL 8122 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8122,0,Healthy,0,0.9968,1,0,0.9988,1,0,0.999,1,0,0.9993,1
+774,raw/color/Corn_(maize)___healthy/6b1b41a1-16f3-4d6f-ae52-de5d93b6c368___R.S_HL 7959 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 7959,0,Healthy,0,0.9994,1,0,0.9995,1,0,0.9986,1,0,0.9991,1
+775,raw/color/Corn_(maize)___healthy/e42857cd-7a60-4b42-9bbb-28d3154fe7f1___R.S_HL 8138 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8138,0,Healthy,0,0.9956,1,0,0.9993,1,0,0.9805,1,0,0.9988,1
+776,raw/color/Corn_(maize)___healthy/5467efda-f4ec-4f5e-94b8-8bc0fd19c7ac___R.S_HL 8148 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8148,0,Healthy,0,0.9987,1,0,0.9982,1,0,0.9975,1,0,0.9988,1
+777,raw/color/Corn_(maize)___healthy/4f27ff1a-29dd-439d-8445-a5b73998da5c___R.S_HL 8044 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8044,0,Healthy,0,0.9996,1,0,0.9983,1,0,0.9998,1,0,0.9987,1
+778,raw/color/Corn_(maize)___healthy/d12e9409-9a3d-4045-9042-729b5c29a7cd___R.S_HL 8090 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8090,0,Healthy,0,0.9989,1,0,0.9989,1,0,0.9933,1,0,0.9988,1
+779,raw/color/Corn_(maize)___healthy/03000565-29dc-4d56-8132-a5d0d36a8359___R.S_HL 0602.JPG,Corn_(maize)___healthy:::r.s_hl 0602,0,Healthy,0,0.9998,1,0,0.9983,1,0,0.9998,1,0,0.9986,1
+780,raw/color/Corn_(maize)___healthy/0fc33543-ee37-47e4-9207-5c4e5ee8302c___R.S_HL 8257 copy.jpg,Corn_(maize)___healthy:::r.s_hl 8257,0,Healthy,0,0.9975,1,0,0.9995,1,0,0.9967,1,0,0.9992,1
+781,raw/color/Corn_(maize)___healthy/9d205e36-c1d6-40d6-93b8-ebd1c732ff00___R.S_HL 8085 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8085,0,Healthy,0,0.9828,1,0,0.9882,1,0,0.9303,1,0,0.9989,1
+782,raw/color/Corn_(maize)___healthy/2bc73f3d-9886-4873-8c78-835f1c219878___R.S_HL 7980 copy.jpg,Corn_(maize)___healthy:::r.s_hl 7980,0,Healthy,0,0.9994,1,0,0.9994,1,0,0.9985,1,0,0.9994,1
+783,raw/color/Corn_(maize)___healthy/270ba8ed-21f5-43cc-b401-7b643ce5f65d___R.S_HL 8090 copy 2.jpg,Corn_(maize)___healthy:::r.s_hl 8090,0,Healthy,0,0.997,1,0,0.9965,1,0,0.9754,1,0,0.998,1

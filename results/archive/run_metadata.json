@@ -1,0 +1,72 @@
+{
+  "dataset": "mohanty/PlantVillage",
+  "dataset_config": "color",
+  "classes": [
+    "Healthy",
+    "Common rust",
+    "Gray leaf spot",
+    "Northern leaf blight"
+  ],
+  "seed": 4211,
+  "image_size": 224,
+  "batch_size": 32,
+  "epochs_max": 5,
+  "validation_fraction_by_leaf": 0.2,
+  "device": "cuda",
+  "torch_version": "2.11.0+cu130",
+  "timm_version": "1.0.30",
+  "results": [
+    {
+      "model": "resnet18",
+      "condition": "standard",
+      "best_epoch": 3,
+      "accuracy": 0.9642857142857143,
+      "macro_f1": 0.9504568106921885,
+      "parameters": 11178564,
+      "checkpoint_mb": 42.72126293182373,
+      "latency_ms_per_batch": 13.77889666666666,
+      "latency_ms_per_image": 0.4305905208333331,
+      "batch_size": 32,
+      "device": "cuda"
+    },
+    {
+      "model": "deit_tiny",
+      "condition": "standard",
+      "best_epoch": 5,
+      "accuracy": 0.9885204081632653,
+      "macro_f1": 0.9830228199757468,
+      "parameters": 5525188,
+      "checkpoint_mb": 21.13542079925537,
+      "latency_ms_per_batch": 12.713131600000338,
+      "latency_ms_per_image": 0.39728536250001056,
+      "batch_size": 32,
+      "device": "cuda"
+    },
+    {
+      "model": "resnet18",
+      "condition": "augmented",
+      "best_epoch": 4,
+      "accuracy": 0.9719387755102041,
+      "macro_f1": 0.9600009324565755,
+      "parameters": 11178564,
+      "checkpoint_mb": 42.72138500213623,
+      "latency_ms_per_batch": 14.303364066667731,
+      "latency_ms_per_image": 0.4469801270833666,
+      "batch_size": 32,
+      "device": "cuda"
+    },
+    {
+      "model": "deit_tiny",
+      "condition": "augmented",
+      "best_epoch": 4,
+      "accuracy": 0.9808673469387755,
+      "macro_f1": 0.972381476091708,
+      "parameters": 5525188,
+      "checkpoint_mb": 21.135571479797363,
+      "latency_ms_per_batch": 12.820121999999401,
+      "latency_ms_per_image": 0.4006288124999813,
+      "batch_size": 32,
+      "device": "cuda"
+    }
+  ]
+}
