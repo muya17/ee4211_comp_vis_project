@@ -1,6 +1,7 @@
 .ipynb_checkpoints/
 __pycache__/
 *.py[cod]
+.venv/
 
 # Common ML artifacts (keep results/figures + RESULTS.md tracked)
 checkpoints/
@@ -14,14 +15,17 @@ runs/
 *.tar
 *.tar.gz
 
-# Datasets (usually too large for git)
-data/
+# Datasets are too large for Git; keep the small audit manifests tracked.
+data/*
+!data/*.tsv
 dataset/
 datasets/
 
 .DS_Store
 Thumbs.db
-
 # Slurm logs
 slurm-*.out
 slurm-*.err
+
+# Hugging Face cache (token/cache must not be committed)
+.hfcache/

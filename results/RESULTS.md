@@ -72,7 +72,46 @@ look NLB-like, where DeiT is correct.
 Error confidence is reasonable: mean max-probability is 0.982 on correct images and 0.774
 on errors; only 4 of DeiT's 9 errors are above 0.9 confidence.
 
-## 4. Data-quality checks
+## 4. External zero-shot: PlantDoc
+
+The four checkpoints were evaluated on 2026-11-14 without any PlantDoc training on the
+verified 376-image maize manifest (350 train + 26 test; detail in `PLANTDOC_ZERO_SHOT.md`). On the official
+26-image test, ResNet-18 standard scores 30.8% / 0.348 macro-F1 and DeiT-Tiny standard
+23.1% / 0.255. On the larger 350-image probe, ResNet-18 standard scores 31.7% / 0.337 and
+DeiT-Tiny standard 27.7% / 0.304. Three-class uniform chance is 33.3%; prior-matched random
+is 38.5–39.0%; majority-class baselines are 46.2% / 0.211 (26 images) and 51.4% / 0.226
+(350). With the four-class output, the models are **at or below chance on accuracy** while
+beating the majority on macro-F1, because they spread predictions across classes. Wilson 95% CIs for ResNet-18 accuracy are [16.5, 50.0] on the 26-image test and
+[27.1, 36.8] on the 350-image probe; the 26-image interval overlaps the majority baseline,
+so the larger probe carries the stronger claim.
+
+- The in-domain winner is not the external winner: DeiT-Tiny falls from 98.85% to 23–28%,
+  ResNet-18 from 96.43% to 31–32%. External McNemar p = 0.15 on the 350 probe and 0.73 on
+  the 26-image test, so the ranking reversal is descriptive, not statistically established.
+- The error structure is a domain bias, not random noise. On the 350 images, ResNet-18
+  predicts Gray leaf spot 193 times for 64 true cases and sends 57 diseased leaves to
+  Healthy; Common-rust recall is 0.18 and NLB recall 0.30.
+- The C-PD reconstruction (576 crops) does not close the gap: best 26-image 34.6%, probe
+  34.3% at parent level; no raw-vs-crop difference is significant. See
+  `PLANTDOC_CPD_EVAL.md`.
+- **The four-class Healthy output is a confound.** PlantDoc has no Healthy class; removing
+  that output raises accuracy to 38.5–42.3% (26) and 38.6–40.9% (350); C-PD parent-level
+  reaches 43.1–48.0%, still below the 51.4% majority. A three-class linear probe on frozen
+  ResNet features gives raw 38.0 / C-PD parent 45.7 — not better than the forced 4-class
+  result. The disease probabilities are already useful; the residual is domain/label/class
+  bias. See `PLANTDOC_HEALTHY_DIAGNOSTIC.md`.
+- This is **not** comparable to Xiang et al. (2026): their 32.05% is a 21-class leaf-crop
+  benchmark (uniform chance 4.76%), while this is a 3-class raw-image benchmark (uniform
+  chance 33.3%; prior-matched random 38.5–39.0%). The models are at or below chance on
+  accuracy. The numerical similarity is coincidental, not corroboration.
+- Caveats: 26-image official test, three cross-split duplicate conflicts, an assumed
+  "Corn leaf blight" → NLB mapping, internet-sourced labels, raw images (not the 9,216-crop
+  C-PD), no adaptation. The public classification release has 2,578 images (2,342/236),
+  13 species and 28 class dirs, versus the paper's 2,598/2,360/238/27; 20 images are missing.
+  `results/figures/plantdoc_errors.png` shows high-confidence failures that mix background
+  and lesion-scale shortcuts with likely PlantDoc label noise.
+
+## 5. Data-quality checks
 
 - Published split leak: 216 physical maize leaves shared between color_train and
   color_test, because `leaf-map.json` has no `Corn_(maize)` entries. Rebuild fixes it;
@@ -85,12 +124,14 @@ on errors; only 4 of DeiT's 9 errors are above 0.9 confidence.
 - Test set: 784 images from 622 leaves (max 4 images/leaf). Clustering is mild; McNemar
   p-values are slightly optimistic because images from one leaf are not independent.
 
-## 5. Caveats to state in the report
+## 6. Caveats to state in the report
 
 1. One seed and one split. The CIs above are test-sampling intervals; they do not capture
    training variance. Three seeds for the standard pair would firm up the architecture claim.
-2. In-domain only. Nothing here tests the project's core "beyond clean backgrounds"
-   question; a separate robustness/external experiment is still needed.
+2. The external test is PlantDoc, not African field data. The zero-shot drop is large
+   (Section 4), but the official maize test is 26 images, three cross-split duplicates have
+   conflicting labels, and "Corn leaf blight" is assumed to mean NLB. Do not present it as
+   field validation.
 3. "Augmented" means mild ColorJitter (brightness/contrast/saturation/hue) only.
    Resize, random crop, and horizontal flip are in **both** conditions. Do not describe
    this as realistic field augmentation.
@@ -106,26 +147,26 @@ on errors; only 4 of DeiT's 9 errors are above 0.9 confidence.
 7. Latency numbers are batch-32 throughput with AMP on a T4, not single-image or edge
    latency. Do not present them as deployment measurements.
 
-## 6. Suggested next experiments
+## 7. Suggested next experiments
 
-1. **Corruption robustness (cheapest, highest value).** Reload the four saved checkpoints
-   and evaluate the same 784 test images under brightness, contrast, blur, Gaussian noise,
-   and JPEG compression at 2–3 severities. Report macro-F1 vs severity for all four runs.
-   This directly tests the "beyond clean backgrounds" framing and asks whether the
-   jitter-trained models are more robust even though clean accuracy is unchanged.
-2. **PlantDoc zero-shot (optional, weak).** Only three corn classes map to this label space
-   (GLS, leaf blight, rust); PlantDoc's official corn test set has just 26 images
-   (4 GLS / 12 blight / 10 rust). All 350 corn images could be used for zero-shot evaluation
-   if no PlantDoc training is done, but GLS has only 64 images. Treat as a small external
-   probe, not a headline result.
+1. **Target-domain adaptation.** Fine-tune or linear-probe on a PlantDoc training portion
+   and evaluate on the untouched PlantDoc test portion. Compare zero-shot, adapted, and
+   PlantVillage-only models. With 350 images, use a small held-out split or 5-fold CV and
+   expect wide confidence intervals; do not tune on the test portion.
+2. **Corruption robustness.** Evaluate the 784 PlantVillage test images under brightness,
+   contrast, blur, Gaussian noise, and JPEG compression at two or three severities. This
+   separates photometric sensitivity from background/domain shift.
 3. **Three seeds** for the standard pair, time permitting, to put error bars on the
-   architecture gap.
+   in-domain architecture gap.
 
-## 7. Files
+## 8. Files
 
-- `test_manifest.csv` — 784 test rows with image path, leaf ID, label, and per-model
-  prediction/confidence/correctness. This is the mapping needed to regenerate error
-  figures or run the corruption benchmark outside the Colab session.
-- `figures/deit_standard_errors.png` — all 9 DeiT-standard errors.
-- `figures/resnet18_standard_only_errors.png` — six errors ResNet makes and DeiT fixes.
-- Source archive: `../../maize_cv_results.zip` (checkpoints, JSON, CSVs).
+- `test_manifest.csv` — 784 in-domain test rows with image path, leaf ID, label, and
+  per-model prediction/confidence/correctness.
+- `PLANTDOC_ZERO_SHOT.md` — external protocol, tables, confusion matrices and caveats.
+- `plantdoc_zero_shot_predictions.csv` / `plantdoc_zero_shot_summary.csv` — per-image and
+  aggregate external results.
+- `figures/deit_standard_errors.png` — all 9 DeiT-standard in-domain errors.
+- `figures/resnet18_standard_only_errors.png` — six in-domain errors ResNet makes and DeiT fixes.
+- `../../maize_cv_results.zip` — source checkpoint/metrics archive for the in-domain run.
+- `../data/plantdoc_maize_manifest.tsv` — verified 376-image PlantDoc maize manifest.
