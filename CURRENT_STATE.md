@@ -63,6 +63,13 @@ Treating the PlantVillage 4-class checkpoints as a healthy-vs-damaged detector
 ~0.11-0.14). The leaf-close-up model does not transfer to whole-plant field photos, even for
 a coarse healthy/damaged split. Script: `scripts/cameroon_zero_shot_probe.py`.
 
+## Cameroon field-disjoint run (ready)
+
+The S/M1 bundle is public at `muya-codes/cameroon-maize-field` (844 images, downscaled to
+max 1024). `run_cameroon_field.py` downloads it and runs the six leave-one-field-out folds
+for ResNet-18 and DeiT-Tiny (2 classes). Run on GPU: `python run_cameroon_field.py`.
+Per-fold accuracy, macro-F1 and AUC are written to `results/cameroon_field_results.json`.
+
 ## Next
 
 - Parked directions (see above). The generative/vision-model arm is now active.
