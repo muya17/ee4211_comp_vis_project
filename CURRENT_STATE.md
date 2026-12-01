@@ -55,6 +55,14 @@ PlantDoc, 350-parent probe: ResNet-18 41.1% / 0.367, DeiT-Tiny 40.9% / 0.399. Th
 beat the post-hoc correction**; it is a few points lower. The residual gap is class bias, label
 noise and real appearance shift, not the Healthy output or the head.
 
+## Cameroon zero-shot probe (2026-12-01)
+
+Treating the PlantVillage 4-class checkpoints as a healthy-vs-damaged detector
+(damaged = 1 - P(Healthy)) on Cameroon S/M1 gives six-field AUC 0.453 (ResNet) and 0.361
+(DeiT) — at or below chance. The models call nearly everything "damaged" (healthy recall
+~0.11-0.14). The leaf-close-up model does not transfer to whole-plant field photos, even for
+a coarse healthy/damaged split. Script: `scripts/cameroon_zero_shot_probe.py`.
+
 ## Next
 
 - Parked directions (see above). The generative/vision-model arm is now active.
