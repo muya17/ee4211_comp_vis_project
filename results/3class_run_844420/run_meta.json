@@ -1,0 +1,8 @@
+{
+  "job_id": "844420",
+  "status": "COMPLETE",
+  "node": "gpu-a100-05",
+  "partition": "stingy",
+  "torch": "2.5.1+cu124",
+  "cuda": true
+}

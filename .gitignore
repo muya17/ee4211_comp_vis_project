@@ -21,3 +21,7 @@ datasets/
 
 .DS_Store
 Thumbs.db
+
+# Slurm logs
+slurm-*.out
+slurm-*.err
