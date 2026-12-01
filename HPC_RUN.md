@@ -46,3 +46,15 @@ that needs the GPU.
 
 The question this run answers: does a trained 3-class head beat the post-hoc
 "remove Healthy" result of 48.0% at PlantDoc parent level.
+
+## Push the results back
+
+After the run, commit and push these files so the results can be pulled:
+
+- `3class_results.json`
+- `plantdoc_3class_results.json`
+- `3class_resnet18_best.pt`
+- `3class_deit_tiny_best.pt`
+
+The checkpoints are large; if the repo rejects them, push the two JSON files and note the
+checkpoint paths in a `run_log.txt`.
