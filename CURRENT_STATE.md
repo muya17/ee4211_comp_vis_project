@@ -44,13 +44,24 @@ been benchmarked.
 3. Selective prediction / risk–coverage on field shift.
 4. Method arm: VLM distillation, background/scale-invariant training, or generative real2sim.
 
+## HPC 3-class run (done, 2026-12-01)
+
+The HPC agent ran the notebook's training (A100, torch 2.5.1+cu124) and pushed
+`results/3class_run_844420/`. Trained 3-class in-domain: ResNet-18 97.4% acc / 0.965 macro-F1,
+DeiT-Tiny 96.3% / 0.952.
+
+PlantDoc, 350-parent probe: ResNet-18 41.1% / 0.367, DeiT-Tiny 40.9% / 0.399. The post-hoc
+"remove Healthy" from the 4-class model was 48.0% / 43.1%. **The trained 3-class head does not
+beat the post-hoc correction**; it is a few points lower. The residual gap is class bias, label
+noise and real appearance shift, not the Healthy output or the head.
+
 ## Next
 
-- The 3-class fine-tune runs on HPC from `maize_3class_train_eval.ipynb`.
-- When the agent pushes results: `git pull`, then read `3class_results.json` and
-  `plantdoc_3class_results.json`.
-- Decide whether a trained 3-class head beats the post-hoc 48.0%.
-- Then start the field-disjoint Cameroon benchmark using `data/cameroon_field_manifest.tsv`.
+- Parked directions (see above). The generative/vision-model arm is now active.
+- First open-weights probe: run an open image generator zero-shot on a few leaf images and
+  compare its segmentation to SAM 2 + DINOv2, before any LoRA tuning.
+- The field-disjoint Cameroon benchmark stays as the next experiment once the generative probe
+  is decided.
 
 ## Files that matter
 
