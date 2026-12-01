@@ -1,0 +1,7 @@
+torch
+torchvision
+timm>=1.0,<2
+scikit-learn
+huggingface_hub
+numpy
+pillow
