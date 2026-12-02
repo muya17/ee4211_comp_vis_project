@@ -80,6 +80,14 @@ C8 0.64/0.45, C9 0.57/0.32. Fine-tuning on five fields does not generalize to a 
 the task is at chance, and the models default to "damaged" in several folds.
 `results/cameroon_field_results.json`.
 
+## OVB zero-shot probe (2026-12-02)
+
+The 9B OVB referring-segmentation probe ran on five images. Against the Cameroon Directory 2
+foreground masks (alpha), the OVB green mask reaches IoU 0.872 (healthy) and 0.975 (FAW),
+precision 0.99. Zero-shot segmentation of field plants is strong. On PlantVillage the leaf
+fills the frame (corner pixels are leaf-coloured), so the ~95% green area is consistent with
+a correct mask, not over-segmentation. Outputs: `probe_outputs/`.
+
 ## Next
 
 - Parked directions (see above). The generative/vision-model arm is now active.
