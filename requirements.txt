@@ -5,3 +5,10 @@ scikit-learn
 huggingface_hub
 numpy
 pillow
+pandas
+matplotlib
+seaborn
+diffusers>=0.37.0
+transformers
+accelerate
+safetensors
