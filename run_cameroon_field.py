@@ -104,7 +104,7 @@ def main():
         zp = hf_hub_download(repo_id='muya-codes/cameroon-maize-field',
                              filename='cameroon_field_eval.zip', repo_type='dataset')
         with _z.ZipFile(zp) as z:
-            z.extractall(EVAL.parent)
+            z.extractall(EVAL)
     rows = [r for r in csv.DictReader(open(EVAL / 'cameroon_field.tsv'), delimiter='\t')]
     items = [(EVAL / r['image_path'], int(r['label'])) for r in rows]
     by_field = defaultdict(list)
