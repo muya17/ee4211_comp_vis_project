@@ -70,6 +70,16 @@ max 1024). `run_cameroon_field.py` downloads it and runs the six leave-one-field
 for ResNet-18 and DeiT-Tiny (2 classes). Run on GPU: `python run_cameroon_field.py`.
 Per-fold accuracy, macro-F1 and AUC are written to `results/cameroon_field_results.json`.
 
+## Cameroon field-disjoint run (done, 2026-12-02)
+
+Fine-tuned ResNet-18 and DeiT-Tiny on Cameroon S vs M1, leave-one-field-out, six fields.
+Six-field mean AUC: ResNet-18 0.514, DeiT-Tiny 0.453. Excluding the conflicted C7/C9:
+ResNet-18 0.496, DeiT-Tiny 0.454. Accuracy ~0.45-0.46, below the ~0.53 majority.
+Per-field AUC (ResNet/DeiT): C2 0.40/0.49, C4 0.49/0.47, C5 0.46/0.41, C7 0.53/0.58,
+C8 0.64/0.45, C9 0.57/0.32. Fine-tuning on five fields does not generalize to a new field;
+the task is at chance, and the models default to "damaged" in several folds.
+`results/cameroon_field_results.json`.
+
 ## Next
 
 - Parked directions (see above). The generative/vision-model arm is now active.
