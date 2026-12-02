@@ -14,3 +14,17 @@ Part 4 downloads FLUX.2 Klein 9B plus the OVB transformer (~20-30 GB) and needs 
 
 After it finishes, commit and push `maize_disease_project.ipynb` so the executed copy
 with embedded outputs is in the repo.
+
+## Mask-gated crop runs
+
+The field script now takes `--crop none|rect|masked` and downloads the D2 foreground
+masks from the same HF dataset. Run all three so the JSONs sit together:
+
+```bash
+python run_cameroon_field.py --crop none   --out results/cameroon_field_none.json
+python run_cameroon_field.py --crop rect   --out results/cameroon_field_rect.json
+python run_cameroon_field.py --crop masked --out results/cameroon_field_masked.json
+```
+
+`rect` crops the real leaf pixels to the mask box; `masked` also blacks out pixels outside
+the mask. Both keep the original texture. Commit the three JSON files and push.

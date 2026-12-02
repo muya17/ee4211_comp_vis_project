@@ -2,9 +2,14 @@
 
 Leave-one-field-out: hold out one of C2/C4/C5/C7/C8/C9, train on the other five,
 evaluate on the held-out field. Runs ResNet-18 and DeiT-Tiny (2 classes).
-Downloads the S/M1 bundle from `muya-codes/cameroon-maize-field`. Works on CPU or GPU.
+Downloads the S/M1 bundle and the Directory-2 foreground masks from
+`muya-codes/cameroon-maize-field`.
+
+--crop none    : whole image (baseline)
+--crop rect    : crop to the leaf bounding box, keep the real pixels
+--crop masked  : crop to the leaf box, set pixels outside the mask to black
 """
-import argparse, csv, json, random, time
+import argparse, csv, json, random, time, zipfile
 from collections import defaultdict
 from pathlib import Path
 
@@ -22,6 +27,7 @@ ImageFile.LOAD_TRUNCATED_IMAGES = True
 ROOT = Path(__file__).resolve().parent
 FIELDS = ['C2', 'C4', 'C5', 'C7', 'C8', 'C9']
 MEAN = (0.485, 0.456, 0.406); STD = (0.229, 0.224, 0.225)
+REPO = 'muya-codes/cameroon-maize-field'
 
 train_tf = transforms.Compose([transforms.Resize(256), transforms.RandomCrop(224),
                                transforms.RandomHorizontalFlip(), transforms.ToTensor(),
@@ -30,13 +36,27 @@ eval_tf = transforms.Compose([transforms.Resize(256), transforms.CenterCrop(224)
                               transforms.ToTensor(), transforms.Normalize(MEAN, STD)])
 
 class C(Dataset):
-    def __init__(self, items, tf):
-        self.items, self.tf = items, tf
+    def __init__(self, items, tf, masks=None, crop='none'):
+        self.items, self.tf, self.masks, self.crop = items, tf, masks or {}, crop
     def __len__(self): return len(self.items)
     def __getitem__(self, i):
         path, y = self.items[i]
         with Image.open(path) as im:
             im = ImageOps.exif_transpose(im).convert('RGB')
+        if self.crop != 'none' and str(path) in self.masks:
+            with Image.open(self.masks[str(path)]) as m:
+                m = m.convert('L').resize(im.size, Image.NEAREST)
+            a = np.asarray(m)
+            ys, xs = np.where(a > 127)
+            if len(xs):
+                x0, x1 = int(xs.min()), int(xs.max()) + 1
+                y0, y1 = int(ys.min()), int(ys.max()) + 1
+                im = im.crop((x0, y0, x1, y1))
+                if self.crop == 'masked':
+                    m2 = np.asarray(m.crop((x0, y0, x1, y1)))
+                    arr = np.asarray(im).copy()
+                    arr[m2 <= 127] = 0
+                    im = Image.fromarray(arr)
         return self.tf(im), y
 
 def seed_all(s=4211):
@@ -59,14 +79,14 @@ def predict(model, loader, dev):
             ys.append(y.numpy())
     return np.concatenate(ps), np.concatenate(ys)
 
-def train_fold(key, train_items, val_items, epochs, batch, dev):
+def train_fold(key, train_items, val_items, epochs, batch, dev, masks, crop):
     seed_all()
     model = build(key).to(dev)
     opt = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=1e-4)
     crit = nn.CrossEntropyLoss()
     scaler = torch.amp.GradScaler('cuda', enabled=dev.type == 'cuda')
-    tl = DataLoader(C(train_items, train_tf), batch_size=batch, shuffle=True, num_workers=0)
-    vl = DataLoader(C(val_items, eval_tf), batch_size=batch, shuffle=False, num_workers=0)
+    tl = DataLoader(C(train_items, train_tf, masks, crop), batch_size=batch, shuffle=True, num_workers=0)
+    vl = DataLoader(C(val_items, eval_tf, masks, crop), batch_size=batch, shuffle=False, num_workers=0)
     best, stale, best_w = -1.0, 0, None
     for ep in range(1, epochs + 1):
         model.train(); run = 0.0
@@ -92,18 +112,17 @@ def main():
     ap.add_argument('--epochs', type=int, default=8)
     ap.add_argument('--batch-size', type=int, default=32)
     ap.add_argument('--device', default='auto')
+    ap.add_argument('--crop', default='none', choices=['none', 'rect', 'masked'])
     ap.add_argument('--out', default='results/cameroon_field_results.json')
     args = ap.parse_args()
     dev = torch.device('cuda' if args.device == 'auto' and torch.cuda.is_available()
                        else ('cuda' if args.device == 'cuda' else 'cpu'))
-    print('device:', dev)
+    print('device:', dev, '| crop:', args.crop)
 
     EVAL = ROOT / 'data/cameroon_field_eval'
     if not (EVAL / 'cameroon_field.tsv').exists():
-        import zipfile as _z
-        zp = hf_hub_download(repo_id='muya-codes/cameroon-maize-field',
-                             filename='cameroon_field_eval.zip', repo_type='dataset')
-        with _z.ZipFile(zp) as z:
+        zp = hf_hub_download(repo_id=REPO, filename='cameroon_field_eval.zip', repo_type='dataset')
+        with zipfile.ZipFile(zp) as z:
             z.extractall(EVAL)
     rows = [r for r in csv.DictReader(open(EVAL / 'cameroon_field.tsv'), delimiter='\t')]
     items = [(EVAL / r['image_path'], int(r['label'])) for r in rows]
@@ -111,6 +130,17 @@ def main():
     for (p, y), r in zip(items, rows):
         by_field[r['field']].append((p, y))
     print('images:', len(items), {f: len(by_field[f]) for f in FIELDS})
+
+    masks = {}
+    if args.crop != 'none':
+        MDIR = ROOT / 'data/cameroon_field_masks'
+        if not (MDIR / 'mask.tsv').exists():
+            zm = hf_hub_download(repo_id=REPO, filename='cameroon_field_masks.zip', repo_type='dataset')
+            with zipfile.ZipFile(zm) as z:
+                z.extractall(MDIR)
+        for r in csv.DictReader(open(MDIR / 'mask.tsv'), delimiter='\t'):
+            masks[str(EVAL / r['image_path'])] = str(MDIR / r['mask_path'])
+        print('masks:', len(masks))
 
     results = {}
     for key in args.models:
@@ -124,8 +154,8 @@ def main():
             val_idx, tr_idx = idx[:nv], idx[nv:]
             val_items = [train_items[i] for i in val_idx]
             tr_items = [train_items[i] for i in tr_idx]
-            model = train_fold(key, tr_items, val_items, args.epochs, args.batch_size, dev)
-            tl = DataLoader(C(by_field[held], eval_tf), batch_size=args.batch_size, shuffle=False, num_workers=0)
+            model = train_fold(key, tr_items, val_items, args.epochs, args.batch_size, dev, masks, args.crop)
+            tl = DataLoader(C(by_field[held], eval_tf, masks, args.crop), batch_size=args.batch_size, shuffle=False, num_workers=0)
             p, y = predict(model, tl, dev)
             damaged = p[:, 1]
             pred = damaged > 0.5
@@ -143,10 +173,10 @@ def main():
                   f'macro_f1={fold["macro_f1"]:.3f} ({time.time()-t0:.0f}s)', flush=True)
             del model
             if dev.type == 'cuda': torch.cuda.empty_cache()
-        # averages
         allf = list(folds.values())
         conf = [f for f in allf if f['held_field'] not in ('C7', 'C9')]
         results[key] = {
+            'crop': args.crop,
             'folds': folds,
             'mean_auc': float(np.mean([f['auc'] for f in allf])),
             'mean_accuracy': float(np.mean([f['accuracy'] for f in allf])),
