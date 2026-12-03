@@ -118,6 +118,20 @@ The masked-crop gain is stable across seeds. C7/C9 are model-specific (ResNet C7
 C9 0.742; DeiT C9 0.884, C7 0.593) and do not drive the gain: excluding them still gives
 0.664 vs 0.503. Single-seed caveat is resolved.
 
+## DINOv2 / SigLIP2 probes (2026-12-03)
+
+Frozen features + logistic regression on the six field-disjoint folds:
+
+| probe | mean AUC | excl C7/C9 | mean acc |
+|---|---|---|---|
+| DINOv2 linear | **0.796** | 0.769 | 0.596 |
+| SigLIP2 linear | 0.629 | 0.676 | 0.528 |
+| SigLIP2 zero-shot text | 0.534 | 0.577 | - |
+
+Context: fine-tuned CNN/ViT whole-image 0.53/0.47; masked crop (D2) 0.70/0.62.
+DINOv2 frozen features recover the signal that fine-tuning loses. Results:
+`results/foundation_{linear,zero_shot}.json`.
+
 ## Next
 
 - Parked directions (see above). The generative/vision-model arm is now active.
