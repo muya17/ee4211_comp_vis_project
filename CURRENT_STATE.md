@@ -103,6 +103,21 @@ against a ~0.53 majority. Zeroing the background outside the leaf recovers a rea
 healthy-vs-FAW signal; the whole-image baseline was at chance. The rectangular crop alone
 is a small gain. Results: `results/cameroon_field_{none,rect,masked}.json`.
 
+## Seed check (2026-12-03)
+
+Three seeds (4211, 17, 1964) on the field-disjoint folds, mean over seeds:
+
+| crop | model | mean AUC | excl C7/C9 | mean acc |
+|---|---|---|---|---|
+| masked | ResNet | 0.712 ± 0.015 | 0.664 ± 0.002 | 0.610 |
+| masked | DeiT | 0.624 ± 0.007 | 0.566 ± 0.012 | 0.527 |
+| none | ResNet | 0.541 ± 0.040 | 0.503 ± 0.047 | 0.453 |
+| none | DeiT | 0.477 ± 0.020 | 0.460 ± 0.009 | 0.418 |
+
+The masked-crop gain is stable across seeds. C7/C9 are model-specific (ResNet C7 0.874,
+C9 0.742; DeiT C9 0.884, C7 0.593) and do not drive the gain: excluding them still gives
+0.664 vs 0.503. Single-seed caveat is resolved.
+
 ## Next
 
 - Parked directions (see above). The generative/vision-model arm is now active.
