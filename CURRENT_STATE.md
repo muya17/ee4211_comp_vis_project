@@ -146,6 +146,20 @@ base. `dinov2-with-registers-large` is marginally better on the mean but less ev
 fields. The best representation is base/registers at ~0.80. Fine-tuning was the bottleneck;
 the mask helps the weak fine-tuned models but not the strong frozen representation.
 
+## FLUX / OVB generator features (2026-12-03)
+
+| representation | mean AUC | excl C7/C9 | mean acc |
+|---|---|---|---|
+| FLUX VAE | 0.487 | 0.447 | 0.420 |
+| FLUX transformer | 0.633 | 0.632 | 0.489 |
+| OVB transformer | 0.562 | 0.581 | 0.536 |
+| DINOv2 base | **0.796** | **0.769** | 0.596 |
+
+The generator's own features carry some signal (FLUX transformer 0.63) but do not beat the
+frozen DINOv2 representation (0.80). The VAE features are at chance. Perception tuning (OVB)
+is worse than the base generator, so it does not help classification. DINOv2 remains the
+representation to use.
+
 ## Next
 
 - Parked directions (see above). The generative/vision-model arm is now active.
