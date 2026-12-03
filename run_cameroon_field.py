@@ -79,8 +79,8 @@ def predict(model, loader, dev):
             ys.append(y.numpy())
     return np.concatenate(ps), np.concatenate(ys)
 
-def train_fold(key, train_items, val_items, epochs, batch, dev, masks, crop):
-    seed_all()
+def train_fold(key, train_items, val_items, epochs, batch, dev, masks, crop, seed):
+    seed_all(seed)
     model = build(key).to(dev)
     opt = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=1e-4)
     crit = nn.CrossEntropyLoss()
@@ -113,6 +113,7 @@ def main():
     ap.add_argument('--batch-size', type=int, default=32)
     ap.add_argument('--device', default='auto')
     ap.add_argument('--crop', default='none', choices=['none', 'rect', 'masked'])
+    ap.add_argument('--seed', type=int, default=4211)
     ap.add_argument('--out', default='results/cameroon_field_results.json')
     args = ap.parse_args()
     dev = torch.device('cuda' if args.device == 'auto' and torch.cuda.is_available()
@@ -148,13 +149,13 @@ def main():
         for held in FIELDS:
             t0 = time.time()
             train_items = [it for f in FIELDS if f != held for it in by_field[f]]
-            rng = np.random.default_rng(4211)
+            rng = np.random.default_rng(args.seed)
             idx = np.arange(len(train_items)); rng.shuffle(idx)
             nv = int(0.2 * len(idx))
             val_idx, tr_idx = idx[:nv], idx[nv:]
             val_items = [train_items[i] for i in val_idx]
             tr_items = [train_items[i] for i in tr_idx]
-            model = train_fold(key, tr_items, val_items, args.epochs, args.batch_size, dev, masks, args.crop)
+            model = train_fold(key, tr_items, val_items, args.epochs, args.batch_size, dev, masks, args.crop, args.seed)
             tl = DataLoader(C(by_field[held], eval_tf, masks, args.crop), batch_size=args.batch_size, shuffle=False, num_workers=0)
             p, y = predict(model, tl, dev)
             damaged = p[:, 1]
@@ -177,6 +178,7 @@ def main():
         conf = [f for f in allf if f['held_field'] not in ('C7', 'C9')]
         results[key] = {
             'crop': args.crop,
+            'seed': args.seed,
             'folds': folds,
             'mean_auc': float(np.mean([f['auc'] for f in allf])),
             'mean_accuracy': float(np.mean([f['accuracy'] for f in allf])),

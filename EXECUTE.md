@@ -28,3 +28,16 @@ python run_cameroon_field.py --crop masked --out results/cameroon_field_masked.j
 
 `rect` crops the real leaf pixels to the mask box; `masked` also blacks out pixels outside
 the mask. Both keep the original texture. Commit the three JSON files and push.
+
+## Seed runs (masked vs none)
+
+Two extra seeds, so the masked-vs-baseline comparison has three seeds (4211, 4212, 4213):
+
+```bash
+python run_cameroon_field.py --crop masked --seed 4212 --out results/cameroon_field_masked_seed4212.json
+python run_cameroon_field.py --crop masked --seed 4213 --out results/cameroon_field_masked_seed4213.json
+python run_cameroon_field.py --crop none   --seed 4212 --out results/cameroon_field_none_seed4212.json
+python run_cameroon_field.py --crop none   --seed 4213 --out results/cameroon_field_none_seed4213.json
+```
+
+Commit the four JSONs and push. The existing `cameroon_field_{none,rect,masked}.json` are seed 4211.
