@@ -81,7 +81,7 @@ def siglip_text_features(device):
     name = MODELS['siglip2']
     proc = AutoProcessor.from_pretrained(name)
     model = AutoModel.from_pretrained(name).to(device).eval()
-    inputs = proc(text=PROMPTS, padding='max_length', truncation=True, return_tensors='pt').to(device)
+    inputs = proc(text=PROMPTS, padding='max_length', max_length=64, truncation=True, return_tensors='pt').to(device)
     with torch.inference_mode():
         f = model.get_text_features(**inputs)
     return f.float().cpu().numpy()
