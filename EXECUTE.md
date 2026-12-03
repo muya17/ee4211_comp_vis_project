@@ -53,3 +53,15 @@ python probe_foundation_features.py --mode zero_shot --models siglip2
 
 Outputs `results/foundation_linear.json` and `results/foundation_zero_shot.json`; features are
 cached under `features/`. Needs `transformers` (already in `requirements.txt`).
+
+## DINOv2 backbone sweep and masked-crop probe
+
+```bash
+python probe_dinov2.py --variant large     --out results/dinov2_large.json
+python probe_dinov2.py --variant registers --out results/dinov2_registers.json
+python probe_dinov2.py --variant base --crop masked --out results/dinov2_masked.json
+```
+
+Frozen DINOv2 features + logistic head, same six folds. Features cached in `features/`.
+The first two test larger backbones; the third tests whether the D2 leaf mask adds to the
+representation.
