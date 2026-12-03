@@ -88,6 +88,21 @@ precision 0.99. Zero-shot segmentation of field plants is strong. On PlantVillag
 fills the frame (corner pixels are leaf-coloured), so the ~95% green area is consistent with
 a correct mask, not over-segmentation. Outputs: `probe_outputs/`.
 
+## Cameroon mask-gated crop (2026-12-03)
+
+Three crop variants on the field-disjoint folds, using the D2 oracle foreground mask:
+
+| crop | ResNet mean AUC | DeiT mean AUC | ResNet excl C7/C9 | DeiT excl C7/C9 |
+|---|---|---|---|---|
+| none (whole image) | 0.525 | 0.453 | 0.497 | 0.454 |
+| rect (bbox crop) | 0.542 | 0.500 | 0.531 | 0.498 |
+| masked (bbox + zero background) | **0.714** | **0.617** | **0.661** | **0.550** |
+
+Masked-crop accuracy: ResNet 0.639 (0.614 excl C7/C9), DeiT 0.554 (0.522 excl C7/C9),
+against a ~0.53 majority. Zeroing the background outside the leaf recovers a real
+healthy-vs-FAW signal; the whole-image baseline was at chance. The rectangular crop alone
+is a small gain. Results: `results/cameroon_field_{none,rect,masked}.json`.
+
 ## Next
 
 - Parked directions (see above). The generative/vision-model arm is now active.
