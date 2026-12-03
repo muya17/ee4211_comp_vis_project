@@ -132,6 +132,20 @@ Context: fine-tuned CNN/ViT whole-image 0.53/0.47; masked crop (D2) 0.70/0.62.
 DINOv2 frozen features recover the signal that fine-tuning loses. Results:
 `results/foundation_{linear,zero_shot}.json`.
 
+## DINOv2 variants and masked crop (2026-12-03)
+
+| run | mean AUC | excl C7/C9 |
+|---|---|---|
+| base (whole image) | 0.796 | 0.769 |
+| large (whole image) | 0.745 | 0.748 |
+| registers (whole image) | 0.811 | 0.756 |
+| base, D2-masked crop | 0.760 | 0.731 |
+
+Masking does not add to DINOv2; it slightly hurts. The larger `dinov2-large` is worse than
+base. `dinov2-with-registers-large` is marginally better on the mean but less even across
+fields. The best representation is base/registers at ~0.80. Fine-tuning was the bottleneck;
+the mask helps the weak fine-tuned models but not the strong frozen representation.
+
 ## Next
 
 - Parked directions (see above). The generative/vision-model arm is now active.
