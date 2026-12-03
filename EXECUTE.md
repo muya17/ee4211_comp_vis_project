@@ -41,3 +41,15 @@ python run_cameroon_field.py --crop none   --seed 1964 --out results/cameroon_fi
 ```
 
 Commit the four JSONs and push. The existing `cameroon_field_{none,rect,masked}.json` are seed 4211.
+
+## DINOv2 / SigLIP2 probes
+
+Frozen-feature linear probe on the six field-disjoint folds, plus SigLIP2 zero-shot text:
+
+```bash
+python probe_foundation_features.py --mode linear --models dinov2 siglip2
+python probe_foundation_features.py --mode zero_shot --models siglip2
+```
+
+Outputs `results/foundation_linear.json` and `results/foundation_zero_shot.json`; features are
+cached under `features/`. Needs `transformers` (already in `requirements.txt`).
