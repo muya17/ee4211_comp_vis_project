@@ -65,3 +65,17 @@ python probe_dinov2.py --variant base --crop masked --out results/dinov2_masked.
 Frozen DINOv2 features + logistic head, same six folds. Features cached in `features/`.
 The first two test larger backbones; the third tests whether the D2 leaf mask adds to the
 representation.
+
+## FLUX / OVB feature probe
+
+The generator's own features as a representation (this is the riskiest script: the diffusers
+FLUX.2 Klein API is new, so it may need a small adaptation on the node).
+
+```bash
+python probe_flux_features.py --backbone flux --features vae --out results/flux_vae.json
+python probe_flux_features.py --backbone flux --features transformer --out results/flux_transformer.json
+python probe_flux_features.py --backbone ovb  --features transformer --out results/ovb_transformer.json
+```
+
+Run the VAE variant first: it is cheap and robust. If the transformer variant errors on
+`output_type` or the hook, switch `output_type="latent"` to `"pil"` and ignore the output.
