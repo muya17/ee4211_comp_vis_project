@@ -1,0 +1,9 @@
+subset,model,n,acc4,acc3
+cpd_test_crop,resnet18,26,0.2692,0.3077
+cpd_test_parent,resnet18,26,0.2692,0.3077
+cpd_probe_crop,resnet18,550,0.3036,0.4309
+cpd_probe_parent,resnet18,350,0.3343,0.4829
+cpd_test_crop,deit_tiny,26,0.3462,0.4615
+cpd_test_parent,deit_tiny,26,0.3462,0.4615
+cpd_probe_crop,deit_tiny,550,0.2109,0.3764
+cpd_probe_parent,deit_tiny,350,0.2657,0.4143
