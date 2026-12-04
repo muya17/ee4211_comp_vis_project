@@ -6,6 +6,7 @@
 #SBATCH --mem=128G
 #SBATCH --time=06:00:00
 #SBATCH --ntasks=1
+#SBATCH --exclude=gpu-a100-05
 
 set -euo pipefail
 
